@@ -192,21 +192,6 @@
     flex-direction: column;
     justify-content: center;
   }
-  .featured-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--gold);
-    border: 1px solid var(--line-strong);
-    padding: 8px 14px;
-    margin-bottom: 20px;
-    width: fit-content;
-  }
-  .featured-badge::before { content: '★'; font-size: 9px; }
   .featured-stat { display: flex; flex-direction: column; gap: 4px; padding: 16px 0; border-top: 1px solid var(--line); }
   .featured-stat:first-of-type { border-top: none; padding-top: 0; }
   .stat-lbl { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-3); }
@@ -236,7 +221,7 @@
     position: relative;
   }
   .subscribe-cta::before { content: 'STAY AHEAD'; position: absolute; top: -8px; left: 24px; background: var(--bg); padding: 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.25em; color: var(--gold); font-weight: 500; }
-  .subscribe-cta h3 { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.01em; color: var(--white); margin-bottom: 8px; }
+  .subscribe-cta h2 { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 24px; letter-spacing: -0.01em; color: var(--white); margin-bottom: 8px; }
   .subscribe-cta p { color: var(--gray-2); font-size: 14px; line-height: 1.6; max-width: 480px; }
   .cta-form { display: flex; gap: 0; border: 1px solid var(--gray-4); min-width: 340px; transition: border-color 0.18s; }
   .cta-form:focus-within { border-color: var(--gold); }
@@ -344,12 +329,12 @@
   </section>
 
   <!-- FILTER TABS -->
-  <nav class="filter-nav" id="filter-nav">
-    <button class="filter-tab active" data-filter="all">All <span class="tab-count" id="count-all">46</span></button>
-    <button class="filter-tab" data-filter="weekly-brief">Weekly Brief <span class="tab-count" id="count-weekly-brief">33</span></button>
-    <button class="filter-tab" data-filter="research">Research <span class="tab-count" id="count-research">5</span></button>
-    <button class="filter-tab" data-filter="editorial">Editorial <span class="tab-count" id="count-editorial">8</span></button>
-  </nav>
+  <div class="filter-nav" id="filter-nav" role="group" aria-label="Filter by category">
+    <button type="button" class="filter-tab active" aria-pressed="true" data-filter="all">All <span class="tab-count" id="count-all">46</span></button>
+    <button type="button" class="filter-tab" aria-pressed="false" data-filter="weekly-brief">Weekly Brief <span class="tab-count" id="count-weekly-brief">33</span></button>
+    <button type="button" class="filter-tab" aria-pressed="false" data-filter="research">Research <span class="tab-count" id="count-research">5</span></button>
+    <button type="button" class="filter-tab" aria-pressed="false" data-filter="editorial">Editorial <span class="tab-count" id="count-editorial">8</span></button>
+  </div>
 
   <!-- ARTICLES -->
   <div class="article-grid" id="article-grid">
@@ -369,14 +354,9 @@
         </div>
       </div>
       <div class="article-featured-side">
-        <span class="featured-badge">Flagship Piece</span>
         <div class="featured-stat">
           <span class="stat-lbl">Read time</span>
-          <span class="stat-val">~18 min</span>
-        </div>
-        <div class="featured-stat">
-          <span class="stat-lbl">Data points</span>
-          <span class="stat-val">Original</span>
+          <span class="stat-val">~12 min</span>
         </div>
         <div class="featured-stat">
           <span class="stat-lbl">Verticals</span>
@@ -1025,7 +1005,7 @@
   <!-- SUBSCRIBE CTA -->
   <div class="subscribe-cta">
     <div>
-      <h3>New briefs hit your inbox first.</h3>
+      <h2>New briefs hit your inbox first.</h2>
       <p>The Weekly Brief every Monday: energy, crypto, and IDX, through Friday's close, with sources. New research and editorials too.</p>
     </div>
     <div>
@@ -1097,10 +1077,21 @@
   const cards = document.querySelectorAll('.article-card[data-category]');
   const emptyState = document.getElementById('empty-state');
 
+  /* Newest first across all categories; the featured card stays pinned on top.
+     The source keeps its grouped order (research, editorials, briefs) for editing. */
+  (function sortByDate() {
+    const grid = document.getElementById('article-grid');
+    const dated = Array.from(cards).filter(c => !c.classList.contains('featured'));
+    const time = c => Date.parse((c.querySelector('.article-date') || {}).textContent || '') || 0;
+    dated.sort((a, b) => time(b) - time(a));
+    dated.forEach(c => grid.insertBefore(c, emptyState));
+  })();
+
   tabs.forEach(tab => {
     tab.addEventListener('click', () => {
-      tabs.forEach(t => t.classList.remove('active'));
+      tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-pressed', 'false'); });
       tab.classList.add('active');
+      tab.setAttribute('aria-pressed', 'true');
 
       const filter = tab.dataset.filter;
       let visible = 0;
