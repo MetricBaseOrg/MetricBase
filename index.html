@@ -530,6 +530,15 @@
     margin-top: 0;
   }
 
+  /* Eight products: four per row on desktop, so no card is stretched to fill a gap */
+  .verticals-grid.products-grid { grid-template-columns: repeat(4, 1fr); }
+  @media (max-width: 1024px) {
+    .verticals-grid.products-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    .verticals-grid.products-grid { grid-template-columns: 1fr; }
+  }
+
   .vertical-card {
     background: var(--bg-card);
     padding: 32px 28px;
@@ -742,7 +751,7 @@
 
   .social-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
   }
 
@@ -1255,7 +1264,7 @@
     .nav-hamburger { display: flex; }
     .verticals-grid { grid-template-columns: 1fr; gap: 0; }
     .journal-card { grid-template-columns: 1fr; grid-template-areas: "tag" "title" "excerpt" "meta"; row-gap: 6px; }
-    .social-grid { grid-template-columns: 1fr 1fr; }
+    .social-grid { grid-template-columns: repeat(3, 1fr); }
     .footer-nl { flex-direction: column; align-items: flex-start; gap: 16px; }
     .footer-nl-form { min-width: unset; width: 100%; }
   }
@@ -1358,7 +1367,7 @@
   <div class="container">
     <div class="hero-doc-id">MetricBase · 8 live products</div>
     <h1 class="hero-title">Tools and a game<br>you can <span class="accent">use today.</span></h1>
-    <p class="hero-sub">A Solana MMO, an app platform for finance and field ops, a free oilfield calculator, a tablet touchpad for Windows, and a twibbon maker. Built by MetricBase, and most run right in your browser.</p>
+    <p class="hero-sub">A Solana MMO, a finance and field-ops platform, an offline oilfield calculator, a tablet-to-PC touchpad, a twibbon maker, an X header ad board, 3D skit videos, and free paper-toy printables. Most run right in your browser.</p>
     <div class="hero-actions">
       <a class="hero-cta-primary" href="https://world.metricbase.org" target="_blank" rel="noopener" data-track="world" data-placement="hero">Play MetricBase World · Free <span aria-hidden="true">↗</span></a>
       <a class="hero-cta-secondary" href="#products" data-track="all_products" data-placement="hero">See all 8 products</a>
@@ -1374,7 +1383,7 @@
     <h2 class="section-title reveal reveal-d1">Eight products.<br>All live.</h2>
     <p class="section-sub reveal reveal-d2">Tools, a game, and an ad board built by the MetricBase team. Each runs on its own subdomain.</p>
 
-    <div class="verticals-grid">
+    <div class="verticals-grid products-grid">
       <a class="vertical-card reveal" href="https://world.metricbase.org" target="_blank" rel="noopener" data-track="world" data-placement="products_grid">
         <span class="vertical-num">Product 01 · Game</span>
         <div class="vertical-name">MetricBase World</div>
@@ -1423,7 +1432,7 @@
           bid.metricbase.org <span class="vertical-link-arrow">↗</span>
         </div>
       </a>
-      <a class="vertical-card reveal" style="grid-column:1/-1" href="https://bunstudio.metricbase.org" target="_blank" rel="noopener" data-track="bunstudio" data-placement="products_grid">
+      <a class="vertical-card reveal reveal-d1" href="https://bunstudio.metricbase.org" target="_blank" rel="noopener" data-track="bunstudio" data-placement="products_grid">
         <span class="vertical-num">Product 07 · Video</span>
         <div class="vertical-name">Bun Studio</div>
         <p class="vertical-desc">Bun the penguin and his AI partner vibe-code your app, or unbox your gadget, in a 45-second 3D skit for TikTok, Reels and Shorts.</p>
@@ -1431,7 +1440,7 @@
           bunstudio.metricbase.org <span class="vertical-link-arrow">↗</span>
         </div>
       </a>
-      <a class="vertical-card reveal" style="grid-column:1/-1" href="https://squishy.metricbase.org" target="_blank" rel="noopener" data-track="squishy" data-placement="products_grid">
+      <a class="vertical-card reveal reveal-d2" href="https://squishy.metricbase.org" target="_blank" rel="noopener" data-track="squishy" data-placement="products_grid">
         <span class="vertical-num">Product 08 · Free printables</span>
         <div class="vertical-name">Squishy</div>
         <p class="vertical-desc">Free A4 paper squishy templates for kids aged 4 to 6. Colour, cut, fold and glue a 3D toy with Bun the penguin, then stuff it soft and squeeze.</p>
@@ -1447,10 +1456,10 @@
 <div id="strip">
   <div class="container">
     <div class="strip-inner">
-      <span class="strip-item"><span class="strip-dot"></span>Data-first analysis</span>
-      <span class="strip-item"><span class="strip-dot"></span>Crypto + Energy + Macro</span>
+      <span class="strip-item"><span class="strip-dot"></span>Energy, crypto, Indonesian stocks</span>
+      <span class="strip-item"><span class="strip-dot"></span>Weekly Brief every Monday</span>
+      <span class="strip-item"><span class="strip-dot"></span>Free to read. No paywall.</span>
       <span class="strip-item"><span class="strip-dot"></span>No paid coverage. No bags to shill.</span>
-      <span class="strip-item"><span class="strip-dot"></span>Tracking what actually moves markets</span>
     </div>
   </div>
 </div>
@@ -1459,7 +1468,7 @@
 <section id="verticals">
   <div class="container">
     <span class="section-label reveal">Our Coverage</span>
-    <h2 class="section-title reveal reveal-d1">Three verticals.<br>One standard.</h2>
+    <h2 class="section-title reveal reveal-d1">Long-form research,<br>one blog per market.</h2>
     <p class="section-sub reveal reveal-d2">Original research published across three focused domains. Each covers a distinct market, all informed by the same data-first discipline.</p>
 
     <div class="verticals-grid">
@@ -1557,7 +1566,7 @@
 <section id="social">
   <div class="container">
     <span class="section-label reveal">Find Us</span>
-    <h2 class="section-title reveal reveal-d1">Four platforms.<br>Same standard.</h2>
+    <h2 class="section-title reveal reveal-d1">Follow MetricBase<br>on X, Instagram and TikTok.</h2>
 
     <div class="social-grid">
       <a class="social-card reveal" href="https://x.com/MetricBase" target="_blank" rel="noopener">
@@ -1577,12 +1586,6 @@
         <div class="social-name">@MetricBase</div>
         <p class="social-desc">Short-form market analysis. No filler. Direct to the signal.</p>
         <span class="social-cta">Follow <span class="social-cta-arrow">↗</span></span>
-      </a>
-      <a class="social-card reveal reveal-d3" href="https://subs.metricbase.org" target="_blank" rel="noopener">
-        <span class="social-platform">Email</span>
-        <div class="social-name">Newsletter</div>
-        <p class="social-desc">The Weekly Brief every Monday, plus new research and editorials, by email.</p>
-        <span class="social-cta">Subscribe <span class="social-cta-arrow">↗</span></span>
       </a>
     </div>
   </div>
@@ -1623,19 +1626,19 @@
           <a class="featured-col-link" href="https://energy.metricbase.org" target="_blank" rel="noopener">All posts ↗</a>
         </div>
         <a class="featured-article" href="https://energy.metricbase.org/2014/12/natural-gas-selling-price-is-determined.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiJYs_x9xLo6R7TWanBkXeU8qd01Bv775BiNzSvIOSOInKVzRWOiPwfs1Onf03Z0pf_tceUafsKgy9yz7ab80FfUQbjVRCiLxiPhuJ8TjQCWrMz7zH20vc3my3ISDJ08Yiiz72zOpkFj29TNttr9dGyYjiJF-sYkMCWVUIybr8QnFqVLFMysin_zJA3Q/w1200-h630-p-k-no-nu/storyboard.png" alt="" loading="lazy">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiJYs_x9xLo6R7TWanBkXeU8qd01Bv775BiNzSvIOSOInKVzRWOiPwfs1Onf03Z0pf_tceUafsKgy9yz7ab80FfUQbjVRCiLxiPhuJ8TjQCWrMz7zH20vc3my3ISDJ08Yiiz72zOpkFj29TNttr9dGyYjiJF-sYkMCWVUIybr8QnFqVLFMysin_zJA3Q/w1200-h630-p-k-no-nu/storyboard.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Natural Gas</span>
           <div class="featured-article-title">How Natural Gas Selling Price Is Determined: A Complete Guide</div>
           <span class="featured-article-arrow">↗</span>
         </a>
         <a class="featured-article" href="https://energy.metricbase.org/2026/05/crude-oil-lifting-explained-what-it-is.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKTLsqHsJezYJIXmwyhKY92lV-nyDAZOu-Z41z0PkqTwkFYajMwIIdvqJ71mzJ-pydnS9e5KU1lCKMUlzsUbhZ3TJKjj6xDIQ0-OBEqOhvmxWjCvgirhRKpUPyX8ojN47bzM33K8ojFTZB3lY00pHBaFReuJbgwh8MKoQNd6A4pSOIN6syiGYuEy3pfQ/w1200-h630-p-k-no-nu/image1.png" alt="" loading="lazy">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhKTLsqHsJezYJIXmwyhKY92lV-nyDAZOu-Z41z0PkqTwkFYajMwIIdvqJ71mzJ-pydnS9e5KU1lCKMUlzsUbhZ3TJKjj6xDIQ0-OBEqOhvmxWjCvgirhRKpUPyX8ojN47bzM33K8ojFTZB3lY00pHBaFReuJbgwh8MKoQNd6A4pSOIN6syiGYuEy3pfQ/w1200-h630-p-k-no-nu/image1.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Crude Oil</span>
           <div class="featured-article-title">Crude Oil Lifting Explained: What It Is and How It Works</div>
           <span class="featured-article-arrow">↗</span>
         </a>
         <a class="featured-article" href="https://energy.metricbase.org/2026/05/indonesian-crude-price-icp-how.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjshxWaj5J3qqLgCM0_kCImmTQvk3OMcEeVbcwpQDkhyjV1v8_vXudfgKcn3DhZ9RIoVrYdyrzLrFsNo4A3iP-Ff4As9oqEz-T35UB0my9sF_CwA0X9bubyhc9opA-X4ok584YtxTvMyLzisTpVE-spWTNTPrlZLUokIlAZtMYNqlbCjYSVr6RrYKvkmA/w1200-h630-p-k-no-nu/storyboard.png" alt="" loading="lazy">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjshxWaj5J3qqLgCM0_kCImmTQvk3OMcEeVbcwpQDkhyjV1v8_vXudfgKcn3DhZ9RIoVrYdyrzLrFsNo4A3iP-Ff4As9oqEz-T35UB0my9sF_CwA0X9bubyhc9opA-X4ok584YtxTvMyLzisTpVE-spWTNTPrlZLUokIlAZtMYNqlbCjYSVr6RrYKvkmA/w1200-h630-p-k-no-nu/storyboard.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Benchmark</span>
           <div class="featured-article-title">Indonesian Crude Price (ICP): How Indonesia's Oil Benchmark Is Set</div>
           <span class="featured-article-arrow">↗</span>
@@ -1649,19 +1652,19 @@
           <a class="featured-col-link" href="https://chain.metricbase.org" target="_blank" rel="noopener">All posts ↗</a>
         </div>
         <a class="featured-article" href="https://chain.metricbase.org/2026/05/solana-explained-how-fastest-layer-1.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsvwwtR9duTAJotF8iLCifLVxWXHKosZwZnNXFNQG1OFrcP7ihcteCVthz9CRBE2AZdUdTVkCWMqTUO2oJ6JmtvhBhOErepwN7Pzr8CA5rOfYEkIEiPHnIVb-z8WYu4jhmb6c_Q8vj69bksmUtR-jWoGVIv2NK01Zh4_QKO_gfXFuEY33KvDJ6RSeg/w1200-h630-p-k-no-nu/storyborad.png" alt="" loading="lazy" decoding="async">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjsvwwtR9duTAJotF8iLCifLVxWXHKosZwZnNXFNQG1OFrcP7ihcteCVthz9CRBE2AZdUdTVkCWMqTUO2oJ6JmtvhBhOErepwN7Pzr8CA5rOfYEkIEiPHnIVb-z8WYu4jhmb6c_Q8vj69bksmUtR-jWoGVIv2NK01Zh4_QKO_gfXFuEY33KvDJ6RSeg/w1200-h630-p-k-no-nu/storyborad.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Blockchain</span>
           <div class="featured-article-title">Solana Explained: How the Fastest Layer-1 Blockchain Actually Works</div>
           <span class="featured-article-arrow">↗</span>
         </a>
         <a class="featured-article" href="https://chain.metricbase.org/2026/05/what-is-bonding-curve-how-pumpfun.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixjoHfezkW_VX_z0rBpTIRoDAXSr6RtZhSEHkjABmQf1lFPHv40Ne1YKvV2XmVHdGi8SSDleKZE0EhYbAXTYVVhQ24wuUpDwMk33058iVUiq9GsrJ88_VmsofhMaiFYa16eb3putYsdOcEa-aY54MpREJBPRAwhT7104Yk-pT6NlCbzm3oNLw1ZcE7/w1200-h630-p-k-no-nu/storyboard.png" alt="" loading="lazy" decoding="async">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixjoHfezkW_VX_z0rBpTIRoDAXSr6RtZhSEHkjABmQf1lFPHv40Ne1YKvV2XmVHdGi8SSDleKZE0EhYbAXTYVVhQ24wuUpDwMk33058iVUiq9GsrJ88_VmsofhMaiFYa16eb3putYsdOcEa-aY54MpREJBPRAwhT7104Yk-pT6NlCbzm3oNLw1ZcE7/w1200-h630-p-k-no-nu/storyboard.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">DeFi Mechanics</span>
           <div class="featured-article-title">What Is a Bonding Curve? How Pump.fun Prices Tokens Without an Order Book</div>
           <span class="featured-article-arrow">↗</span>
         </a>
         <a class="featured-article" href="https://chain.metricbase.org/2026/05/the-memecoin-graveyard-why-95-of.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2R8RgipSxKlb0qSEH7NuUIrdRSmf6eeNObja7uJfhu6YzHgpkLG-0AiUZ3jHqeElwpzD38j5ceFnGxTUx7j15jr576j9XjfInNdphIoMwyvP2jv-AUinqrsp8jm5p3RC3uwIVGUX5ZeTbKbE417UXkSQ-cIHl84qAb23J9uFIzxjzLF_m0OBdlpfs/w1200-h630-p-k-no-nu/image1.png" alt="" loading="lazy" decoding="async">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg2R8RgipSxKlb0qSEH7NuUIrdRSmf6eeNObja7uJfhu6YzHgpkLG-0AiUZ3jHqeElwpzD38j5ceFnGxTUx7j15jr576j9XjfInNdphIoMwyvP2jv-AUinqrsp8jm5p3RC3uwIVGUX5ZeTbKbE417UXkSQ-cIHl84qAb23J9uFIzxjzLF_m0OBdlpfs/w1200-h630-p-k-no-nu/image1.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Risk</span>
           <div class="featured-article-title">The Memecoin Graveyard: Why 95% of Traders Lose Money</div>
           <span class="featured-article-arrow">↗</span>
@@ -1675,19 +1678,19 @@
           <a class="featured-col-link" href="https://saham.metricbase.org" target="_blank" rel="noopener">All posts ↗</a>
         </div>
         <a class="featured-article" href="https://saham.metricbase.org/2020/09/cara-memulai-trading-investasi-saham.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxF1sbdmkyzlZGmxsAQeNU4-TvRzw7eklAcESgNuVFqbrpw4AgQNR6t0KlwkSFJeZaIPHepSFnLbAgZKmolCzCxhnSzjgC-kO0Y0URFVMKKtwU2vuEwjn5QGzRMwQSbLsXjeJ_I-nex5IOnUJORKYVu7mWQehRPEXC55uq37BrILezDCSyEA1kQE3b/s1672-rw/image9.jpg" alt="" loading="lazy" decoding="async">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxF1sbdmkyzlZGmxsAQeNU4-TvRzw7eklAcESgNuVFqbrpw4AgQNR6t0KlwkSFJeZaIPHepSFnLbAgZKmolCzCxhnSzjgC-kO0Y0URFVMKKtwU2vuEwjn5QGzRMwQSbLsXjeJ_I-nex5IOnUJORKYVu7mWQehRPEXC55uq37BrILezDCSyEA1kQE3b/s1672-rw/image9.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Pemula</span>
           <div class="featured-article-title">Cara Memulai Trading / Investasi Saham</div>
           <span class="featured-article-arrow">↗</span>
         </a>
         <a class="featured-article" href="https://saham.metricbase.org/2026/05/how-to-read-candlestick-charts-complete.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZTG4T_IclSslxrLvnrnIXQkf5B4yF0jjX4TXd2uzWI1NLFw41qL8t1fzmWv2-8SRtwLyY0Bjh_SwFWiv_ElCucrCG-XQEGp5xupblTnE87riQp3_n7IcruBngdTrSMjTXDVfPvXr3NO7xWjgt9m8GmmFotIBzQmcBTtsUWP5TUjSsPG8cwv8YEXLN/w1200-h630-p-k-no-nu/image1.png" alt="" loading="lazy" decoding="async">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhZTG4T_IclSslxrLvnrnIXQkf5B4yF0jjX4TXd2uzWI1NLFw41qL8t1fzmWv2-8SRtwLyY0Bjh_SwFWiv_ElCucrCG-XQEGp5xupblTnE87riQp3_n7IcruBngdTrSMjTXDVfPvXr3NO7xWjgt9m8GmmFotIBzQmcBTtsUWP5TUjSsPG8cwv8YEXLN/w1200-h630-p-k-no-nu/image1.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Technical</span>
           <div class="featured-article-title">How to Read Candlestick Charts: A Complete Guide for Stock Traders</div>
           <span class="featured-article-arrow">↗</span>
         </a>
         <a class="featured-article" href="https://saham.metricbase.org/2020/09/cara-profit-konsisten-part-1-analisa.html" target="_blank" rel="noopener">
-          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTgXiJGE71q6DjrbxragPtnM5RQTY1GsFz8_s8CSBfplOr8vMFnwhjypRJBNJ-dN3BaNiRqPj8Jj1NDyUbiMR0nTK9tKESA9R6nufGTcOR05v1JzOvyo44dbuhzR-I4-GQKIdpKZLmPFMeOcEQBoM2qc9m7FQm5PyF8fB_9xDdgh2FA2zXRQVVLST2/s1672-rw/image3.png" alt="" loading="lazy" decoding="async">
+          <img class="featured-article-thumb" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTgXiJGE71q6DjrbxragPtnM5RQTY1GsFz8_s8CSBfplOr8vMFnwhjypRJBNJ-dN3BaNiRqPj8Jj1NDyUbiMR0nTK9tKESA9R6nufGTcOR05v1JzOvyo44dbuhzR-I4-GQKIdpKZLmPFMeOcEQBoM2qc9m7FQm5PyF8fB_9xDdgh2FA2zXRQVVLST2/s1672-rw/image3.png" alt="" width="1200" height="630" loading="lazy" decoding="async">
           <span class="featured-article-tag">Analisis</span>
           <div class="featured-article-title">Cara Profit Konsisten [Part #1] : Analisa</div>
           <span class="featured-article-arrow">↗</span>
