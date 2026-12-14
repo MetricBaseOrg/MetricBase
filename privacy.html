@@ -53,7 +53,7 @@
     --white: #ffffff;
     --gray-1: #e5e5e5;
     --gray-2: #999999;
-    --gray-3: #555555;
+    --gray-3: #888888;
     --gray-4: #2a2a2a;
     --line: rgba(255,255,255,0.06);
     --line-strong: rgba(201, 168, 76, 0.3);
@@ -83,11 +83,21 @@
   .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; line-height: 1; color: var(--white); border: none; }
   .brand-name:hover { color: var(--white); }
   .brand-name .gold { color: var(--gold); }
-  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-top: 4px; }
-  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-top: 4px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; font-weight: 600; }
   .nav-links a { color: var(--gray-2); border: none; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; -webkit-tap-highlight-color: transparent; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-1); transition: 0.22s; transform-origin: center; }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; flex-direction: column; margin: 0 -24px; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
+  .nav-mobile.open { display: flex; }
+  .nav-mobile a { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; font-weight: 600; }
+  .nav-mobile a:hover { color: var(--gold); }
+  .nav-mobile a:last-child { border-bottom: none; }
 
   /* HERO */
   .doc-hero { margin-bottom: 56px; max-width: 880px; }
@@ -97,7 +107,7 @@
   h1.doc-title .accent { color: var(--gold); }
   .doc-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 11px; padding-top: 22px; border-top: 1px dashed var(--gray-4); }
   .doc-meta-item { display: flex; flex-direction: column; gap: 4px; }
-  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.18em; font-size: 9px; }
+  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.08em; font-size: 9px; }
   .doc-meta-val { color: var(--white); font-weight: 500; }
 
   /* LAYOUT */
@@ -105,7 +115,7 @@
 
   /* TOC */
   .toc { position: sticky; top: 32px; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
-  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .toc ol { list-style: none; counter-reset: toc; }
   .toc li { counter-increment: toc; padding: 6px 0; }
   .toc a { display: flex; gap: 12px; color: var(--gray-2); border: none; line-height: 1.5; }
@@ -129,7 +139,7 @@
 
   /* TABLE */
   .data-table { width: 100%; margin: 20px 0; border-collapse: collapse; font-size: 13px; }
-  .data-table th { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--gold); padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line-strong); background: var(--bg-elev); font-weight: 500; }
+  .data-table th { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line-strong); background: var(--bg-elev); font-weight: 500; }
   .data-table td { padding: 14px; border-bottom: 1px solid var(--line); color: var(--gray-1); vertical-align: top; }
   .data-table tr:last-child td { border-bottom: none; }
   .data-table tr:hover td { background: rgba(201, 168, 76, 0.03); }
@@ -138,17 +148,17 @@
   .callout { background: var(--bg-elev); border: 1px solid var(--line); border-left: 2px solid var(--gold); padding: 20px 24px; margin: 24px 0; }
   .callout p { margin-bottom: 8px; }
   .callout p:last-child { margin-bottom: 0; }
-  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 10px; display: block; }
+  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 10px; display: block; }
 
   /* FOOTER */
   footer.doc-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--line); }
   .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
-  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
   .footer-col ul { list-style: none; padding: 0; }
   .footer-col li { margin-bottom: 8px; }
   .footer-col a { color: var(--gray-2); font-size: 13px; border: none; }
   .footer-col a:hover { color: var(--gold); }
-  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; }
+  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.08em; text-transform: uppercase; }
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
@@ -161,6 +171,24 @@
     body { padding: 20px 14px 60px; }
     h1.doc-title { font-size: 36px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -264,17 +292,17 @@
         <p>For the purposes of this Privacy Policy, <strong>"MetricBase," "we," "us,"</strong> and <strong>"our"</strong> refer to the operator of metricbase.org and its subdomains, acting as the data controller for personal information collected through these properties. To exercise any rights described in Section 9, contact us using the methods in Section 14.</p>
         <p>This policy applies to all of the following properties:</p>
         <ul>
-          <li><strong>metricbase.org</strong> — the content portal and root domain</li>
-          <li><strong>energy.metricbase.org</strong> — Energy Markets vertical</li>
-          <li><strong>chain.metricbase.org</strong> — Crypto &amp; Technology vertical</li>
-          <li><strong>saham.metricbase.org</strong> — Pasar Saham Indonesia vertical</li>
-          <li><strong>subs.metricbase.org</strong> — newsletter subscription</li>
-          <li><strong>og.metricbase.org</strong> — utility tools</li>
-          <li><strong>apps.metricbase.org</strong> — MetricBase Apps, including the Financial Tracker SaaS</li>
-          <li><strong>world.metricbase.org</strong> — MetricBase World, a browser-based game</li>
-          <li><strong>portabase.metricbase.org</strong> — Portabase downloads and sponsor board</li>
-          <li><strong>bingkai.metricbase.org</strong> — Bingkai, a twibbon campaign frame tool</li>
-          <li><strong>bid.metricbase.org</strong> — PumpBid, the @metricbase X header seat auction</li>
+          <li><strong>metricbase.org</strong>: the content portal and root domain</li>
+          <li><strong>energy.metricbase.org</strong>: Energy Markets vertical</li>
+          <li><strong>chain.metricbase.org</strong>: Crypto &amp; Technology vertical</li>
+          <li><strong>saham.metricbase.org</strong>: Pasar Saham Indonesia vertical</li>
+          <li><strong>subs.metricbase.org</strong>: newsletter subscription</li>
+          <li><strong>og.metricbase.org</strong>: utility tools</li>
+          <li><strong>apps.metricbase.org</strong>: MetricBase Apps, including the Financial Tracker SaaS</li>
+          <li><strong>world.metricbase.org</strong>: MetricBase World, a browser-based game</li>
+          <li><strong>portabase.metricbase.org</strong>: Portabase downloads and sponsor board</li>
+          <li><strong>bingkai.metricbase.org</strong>: Bingkai, a twibbon campaign frame tool</li>
+          <li><strong>bid.metricbase.org</strong>: PumpBid, the @metricbase X header seat auction</li>
         </ul>
         <p>Product-specific practices for World, Portabase, Bingkai, and PumpBid are described in <a href="#s12b">Section 12 · Products</a>.</p>
       </section>
@@ -282,7 +310,7 @@
       <section id="s2">
         <span class="section-num">SECTION 02</span>
         <h2>Information we collect</h2>
-        <h3>2.1 — Information you provide directly</h3>
+        <h3>2.1 Information you provide directly</h3>
         <p>We collect information you choose to provide, including:</p>
         <ul>
           <li>Your email address when you subscribe to the MetricBase newsletter</li>
@@ -290,7 +318,7 @@
           <li>Comments or content you submit on articles where commenting is enabled</li>
           <li>Any other information you voluntarily include in correspondence with us</li>
         </ul>
-        <h3>2.2 — Information collected automatically</h3>
+        <h3>2.2 Information collected automatically</h3>
         <p>When you visit any of our properties, our hosting infrastructure and analytics tools automatically collect:</p>
         <ul>
           <li>IP address (often partially anonymized by analytics processors)</li>
@@ -300,7 +328,7 @@
           <li>Pages visited, time spent, and navigation paths within the site</li>
           <li>Approximate geographic location at the country or region level, derived from IP address</li>
         </ul>
-        <h3>2.3 — Information from cookies and similar technologies</h3>
+        <h3>2.3 Information from cookies and similar technologies</h3>
         <p>See <a href="#s4">Section 4</a> for a full description of cookie and tracking technology use.</p>
       </section>
 
@@ -324,11 +352,11 @@
         <span class="section-num">SECTION 04</span>
         <h2>Cookies &amp; tracking technologies</h2>
         <p>Our properties use cookies and similar technologies (web beacons, local storage, pixel tags). By using the site and accepting the cookie consent banner, you consent to these uses as described below.</p>
-        <h3>4.1 — Essential cookies</h3>
+        <h3>4.1 Essential cookies</h3>
         <p>Required for core site functionality, including remembering your cookie consent state, securing form submissions against cross-site request forgery, and maintaining basic session continuity. These cookies do not require consent under most regulatory frameworks but are documented here for transparency.</p>
-        <h3>4.2 — Analytics cookies</h3>
+        <h3>4.2 Analytics cookies</h3>
         <p>We use Google Analytics to understand how visitors engage with our content. Google Analytics may set cookies including <strong>_ga</strong> and <strong>_gid</strong>. Data is processed by Google LLC under its published terms. For Google's privacy disclosures, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
-        <h3>4.3 — Advertising cookies</h3>
+        <h3>4.3 Advertising cookies</h3>
         <p>When Google AdSense or comparable advertising networks are active on our properties, Google and its advertising partners may place cookies to serve, target, and measure advertisements. You can opt out of personalized advertising:</p>
         <ul>
           <li>Through Google's Ads Settings at <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">google.com/settings/ads</a></li>
@@ -367,10 +395,10 @@
         <p>We share personal information only in the following limited circumstances:</p>
         <ul>
           <li><strong>Service providers</strong> as listed in Section 5, operating under our instructions</li>
-          <li><strong>Legal requirements</strong> — when required by law, court order, regulatory request, or governmental authority</li>
-          <li><strong>Rights and safety</strong> — to protect our rights, property, or safety, or that of users or others</li>
-          <li><strong>Business transfers</strong> — in connection with a merger, acquisition, financing, or sale of assets, with reasonable notice to affected users</li>
-          <li><strong>With your consent</strong> — for any other disclosure not covered above</li>
+          <li><strong>Legal requirements</strong>: when required by law, court order, regulatory request, or governmental authority</li>
+          <li><strong>Rights and safety</strong>: to protect our rights, property, or safety, or that of users or others</li>
+          <li><strong>Business transfers</strong>: in connection with a merger, acquisition, financing, or sale of assets, with reasonable notice to affected users</li>
+          <li><strong>With your consent</strong>: for any other disclosure not covered above</li>
         </ul>
         <p>We do not sell personal information.</p>
       </section>
@@ -380,11 +408,11 @@
         <h2>Data retention</h2>
         <p>We retain personal information only as long as necessary for the purposes described in this policy or as required by applicable law:</p>
         <ul>
-          <li><strong>Newsletter subscribers</strong> — until you unsubscribe, plus up to 30 days to process the unsubscribe</li>
-          <li><strong>Contact form submissions</strong> — up to 24 months after the inquiry is resolved</li>
-          <li><strong>Analytics data</strong> — per Google Analytics defaults, typically 14 months for user-level data</li>
-          <li><strong>Server access logs</strong> — typically 30 to 90 days, depending on provider</li>
-          <li><strong>Cookie consent records</strong> — 12 months from grant of consent, after which we re-prompt</li>
+          <li><strong>Newsletter subscribers</strong>: until you unsubscribe, plus up to 30 days to process the unsubscribe</li>
+          <li><strong>Contact form submissions</strong>: up to 24 months after the inquiry is resolved</li>
+          <li><strong>Analytics data</strong>: per Google Analytics defaults, typically 14 months for user-level data</li>
+          <li><strong>Server access logs</strong>: typically 30 to 90 days, depending on provider</li>
+          <li><strong>Cookie consent records</strong>: 12 months from grant of consent, after which we re-prompt</li>
         </ul>
         <p>Where law requires longer retention (tax records, regulatory obligations), we retain only what is required, for only as long as required.</p>
       </section>
@@ -392,7 +420,7 @@
       <section id="s8">
         <span class="section-num">SECTION 08</span>
         <h2>International data transfers</h2>
-        <p>MetricBase is operated from the Republic of Indonesia. Several of our processors — most notably Google — transfer and process data in other jurisdictions, including the United States and the European Union.</p>
+        <p>MetricBase is operated from the Republic of Indonesia. Several of our processors, most notably Google, transfer and process data in other jurisdictions, including the United States and the European Union.</p>
         <p>Where these transfers occur, we rely on the safeguards published by the respective processors, including Standard Contractual Clauses, Data Privacy Framework participation where applicable, or equivalent transfer mechanisms recognized under the destination jurisdiction's law.</p>
       </section>
 
@@ -430,8 +458,8 @@
       <section id="s12a">
         <span class="section-num">SECTION 12 · APPS</span>
         <h2>MetricBase Apps · Financial Tracker</h2>
-        <p>This section covers the SaaS product at <strong>apps.metricbase.org</strong>, our open-beta Financial Tracker for individuals and companies. It applies in addition to — not instead of — the rest of this policy.</p>
-        <h3>12.1 — Account data</h3>
+        <p>This section covers the SaaS product at <strong>apps.metricbase.org</strong>, our open-beta Financial Tracker for individuals and companies. It applies in addition to, not instead of, the rest of this policy.</p>
+        <h3>12.1 Account data</h3>
         <p>When you sign in to the Financial Tracker we collect:</p>
         <ul>
           <li>Your email address (the authentication identifier)</li>
@@ -439,49 +467,49 @@
           <li>OAuth provider details if you use a social provider (Google account ID, public profile fields, and the OAuth token, stored encrypted at rest)</li>
           <li>Sign-in session tokens used to keep you authenticated</li>
         </ul>
-        <h3>12.2 — Financial data you enter</h3>
-        <p>The product is a private ledger. The information you record — transactions, account balances, categories, budgets, workspace settings — is stored to deliver the service back to you. We treat it as confidential and do not use it for advertising, recommendations, third-party model training, or any analytics beyond what is necessary to operate the product.</p>
-        <h3>12.3 — Where it lives</h3>
+        <h3>12.2 Financial data you enter</h3>
+        <p>The product is a private ledger. The information you record (transactions, account balances, categories, budgets, workspace settings) is stored to deliver the service back to you. We treat it as confidential and do not use it for advertising, recommendations, third-party model training, or any analytics beyond what is necessary to operate the product.</p>
+        <h3>12.3 Where it lives</h3>
         <p>The Financial Tracker is hosted on Vercel with a managed Neon Postgres database. Foreign-exchange snapshots are fetched from the Frankfurter API (a public ECB-backed service) and cached server-side. Magic-link emails are delivered by Resend.</p>
-        <h3>12.4 — Retention &amp; deletion</h3>
+        <h3>12.4 Retention &amp; deletion</h3>
         <p>Your data is retained for as long as your account remains active. You can request export or deletion at any time by contacting us at <a href="mailto:support@metricbase.org">support@metricbase.org</a>; deletion removes your user record, workspaces you own, and all associated transactions, accounts, categories, and budgets within 30 days, subject to legal retention obligations.</p>
-        <h3>12.5 — No financial advice</h3>
+        <h3>12.5 No financial advice</h3>
         <p>The Financial Tracker is a record-keeping tool. It does not provide investment, tax, accounting, or legal advice. See the <a href="https://metricbase.org/disclaimer">Disclaimer</a> and the in-product Terms.</p>
       </section>
 
       <section id="s12b">
         <span class="section-num">SECTION 12 · PRODUCTS</span>
         <h2>MetricBase World, Portabase, Bingkai &amp; PumpBid</h2>
-        <p>This section covers our other products. It applies in addition to — not instead of — the rest of this policy.</p>
-        <h3>12.6 — MetricBase World (world.metricbase.org)</h3>
+        <p>This section covers our other products. It applies in addition to, not instead of, the rest of this policy.</p>
+        <h3>12.6 MetricBase World (world.metricbase.org)</h3>
         <ul>
-          <li><strong>Identity</strong> — you sign in with a Solana wallet address or a Telegram account ID. Spectators are not identified. We do not ask for your name or email address to play.</li>
-          <li><strong>Game data</strong> — your character, inventory, progress, in-game messages and mail, and trades are stored to run the game.</li>
-          <li><strong>On-chain activity</strong> — token deposits, payouts, and any reward wallet you set involve the Solana blockchain, which is public and which we cannot alter or erase.</li>
+          <li><strong>Identity</strong>: you sign in with a Solana wallet address or a Telegram account ID. Spectators are not identified. We do not ask for your name or email address to play.</li>
+          <li><strong>Game data</strong>: your character, inventory, progress, in-game messages and mail, and trades are stored to run the game.</li>
+          <li><strong>On-chain activity</strong>: token deposits, payouts, and any reward wallet you set involve the Solana blockchain, which is public and which we cannot alter or erase.</li>
         </ul>
-        <h3>12.7 — Portabase (portabase.metricbase.org)</h3>
+        <h3>12.7 Portabase (portabase.metricbase.org)</h3>
         <ul>
-          <li><strong>Downloads</strong> — we count downloads per day and version. No personal information is stored with the count.</li>
-          <li><strong>The desktop app</strong> — Portabase runs on your own PC and tablet over your local network. Your keystrokes, pointer input, and deck settings stay on your devices. The app fetches the sponsor feed from our server to display ads.</li>
+          <li><strong>Downloads</strong>: we count downloads per day and version. No personal information is stored with the count.</li>
+          <li><strong>The desktop app</strong>: Portabase runs on your own PC and tablet over your local network. Your keystrokes, pointer input, and deck settings stay on your devices. The app fetches the sponsor feed from our server to display ads.</li>
         </ul>
-        <h3>12.8 — Bingkai (bingkai.metricbase.org)</h3>
+        <h3>12.8 Bingkai (bingkai.metricbase.org)</h3>
         <ul>
           <li><strong>Your photo never leaves your device.</strong> Frames are composited in your browser; the photo is not uploaded to our servers.</li>
-          <li><strong>Campaigns</strong> — organisers upload a frame image, a title, an organiser name, and optional text fields. There are no accounts; a campaign is managed through a private link. Open campaigns appear in the public directory unless the organiser opts out.</li>
-          <li><strong>Campaign statistics</strong> — views and downloads are stored as counts per hour, with the referring site reduced to its host name (for example, instagram.com). No IP address, cookie, or device identifier is stored with them.</li>
+          <li><strong>Campaigns</strong>: organisers upload a frame image, a title, an organiser name, and optional text fields. There are no accounts; a campaign is managed through a private link. Open campaigns appear in the public directory unless the organiser opts out.</li>
+          <li><strong>Campaign statistics</strong>: views and downloads are stored as counts per hour, with the referring site reduced to its host name (for example, instagram.com). No IP address, cookie, or device identifier is stored with them.</li>
         </ul>
-        <h3>12.9 — PumpBid (bid.metricbase.org)</h3>
+        <h3>12.9 PumpBid (bid.metricbase.org)</h3>
         <ul>
-          <li><strong>Accounts</strong> — if you sign in, we store your email address, display name, and the details of the sign-in provider you used (such as Google or X), plus the session records needed to keep you signed in.</li>
-          <li><strong>Bids</strong> — bids are Solana transfers to a public wallet with a memo. The sending wallet, amount, and memo are public on the blockchain, and the bid counts toward the public leaderboard.</li>
+          <li><strong>Accounts</strong>: if you sign in, we store your email address, display name, and the details of the sign-in provider you used (such as Google or X), plus the session records needed to keep you signed in.</li>
+          <li><strong>Bids</strong>: bids are Solana transfers to a public wallet with a memo. The sending wallet, amount, and memo are public on the blockchain, and the bid counts toward the public leaderboard.</li>
         </ul>
-        <h3>12.10 — Sponsor auctions, tips &amp; ad reports (Portabase and Bingkai)</h3>
+        <h3>12.10 Sponsor auctions, tips &amp; ad reports (Portabase and Bingkai)</h3>
         <ul>
-          <li><strong>Sponsors</strong> — a sponsor submits a name, link, logo, and ad text, and pays in USDC on Solana. The sending wallet and payment memo are public on the blockchain and are used to credit the bid.</li>
-          <li><strong>Ad reports</strong> — when you report an ad, we store a salted one-way hash of your IP address so each person is counted once. The IP address itself is not stored.</li>
+          <li><strong>Sponsors</strong>: a sponsor submits a name, link, logo, and ad text, and pays in USDC on Solana. The sending wallet and payment memo are public on the blockchain and are used to credit the bid.</li>
+          <li><strong>Ad reports</strong>: when you report an ad, we store a salted one-way hash of your IP address so each person is counted once. The IP address itself is not stored.</li>
           <li><strong>Blockchain data is permanent.</strong> We cannot delete or change transactions recorded on a public blockchain. Deletion requests apply to the data we hold on our own servers.</li>
         </ul>
-        <h3>12.11 — Where it lives</h3>
+        <h3>12.11 Where it lives</h3>
         <p>Portabase, Bingkai, and PumpBid are hosted on Vercel with managed Neon Postgres databases. MetricBase World runs on Vercel (client) and Railway (game server) with a Neon database. Blockchain data is read through Solana RPC providers. None of these products uses Google Analytics or advertising cookies.</p>
       </section>
 
@@ -504,7 +532,7 @@
           <span class="callout-label">Privacy Inquiries</span>
           <p>For any privacy-related question, request, or complaint:</p>
           <p><strong>Email:</strong> <a href="mailto:support@metricbase.org">support@metricbase.org</a></p>
-          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a> — select "Privacy" in the subject dropdown</p>
+          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a>: select "Privacy" in the subject dropdown</p>
         </div>
         <p>If we are unable to resolve your concern, you may also contact the Indonesian Ministry of Communication and Information Technology (Kominfo) or the supervisory authority in your jurisdiction.</p>
       </section>

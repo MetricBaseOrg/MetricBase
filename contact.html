@@ -54,7 +54,7 @@
     --white: #ffffff;
     --gray-1: #e5e5e5;
     --gray-2: #999999;
-    --gray-3: #555555;
+    --gray-3: #888888;
     --gray-4: #2a2a2a;
     --green: #5fa86c;
     --line: rgba(255,255,255,0.06);
@@ -77,7 +77,7 @@
   .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   .nav-mobile { display: none; flex-direction: column; margin: 0 -24px; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
   .nav-mobile.open { display: flex; }
-  .nav-mobile a { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; }
+  .nav-mobile a { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; font-weight: 600; }
   .nav-mobile a:hover { color: var(--gold); }
   .brand-mark { width: 38px; height: 38px; border: 1.5px solid var(--gold); transform: rotate(45deg); display: grid; place-items: center; position: relative; }
   .brand-mark::after { content: ''; position: absolute; inset: 6px; background: var(--gold); opacity: 0.4; }
@@ -85,8 +85,8 @@
   .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; line-height: 1; color: var(--white); border: none; }
   .brand-name:hover { color: var(--white); }
   .brand-name .gold { color: var(--gold); }
-  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-top: 4px; }
-  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-top: 4px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; font-weight: 600; }
   .nav-links a { color: var(--gray-2); border: none; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); }
@@ -104,7 +104,7 @@
 
   /* LEFT — CHANNELS */
   .channels { display: flex; flex-direction: column; gap: 28px; }
-  .channel-section h3 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gold); margin-bottom: 18px; font-weight: 500; }
+  .channel-section h3 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 18px; font-weight: 500; }
   .email-list { display: flex; flex-direction: column; }
   .email-row { display: grid; grid-template-columns: 200px 1fr; gap: 24px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
   .email-row:last-child { border-bottom: none; }
@@ -114,7 +114,7 @@
   .email-row .desc { font-size: 13px; color: var(--gray-2); line-height: 1.55; }
 
   .response-card { background: var(--bg-elev); border: 1px solid var(--line); border-left: 2px solid var(--green); padding: 22px 26px; }
-  .response-card .lbl { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--green); margin-bottom: 12px; display: block; font-weight: 500; }
+  .response-card .lbl { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--green); margin-bottom: 12px; display: block; font-weight: 500; }
   .response-card h4 { color: var(--white); font-size: 16px; font-weight: 700; margin-bottom: 12px; }
   .response-times { display: flex; flex-direction: column; gap: 10px; }
   .response-row { display: grid; grid-template-columns: 1fr auto; gap: 16px; font-size: 13px; }
@@ -124,7 +124,7 @@
   .social-row { display: flex; flex-wrap: wrap; gap: 10px; }
   .social-tile { padding: 14px 18px; background: var(--bg-card); border: 1px solid var(--line); display: flex; align-items: center; gap: 12px; font-size: 13px; color: var(--gray-1); transition: all 0.2s; border-bottom: 1px solid var(--line); }
   .social-tile:hover { border-color: var(--line-strong); background: var(--bg-elev); color: var(--white); }
-  .social-tile .platform { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 0.12em; }
+  .social-tile .platform { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gold); text-transform: uppercase; letter-spacing: 0.08em; }
   .social-tile .handle { font-weight: 500; }
 
   /* RIGHT — FORM */
@@ -132,7 +132,7 @@
   .form-card::before { content: 'CONTACT FORM'; position: absolute; top: -8px; left: 24px; background: var(--bg); padding: 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.25em; color: var(--gold); font-weight: 500; }
   .form-intro { color: var(--gray-2); font-size: 13px; line-height: 1.6; margin-bottom: 28px; }
   .field-group { margin-bottom: 20px; }
-  .field-label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-bottom: 8px; }
+  .field-label { display: block; font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-bottom: 8px; }
   .field-label .req { color: var(--gold); margin-left: 4px; }
   input[type="text"], input[type="email"], select, textarea {
     width: 100%;
@@ -143,13 +143,12 @@
     font-family: 'Manrope', sans-serif;
     font-size: 14px;
     transition: all 0.15s;
-    outline: none;
     border-radius: 0;
   }
   input:focus, select:focus, textarea:focus { border-color: var(--gold); background: var(--bg-card); }
   textarea { resize: vertical; min-height: 140px; line-height: 1.55; font-family: 'Manrope', sans-serif; }
   select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--gold) 50%), linear-gradient(135deg, var(--gold) 50%, transparent 50%); background-position: calc(100% - 18px) 50%, calc(100% - 13px) 50%; background-size: 5px 5px; background-repeat: no-repeat; padding-right: 38px; }
-  .submit-btn { width: 100%; background: var(--gold); color: var(--bg); border: none; padding: 14px 24px; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.2em; font-weight: 700; cursor: pointer; transition: all 0.15s; margin-top: 8px; }
+  .submit-btn { width: 100%; background: var(--gold); color: var(--bg); border: none; padding: 14px 24px; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; cursor: pointer; transition: all 0.15s; margin-top: 8px; }
   .submit-btn:hover { background: var(--gold-bright); }
   .submit-btn:active { transform: translateY(1px); }
   .form-note { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.05em; line-height: 1.6; }
@@ -167,12 +166,12 @@
   /* FOOTER */
   footer.doc-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--line); }
   .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
-  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
   .footer-col ul { list-style: none; padding: 0; }
   .footer-col li { margin-bottom: 8px; }
   .footer-col a { color: var(--gray-2); font-size: 13px; border: none; }
   .footer-col a:hover { color: var(--gold); }
-  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; }
+  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.08em; text-transform: uppercase; }
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
@@ -187,6 +186,24 @@
     h1.doc-title { font-size: 36px; }
     .form-card { padding: 28px 22px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -235,7 +252,7 @@
   <section class="doc-hero">
     <div class="doc-id">DOCUMENT · CONT-001 · GET IN TOUCH</div>
     <h1 class="doc-title">Get in <span class="accent">touch.</span></h1>
-    <p class="doc-intro">We read every message. Genuine questions about our research, editorial corrections, partnership proposals, press requests, and constructive feedback — all welcome. Pick the channel that fits.</p>
+    <p class="doc-intro">We read every message. Genuine questions about our research, editorial corrections, partnership proposals, press requests, and constructive feedback are all welcome. Pick the channel that fits.</p>
   </section>
 
   <div class="contact-layout">
@@ -333,7 +350,7 @@
           <div class="field-group">
             <label class="field-label" for="subject">Subject <span class="req">·</span></label>
             <select id="subject" name="subject" required>
-              <option value="">— Select a category —</option>
+              <option value="">Select a category</option>
               <option value="General Inquiry">General Inquiry</option>
               <option value="Editorial Correction">Editorial Correction</option>
               <option value="Privacy / Data Request">Privacy / Data Request</option>
@@ -353,7 +370,7 @@
           <!-- Honeypot anti-spam field (hidden from real users) -->
           <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
 
-          <button type="submit" class="submit-btn">Send Message →</button>
+          <button type="submit" class="submit-btn">Send message</button>
 
           <div class="form-note">
             By submitting, you agree to our <a href="https://metricbase.org/privacy">Privacy Policy</a>. Your information is used only to respond to your inquiry. We never share contact form submissions with third parties.
@@ -369,11 +386,11 @@
     <h3>What we can't help with</h3>
     <p>We are an editorial brand, not a financial advisor or service provider. To set expectations clearly, here are the kinds of messages we cannot respond to in a useful way:</p>
     <ul>
-      <li><strong style="color: var(--gold);">"Should I buy/sell [specific asset]?"</strong> — We do not provide personalized trading or investment advice. See our <a href="https://metricbase.org/disclaimer">Disclaimer</a> for the limits of our editorial product.</li>
-      <li><strong style="color: var(--gold);">Portfolio reviews or trade approval</strong> — We do not review individual portfolios or sign off on trade decisions.</li>
-      <li><strong style="color: var(--gold);">"Can you recover my lost crypto / hacked account?"</strong> — We are not a recovery service. Contact your exchange's support, then local authorities. Be wary of recovery scams.</li>
-      <li><strong style="color: var(--gold);">Tax or legal advice</strong> — Consult a licensed tax professional or lawyer in your jurisdiction.</li>
-      <li><strong style="color: var(--gold);">Shill requests for specific projects</strong> — We do not accept payment to cover specific assets. Sponsored content, where it exists, is clearly labeled within the article.</li>
+      <li><strong style="color: var(--gold);">"Should I buy/sell [specific asset]?"</strong> We do not provide personalized trading or investment advice. See our <a href="https://metricbase.org/disclaimer">Disclaimer</a> for the limits of our editorial product.</li>
+      <li><strong style="color: var(--gold);">Portfolio reviews or trade approval</strong> We do not review individual portfolios or sign off on trade decisions.</li>
+      <li><strong style="color: var(--gold);">"Can you recover my lost crypto / hacked account?"</strong> We are not a recovery service. Contact your exchange's support, then local authorities. Be wary of recovery scams.</li>
+      <li><strong style="color: var(--gold);">Tax or legal advice</strong> Consult a licensed tax professional or lawyer in your jurisdiction.</li>
+      <li><strong style="color: var(--gold);">Shill requests for specific projects</strong> We do not accept payment to cover specific assets. Sponsored content, where it exists, is clearly labeled within the article.</li>
     </ul>
     <p style="margin-top: 16px;">Questions in any of these categories will receive a polite redirect to our <a href="https://metricbase.org/disclaimer">Disclaimer</a> or to an appropriate qualified professional.</p>
   </section>

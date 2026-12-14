@@ -48,7 +48,7 @@
     --white: #ffffff;
     --gray-1: #e5e5e5;
     --gray-2: #999999;
-    --gray-3: #555555;
+    --gray-3: #888888;
     --gray-4: #2a2a2a;
     --bg-hover: #1c1c1c;
     --line: rgba(255,255,255,0.06);
@@ -71,8 +71,8 @@
   .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; line-height: 1; color: var(--white); border: none; }
   .brand-name:hover { color: var(--white); }
   .brand-name .gold { color: var(--gold); }
-  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-top: 4px; }
-  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-top: 4px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; font-weight: 600; }
   .nav-links a { color: var(--gray-2); border: none; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); }
@@ -83,7 +83,7 @@
   .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
   .nav-mobile { display: none; flex-direction: column; margin: 0 -24px; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
   .nav-mobile.open { display: flex; }
-  .nav-mobile a { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; }
+  .nav-mobile a { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; font-weight: 600; }
   .nav-mobile a:hover { color: var(--gold); }
   .nav-mobile a:last-child { border-bottom: none; }
 
@@ -96,7 +96,7 @@
   .doc-intro { color: var(--gray-1); font-size: 17px; line-height: 1.65; max-width: 640px; }
 
   /* SECTION HEADINGS */
-  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gold); margin-bottom: 18px; display: block; font-weight: 500; }
+  .section-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 18px; display: block; font-weight: 500; }
   h2.section-title { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(22px, 3.5vw, 34px); letter-spacing: -0.02em; color: var(--white); line-height: 1.15; margin-bottom: 20px; }
   .body-text { color: var(--gray-1); font-size: 15px; line-height: 1.75; margin-bottom: 16px; }
   .body-text:last-child { margin-bottom: 0; }
@@ -140,8 +140,8 @@
   .author-handle { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold); letter-spacing: 0.1em; margin-bottom: 18px; display: block; }
   .author-bio { color: var(--gray-1); font-size: 14px; line-height: 1.7; margin-bottom: 16px; }
   .author-credentials { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-  .credential-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; padding: 5px 12px; border: 1px solid var(--gray-4); color: var(--gray-2); background: var(--bg); }
-  .author-links { display: flex; gap: 16px; margin-top: 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; }
+  .credential-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; padding: 5px 12px; border: 1px solid var(--gray-4); color: var(--gray-2); background: var(--bg); }
+  .author-links { display: flex; gap: 16px; margin-top: 20px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em; }
   .author-links a { color: var(--gray-2); border: none; }
   .author-links a:hover { color: var(--gold); }
 
@@ -166,9 +166,9 @@
   .vertical-tile:hover { background: var(--bg-elev); }
   .vertical-num { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gold); letter-spacing: 0.2em; margin-bottom: 12px; display: block; }
   .vertical-name { font-weight: 800; font-size: 18px; color: var(--white); margin-bottom: 10px; letter-spacing: -0.01em; }
-  .vertical-domain { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gold-dim); margin-bottom: 14px; display: block; }
+  .vertical-domain { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gold); margin-bottom: 14px; display: block; }
   .vertical-desc { font-size: 13px; color: var(--gray-2); line-height: 1.65; flex: 1; margin-bottom: 20px; }
-  .vertical-link { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gray-2); border: none; transition: color 0.15s; }
+  .vertical-link { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); border: none; transition: color 0.15s; font-weight: 600; }
   .vertical-tile:hover .vertical-link { color: var(--gold); }
 
   /* PRINCIPLES GRID */
@@ -208,12 +208,12 @@
   /* FOOTER */
   footer.doc-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--line); }
   .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
-  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
   .footer-col ul { list-style: none; padding: 0; }
   .footer-col li { margin-bottom: 8px; }
   .footer-col a { color: var(--gray-2); font-size: 13px; border: none; }
   .footer-col a:hover { color: var(--gold); }
-  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; }
+  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.08em; text-transform: uppercase; }
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
@@ -231,6 +231,24 @@
     .author-card { padding: 28px 22px; }
     .principles-panel { padding: 28px 22px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -283,7 +301,7 @@
       <h2 class="section-title">Most financial media is incentive-misaligned.</h2>
       <p class="body-text">Sponsored token reviews. Paid "analysis" dressed as editorial. Traffic-optimised headlines that bury the actual signal. We started MetricBase because we got tired of reading it.</p>
       <p class="body-text">The premise is simple: data-driven research published with honest framing should be the baseline, not the exception. That's what every article, chart, and weekly brief on this network is built around.</p>
-      <p class="body-text">We cover three verticals — energy, crypto, Indonesian equities — because each one intersects with the others in ways mainstream coverage misses. A crude oil supply shock touches BTC miners. An IDX sector rotation reflects global macro. We read across all three, so our readers don't have to.</p>
+      <p class="body-text">We cover three verticals (energy, crypto, Indonesian equities) because each one intersects with the others in ways mainstream coverage misses. A crude oil supply shock touches BTC miners. An IDX sector rotation reflects global macro. We read across all three, so our readers don't have to.</p>
     </div>
     <div>
       <span class="section-label">What we are not</span>
@@ -309,12 +327,12 @@
     <span class="section-label">Behind the brand</span>
     <div class="author-card">
       <div class="author-photo">
-        <img src="assets/pfp.webp" alt="Bun — MetricBase mascot" loading="lazy" decoding="async">
+        <img src="assets/pfp.webp" alt="Bun, the MetricBase mascot" loading="lazy" decoding="async">
       </div>
       <div>
         <div class="author-name">Bun</div>
         <span class="author-handle">@MetricBase · Lead Analyst</span>
-        <p class="author-bio">MetricBase's chibi penguin mascot and lead analyst. Bun covers energy commodity markets, digital assets, and IDX equities — curious by nature, reactive to data, and unafraid to call a divergence when the numbers demand it.</p>
+        <p class="author-bio">MetricBase's chibi penguin mascot and lead analyst. Bun covers energy commodity markets, digital assets, and IDX equities: curious by nature, reactive to data, and unafraid to call a divergence when the numbers demand it.</p>
         <p class="author-bio">Built to represent the emotional retail trader: always watching the chart, always one EIA surprise away from recalibrating the entire thesis. Every brief and research piece published under the Bun byline is grounded in original data and honest framing.</p>
         <div class="author-credentials">
           <span class="credential-tag">Energy Markets</span>
@@ -325,7 +343,7 @@
         </div>
         <div class="author-links">
           <a href="https://x.com/MetricBase" target="_blank" rel="noopener">X / Twitter ↗</a>
-          <a href="https://metricbase.org/contact">Contact ↗</a>
+          <a href="https://metricbase.org/contact">Contact</a>
         </div>
       </div>
     </div>
@@ -337,21 +355,21 @@
     <h2 class="section-title">Three verticals.<br>One standard.</h2>
     <div class="verticals-grid">
       <div class="vertical-tile">
-        <span class="vertical-num">BLOG 01 — ENERGY</span>
+        <span class="vertical-num">BLOG 01 · ENERGY</span>
         <div class="vertical-name">Energy Markets</div>
         <span class="vertical-domain">energy.metricbase.org</span>
-        <p class="vertical-desc">Oil, gas, and global energy flows. Market structure, EIA and OPEC data, positioning shifts, and the macro forces driving commodity prices. The original vertical — the one that started the brand.</p>
+        <p class="vertical-desc">Oil, gas, and global energy flows. Market structure, EIA and OPEC data, positioning shifts, and the macro forces driving commodity prices. The original vertical, the one that started the brand.</p>
         <a href="https://energy.metricbase.org" class="vertical-link" target="_blank" rel="noopener">Visit ↗</a>
       </div>
       <div class="vertical-tile">
-        <span class="vertical-num">BLOG 02 — CRYPTO</span>
+        <span class="vertical-num">BLOG 02 · CRYPTO</span>
         <div class="vertical-name">Crypto &amp; Technology</div>
         <span class="vertical-domain">chain.metricbase.org</span>
         <p class="vertical-desc">Bitcoin, Ethereum, DeFi, and the on-chain signals that precede price action. Derivatives data, flow analysis, and blockchain infrastructure coverage without the hype.</p>
         <a href="https://chain.metricbase.org" class="vertical-link" target="_blank" rel="noopener">Visit ↗</a>
       </div>
       <div class="vertical-tile">
-        <span class="vertical-num">BLOG 03 — SAHAM</span>
+        <span class="vertical-num">BLOG 03 · SAHAM</span>
         <div class="vertical-name">Pasar Saham Indonesia</div>
         <span class="vertical-domain">saham.metricbase.org</span>
         <p class="vertical-desc">IDX equities, sector rotation, and macro positioning for Indonesian markets. Data-driven analysis for traders and investors following the local market.</p>
@@ -367,7 +385,7 @@
         <div class="principle">
           <span class="principle-num">01</span>
           <span class="principle-title">Data before narrative</span>
-          <span class="principle-text">Every claim is anchored to publicly verifiable data — EIA, OPEC, on-chain explorers, exchange APIs, or official IDX filings. We cite our sources. Always.</span>
+          <span class="principle-text">Every claim is anchored to publicly verifiable data: EIA, OPEC, on-chain explorers, exchange APIs, or official IDX filings. We cite our sources. Always.</span>
         </div>
         <div class="principle">
           <span class="principle-num">02</span>
@@ -401,7 +419,7 @@
   <!-- AI DISCLOSURE -->
   <div class="disclosure-card">
     <p><strong>On the use of AI tools:</strong> Articles on MetricBase may be drafted with the assistance of AI writing tools. Every published piece is reviewed, edited, fact-checked against primary sources, and finalized by a named human author before publication. AI-generated text that we cannot verify is not published.</p>
-    <p>We treat AI as a drafting and research assistant, not as an author. The analysis, the sourcing decisions, and the editorial judgment on any given article are human. If you spot a factual error — AI-related or otherwise — use the <a href="https://metricbase.org/contact">editorial correction channel</a> and we will investigate.</p>
+    <p>We treat AI as a drafting and research assistant, not as an author. The analysis, the sourcing decisions, and the editorial judgment on any given article are human. If you spot a factual error, AI-related or otherwise, use the <a href="https://metricbase.org/contact">editorial correction channel</a> and we will investigate.</p>
   </div>
 
   <footer class="doc-footer">

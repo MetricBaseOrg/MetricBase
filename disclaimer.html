@@ -8,14 +8,14 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://metricbase.org/disclaimer">
 <meta property="og:title" content="Disclaimer · MetricBase">
-<meta property="og:description" content="MetricBase content is for informational and educational purposes only — not financial advice.">
+<meta property="og:description" content="MetricBase content is for informational and educational purposes only, not financial advice.">
 <meta property="og:url" content="https://metricbase.org/disclaimer">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://metricbase.org/assets/og-image.webp">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@MetricBase">
 <meta name="twitter:title" content="Disclaimer · MetricBase">
-<meta name="twitter:description" content="MetricBase content is for informational and educational purposes only — not financial advice.">
+<meta name="twitter:description" content="MetricBase content is for informational and educational purposes only, not financial advice.">
 <meta name="twitter:image" content="https://metricbase.org/assets/og-image.webp">
 <script type="application/ld+json">
 {
@@ -53,7 +53,7 @@
     --white: #ffffff;
     --gray-1: #e5e5e5;
     --gray-2: #999999;
-    --gray-3: #555555;
+    --gray-3: #888888;
     --gray-4: #2a2a2a;
     --red: #e85a4f;
     --amber: #d9a441;
@@ -75,11 +75,21 @@
   .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; line-height: 1; color: var(--white); border: none; }
   .brand-name:hover { color: var(--white); }
   .brand-name .gold { color: var(--gold); }
-  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-top: 4px; }
-  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-top: 4px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; font-weight: 600; }
   .nav-links a { color: var(--gray-2); border: none; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; -webkit-tap-highlight-color: transparent; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-1); transition: 0.22s; transform-origin: center; }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; flex-direction: column; margin: 0 -24px; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
+  .nav-mobile.open { display: flex; }
+  .nav-mobile a { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; font-weight: 600; }
+  .nav-mobile a:hover { color: var(--gold); }
+  .nav-mobile a:last-child { border-bottom: none; }
   .doc-hero { margin-bottom: 40px; max-width: 880px; }
   .doc-id { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--red); letter-spacing: 0.22em; margin-bottom: 18px; display: flex; align-items: center; gap: 12px; }
   .doc-id::before { content: ''; width: 24px; height: 1px; background: var(--red); }
@@ -87,7 +97,7 @@
   h1.doc-title .accent { color: var(--gold); }
   .doc-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 11px; padding-top: 22px; border-top: 1px dashed var(--gray-4); }
   .doc-meta-item { display: flex; flex-direction: column; gap: 4px; }
-  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.18em; font-size: 9px; }
+  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.08em; font-size: 9px; }
   .doc-meta-val { color: var(--white); font-weight: 500; }
   .alert-banner { background: linear-gradient(135deg, rgba(232, 90, 79, 0.08), rgba(232, 90, 79, 0.03)); border: 1px solid rgba(232, 90, 79, 0.35); padding: 28px 32px; margin-bottom: 56px; position: relative; }
   .alert-banner::before { content: 'STATUTORY NOTICE'; position: absolute; top: -8px; left: 24px; background: var(--bg); padding: 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.25em; color: var(--red); font-weight: 500; }
@@ -96,7 +106,7 @@
   .alert-banner p { color: var(--gray-1); font-size: 14px; line-height: 1.7; max-width: 720px; }
   .doc-layout { display: grid; grid-template-columns: 260px 1fr; gap: 64px; align-items: flex-start; }
   .toc { position: sticky; top: 32px; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
-  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .toc ol { list-style: none; counter-reset: toc; }
   .toc li { counter-increment: toc; padding: 6px 0; }
   .toc a { display: flex; gap: 12px; color: var(--gray-2); border: none; line-height: 1.5; }
@@ -117,21 +127,21 @@
   .doc-body li { font-size: 15px; color: var(--gray-1); margin-bottom: 8px; line-height: 1.65; }
   .doc-body li::marker { color: var(--gold-dim); }
   .risk-block { background: var(--bg-elev); border: 1px solid var(--line); border-left: 2px solid var(--red); padding: 22px 26px; margin: 24px 0; }
-  .risk-block .risk-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--red); margin-bottom: 12px; display: block; font-weight: 500; }
+  .risk-block .risk-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--red); margin-bottom: 12px; display: block; font-weight: 500; }
   .risk-block h3 { color: var(--white); margin-top: 0; margin-bottom: 14px; font-size: 17px; }
   .risk-block ul { margin-bottom: 0; }
   .callout { background: var(--bg-elev); border: 1px solid var(--line); border-left: 2px solid var(--gold); padding: 20px 24px; margin: 24px 0; }
   .callout p { margin-bottom: 8px; }
   .callout p:last-child { margin-bottom: 0; }
-  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 10px; display: block; }
+  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 10px; display: block; }
   footer.doc-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--line); }
   .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
-  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
   .footer-col ul { list-style: none; padding: 0; }
   .footer-col li { margin-bottom: 8px; }
   .footer-col a { color: var(--gray-2); font-size: 13px; border: none; }
   .footer-col a:hover { color: var(--gold); }
-  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; }
+  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.08em; text-transform: uppercase; }
   @media (max-width: 900px) {
     .doc-layout { grid-template-columns: 1fr; gap: 32px; }
     .toc { position: relative; top: 0; padding: 20px; background: var(--bg-elev); border: 1px solid var(--line); }
@@ -142,6 +152,24 @@
     body { padding: 20px 14px 60px; }
     h1.doc-title { font-size: 36px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -199,7 +227,7 @@
   <!-- ALERT BANNER -->
   <section class="alert-banner">
     <h3>This is <span class="red">NOT financial advice.</span></h3>
-    <p>Nothing published on MetricBase — across any vertical, channel, or format — constitutes financial, investment, tax, legal, or accounting advice. Content is for informational and educational purposes only. Markets are risky. Past performance does not predict future results. You alone are responsible for your financial decisions.</p>
+    <p>Nothing published on MetricBase, across any vertical, channel, or format, constitutes financial, investment, tax, legal, or accounting advice. Content is for informational and educational purposes only. Markets are risky. Past performance does not predict future results. You alone are responsible for your financial decisions.</p>
   </section>
 
   <div class="doc-layout">
@@ -229,7 +257,7 @@
       <section id="s1">
         <span class="section-num">SECTION 01</span>
         <h2>General disclaimer</h2>
-        <p>All content published on MetricBase — including articles, charts, analyses, data visualizations, the Bun illustrations, newsletter editions, comments, and social media posts originating from any official MetricBase channel — is provided <strong class="warn">strictly for informational and educational purposes</strong>.</p>
+        <p>All content published on MetricBase, including articles, charts, analyses, data visualizations, the Bun illustrations, newsletter editions, comments, and social media posts originating from any official MetricBase channel, is provided <strong class="warn">strictly for informational and educational purposes</strong>.</p>
         <p>Nothing on these properties constitutes:</p>
         <ul>
           <li>Financial advice</li>
@@ -258,7 +286,7 @@
         <p>Markets are inherently uncertain. Strategies that worked in the past may not work in the future. References to specific assets, tickers, contracts, projects, or chains do not constitute recommendations. Backtest performance is not live performance. Anecdotal trade examples do not generalize.</p>
         <div class="callout">
           <span class="callout-label">Statistical Reality</span>
-          <p>Most retail traders, in most asset classes, lose money over time. Empirical studies consistently show retail losses ranging from 70% to 95% depending on the instrument and timeframe. Read every claim of trading "edge" — including ours — with this base rate in mind.</p>
+          <p>Most retail traders, in most asset classes, lose money over time. Empirical studies consistently show retail losses ranging from 70% to 95% depending on the instrument and timeframe. Read every claim of trading "edge", including ours, with this base rate in mind.</p>
         </div>
       </section>
 
@@ -268,7 +296,7 @@
         <p>Each of the asset classes we cover carries substantial and category-specific risk. The lists below are <strong>not exhaustive</strong>.</p>
 
         <div class="risk-block">
-          <span class="risk-label">4.1 — Cryptocurrency &amp; digital assets</span>
+          <span class="risk-label">4.1 Cryptocurrency &amp; digital assets</span>
           <h3>Crypto risk</h3>
           <p>Cryptocurrency and digital asset markets are extremely volatile, largely unregulated in many jurisdictions, and carry substantial risk including:</p>
           <ul>
@@ -286,7 +314,7 @@
         </div>
 
         <div class="risk-block">
-          <span class="risk-label">4.2 — Equity markets (saham)</span>
+          <span class="risk-label">4.2 Equity markets (saham)</span>
           <h3>Stock market risk</h3>
           <p>Investing in stocks, including Indonesian equities listed on the Indonesia Stock Exchange (IDX), carries risk including:</p>
           <ul>
@@ -303,7 +331,7 @@
         </div>
 
         <div class="risk-block">
-          <span class="risk-label">4.3 — Energy commodities &amp; derivatives</span>
+          <span class="risk-label">4.3 Energy commodities &amp; derivatives</span>
           <h3>Energy market risk</h3>
           <p>Commodities including crude oil, natural gas, refined products, and related derivatives involve substantial risk including:</p>
           <ul>
@@ -319,7 +347,7 @@
         </div>
 
         <div class="risk-block">
-          <span class="risk-label">4.4 — Leverage and derivatives (all asset classes)</span>
+          <span class="risk-label">4.4 Leverage and derivatives (all asset classes)</span>
           <h3>Leverage risk</h3>
           <p>Margin trading, futures, perpetuals, options, and other leveraged instruments amplify both gains and losses. You can <strong class="warn">lose more than your initial deposit</strong>. Margin calls and forced liquidations are common features of leveraged trading.</p>
           <p>Leveraged instruments are unsuitable for most retail participants. If you do not fully understand how leverage affects margin, liquidation prices, funding rates, and tax outcomes, do not use them.</p>
@@ -338,7 +366,7 @@
       <section id="s6">
         <span class="section-num">SECTION 06</span>
         <h2>Forward-looking statements</h2>
-        <p>Some content contains forward-looking statements — predictions, projections, scenarios, expectations, or speculation about future market behavior, regulation, technology, or events.</p>
+        <p>Some content contains forward-looking statements: predictions, projections, scenarios, expectations, or speculation about future market behavior, regulation, technology, or events.</p>
         <p>Forward-looking statements are <strong>inherently uncertain</strong>. They are based on assumptions, models, and information available at the time of publication. Actual results may differ materially from those projected. Do not rely on forward-looking statements as factual or as the basis for action.</p>
       </section>
 
@@ -346,14 +374,14 @@
         <span class="section-num">SECTION 07</span>
         <h2>External links</h2>
         <p>MetricBase content frequently links to external sources, including official exchange documentation, government publications, academic papers, news outlets, and third-party tools. We do not endorse, control, or guarantee the accuracy, completeness, or availability of external content.</p>
-        <p>External resources are linked because we found them informative or relevant to the discussion — not because we vouch for them. Access third-party content at your own risk, subject to that site's terms and privacy policy.</p>
+        <p>External resources are linked because we found them informative or relevant to the discussion, not because we vouch for them. Access third-party content at your own risk, subject to that site's terms and privacy policy.</p>
       </section>
 
       <section id="s8">
         <span class="section-num">SECTION 08</span>
         <h2>Errors and omissions</h2>
         <p>We strive for accuracy. Errors nonetheless occur. We do not warrant the completeness, accuracy, reliability, suitability, or availability of information published on the Services.</p>
-        <p>Corrections are made when errors are identified. Significant corrections — those that materially change the meaning, conclusion, or recommendation of an article — are noted in a "Correction" block at the bottom of the affected article, with the date of correction.</p>
+        <p>Corrections are made when errors are identified. Significant corrections (those that materially change the meaning, conclusion, or recommendation of an article) are noted in a "Correction" block at the bottom of the affected article, with the date of correction.</p>
         <p>If you spot a factual error, please contact us via <a href="https://metricbase.org/contact">metricbase.org/contact</a> with "Editorial Correction" in the subject. We appreciate it.</p>
       </section>
 
@@ -368,7 +396,7 @@
         <span class="section-num">SECTION 10</span>
         <h2>AI-assisted content</h2>
         <p>In line with our commitment to editorial transparency, we disclose that some MetricBase content may be drafted with the assistance of AI tools (large language models, image generators, data summarizers).</p>
-        <p><strong>Every published piece is reviewed, edited, fact-checked, and finalized by a named human author before publication.</strong> AI is used as a research assistant, drafting tool, and visual generation aid — most notably for producing the Bun mascot illustrations. Editorial responsibility for accuracy, framing, and judgment rests entirely with the named author of each article.</p>
+        <p><strong>Every published piece is reviewed, edited, fact-checked, and finalized by a named human author before publication.</strong> AI is used as a research assistant, drafting tool, and visual generation aid, most notably for producing the Bun mascot illustrations. Editorial responsibility for accuracy, framing, and judgment rests entirely with the named author of each article.</p>
         <p>We do not publish content that is purely AI-generated and untouched by human editorial review.</p>
       </section>
 
@@ -398,13 +426,13 @@
         <span class="section-num">SECTION 12 · APPS</span>
         <h2>MetricBase Apps · Financial Tracker</h2>
         <p>This disclaimer extends explicitly to <strong>apps.metricbase.org</strong>, including the Financial Tracker SaaS.</p>
-        <h3>12a.1 — A tool, not advice</h3>
-        <p>The Financial Tracker is a private record-keeping tool. It records what <em>you</em> tell it. It does not verify, audit, reconcile against bank statements, or otherwise validate the accuracy of the data you enter. The reports, charts, budgets, and dashboards it produces are mechanical aggregates of your inputs — nothing more.</p>
-        <h3>12a.2 — Not investment, tax, or accounting advice</h3>
+        <h3>12a.1 A tool, not advice</h3>
+        <p>The Financial Tracker is a private record-keeping tool. It records what <em>you</em> tell it. It does not verify, audit, reconcile against bank statements, or otherwise validate the accuracy of the data you enter. The reports, charts, budgets, and dashboards it produces are mechanical aggregates of your inputs, nothing more.</p>
+        <h3>12a.2 Not investment, tax, or accounting advice</h3>
         <p>Nothing in the Financial Tracker constitutes investment, tax, accounting, or legal advice. P&amp;L statements, balance sheets, and FX conversions are informational summaries. They are not substitutes for advice from a licensed accountant, tax preparer, or financial advisor, and they are not suitable as the sole basis for tax filing, audit response, or any regulated reporting.</p>
-        <h3>12a.3 — FX rates are snapshots</h3>
+        <h3>12a.3 FX rates are snapshots</h3>
         <p>Foreign exchange rates used by the Financial Tracker are sourced from public APIs (Frankfurter / ECB) at the time a transaction is recorded. They are not real-time, are not guaranteed accurate, and may differ from the rate your bank or broker actually applied. Rates from official sources for tax or regulatory purposes should be obtained from those sources, not from this product.</p>
-        <h3>12a.4 — Beta status &amp; data loss risk</h3>
+        <h3>12a.4 Beta status &amp; data loss risk</h3>
         <p>The Financial Tracker is in open beta. Schema changes, outages, accidental data loss, or migration issues are possible. <strong>Export your data regularly</strong> using the CSV / PDF export features. We are not liable for losses arising from reliance on the product as a sole system of record.</p>
       </section>
 
@@ -415,7 +443,7 @@
           <span class="callout-label">Editorial Inquiries</span>
           <p>For corrections, editorial concerns, or questions about this Disclaimer:</p>
           <p><strong>Email:</strong> <a href="mailto:support@metricbase.org">support@metricbase.org</a></p>
-          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a> — select "Editorial Correction" in the subject dropdown</p>
+          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a>: select "Editorial Correction" in the subject dropdown</p>
         </div>
       </section>
 

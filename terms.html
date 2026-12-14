@@ -53,7 +53,7 @@
     --white: #ffffff;
     --gray-1: #e5e5e5;
     --gray-2: #999999;
-    --gray-3: #555555;
+    --gray-3: #888888;
     --gray-4: #2a2a2a;
     --line: rgba(255,255,255,0.06);
     --line-strong: rgba(201, 168, 76, 0.3);
@@ -74,11 +74,21 @@
   .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; line-height: 1; color: var(--white); border: none; }
   .brand-name:hover { color: var(--white); }
   .brand-name .gold { color: var(--gold); }
-  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-top: 4px; }
-  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-top: 4px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; font-weight: 600; }
   .nav-links a { color: var(--gray-2); border: none; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; -webkit-tap-highlight-color: transparent; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-1); transition: 0.22s; transform-origin: center; }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; flex-direction: column; margin: 0 -24px; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
+  .nav-mobile.open { display: flex; }
+  .nav-mobile a { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; font-weight: 600; }
+  .nav-mobile a:hover { color: var(--gold); }
+  .nav-mobile a:last-child { border-bottom: none; }
   .doc-hero { margin-bottom: 56px; max-width: 880px; }
   .doc-id { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gold); letter-spacing: 0.22em; margin-bottom: 18px; display: flex; align-items: center; gap: 12px; }
   .doc-id::before { content: ''; width: 24px; height: 1px; background: var(--gold); }
@@ -86,11 +96,11 @@
   h1.doc-title .accent { color: var(--gold); }
   .doc-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 11px; padding-top: 22px; border-top: 1px dashed var(--gray-4); }
   .doc-meta-item { display: flex; flex-direction: column; gap: 4px; }
-  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.18em; font-size: 9px; }
+  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.08em; font-size: 9px; }
   .doc-meta-val { color: var(--white); font-weight: 500; }
   .doc-layout { display: grid; grid-template-columns: 260px 1fr; gap: 64px; align-items: flex-start; }
   .toc { position: sticky; top: 32px; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
-  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .toc ol { list-style: none; counter-reset: toc; }
   .toc li { counter-increment: toc; padding: 6px 0; }
   .toc a { display: flex; gap: 12px; color: var(--gray-2); border: none; line-height: 1.5; }
@@ -113,15 +123,15 @@
   .callout { background: var(--bg-elev); border: 1px solid var(--line); border-left: 2px solid var(--gold); padding: 20px 24px; margin: 24px 0; }
   .callout p { margin-bottom: 8px; }
   .callout p:last-child { margin-bottom: 0; }
-  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 10px; display: block; }
+  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 10px; display: block; }
   footer.doc-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--line); }
   .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
-  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
   .footer-col ul { list-style: none; padding: 0; }
   .footer-col li { margin-bottom: 8px; }
   .footer-col a { color: var(--gray-2); font-size: 13px; border: none; }
   .footer-col a:hover { color: var(--gold); }
-  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; }
+  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.08em; text-transform: uppercase; }
   @media (max-width: 900px) {
     .doc-layout { grid-template-columns: 1fr; gap: 32px; }
     .toc { position: relative; top: 0; padding: 20px; background: var(--bg-elev); border: 1px solid var(--line); }
@@ -132,6 +142,24 @@
     body { padding: 20px 14px 60px; }
     h1.doc-title { font-size: 36px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -227,17 +255,17 @@
         <h2>About MetricBase</h2>
         <p>MetricBase is a content brand publishing analysis, commentary, and education across three editorial verticals: energy markets, cryptocurrency and blockchain, and Indonesian equities. The Services include:</p>
         <ul>
-          <li><strong>metricbase.org</strong> — root content portal and journal</li>
-          <li><strong>energy.metricbase.org</strong> — Energy Markets vertical</li>
-          <li><strong>chain.metricbase.org</strong> — Crypto &amp; Technology vertical</li>
-          <li><strong>saham.metricbase.org</strong> — Pasar Saham Indonesia vertical</li>
-          <li><strong>subs.metricbase.org</strong> — newsletter</li>
-          <li><strong>og.metricbase.org</strong> — tools</li>
-          <li><strong>apps.metricbase.org</strong> — MetricBase Apps, including the Financial Tracker</li>
-          <li><strong>world.metricbase.org</strong> — MetricBase World, a browser-based game</li>
-          <li><strong>portabase.metricbase.org</strong> — Portabase downloads and sponsor board</li>
-          <li><strong>bingkai.metricbase.org</strong> — Bingkai, a twibbon campaign frame tool</li>
-          <li><strong>bid.metricbase.org</strong> — PumpBid, the @metricbase X header seat auction</li>
+          <li><strong>metricbase.org</strong>: root content portal and journal</li>
+          <li><strong>energy.metricbase.org</strong>: Energy Markets vertical</li>
+          <li><strong>chain.metricbase.org</strong>: Crypto &amp; Technology vertical</li>
+          <li><strong>saham.metricbase.org</strong>: Pasar Saham Indonesia vertical</li>
+          <li><strong>subs.metricbase.org</strong>: newsletter</li>
+          <li><strong>og.metricbase.org</strong>: tools</li>
+          <li><strong>apps.metricbase.org</strong>: MetricBase Apps, including the Financial Tracker</li>
+          <li><strong>world.metricbase.org</strong>: MetricBase World, a browser-based game</li>
+          <li><strong>portabase.metricbase.org</strong>: Portabase downloads and sponsor board</li>
+          <li><strong>bingkai.metricbase.org</strong>: Bingkai, a twibbon campaign frame tool</li>
+          <li><strong>bid.metricbase.org</strong>: PumpBid, the @metricbase X header seat auction</li>
         </ul>
         <p>References to "<strong>MetricBase</strong>," "<strong>we</strong>," "<strong>us</strong>," and "<strong>our</strong>" mean the operator of these properties. References to "<strong>you</strong>" and "<strong>your</strong>" mean any visitor, reader, subscriber, or other user of the Services.</p>
       </section>
@@ -258,9 +286,9 @@
       <section id="s4">
         <span class="section-num">SECTION 04</span>
         <h2>Intellectual property</h2>
-        <h3>4.1 — Our content</h3>
-        <p>All content published on the Services — including articles, illustrations (notably the <strong>"Bun"</strong> mascot character and related artwork), charts, data visualizations, code, layouts, design elements, logos, and trademarks — is owned by MetricBase or licensed to MetricBase. All rights are reserved unless otherwise stated.</p>
-        <h3>4.2 — License to you</h3>
+        <h3>4.1 Our content</h3>
+        <p>All content published on the Services, including articles, illustrations (notably the <strong>"Bun"</strong> mascot character and related artwork), charts, data visualizations, code, layouts, design elements, logos, and trademarks, is owned by MetricBase or licensed to MetricBase. All rights are reserved unless otherwise stated.</p>
+        <h3>4.2 License to you</h3>
         <p>We grant you a limited, non-exclusive, non-transferable, revocable license to access and use the Services for personal, non-commercial purposes only. This license does <strong>not</strong> permit you to:</p>
         <ul>
           <li>Reproduce, copy, mirror, or distribute content in whole or in substantial part</li>
@@ -271,8 +299,8 @@
           <li>Resell, sublicense, or commercially exploit access to the Services</li>
         </ul>
         <p>Brief quotations of our content, with proper attribution and a link to the original article, are permitted under standard fair-use and fair-dealing principles.</p>
-        <h3>4.3 — User content</h3>
-        <p>If you submit content to the Services — comments, replies, newsletter feedback, contact form submissions, or any other content — you grant MetricBase a perpetual, worldwide, royalty-free, sublicensable, non-exclusive license to use, reproduce, modify, adapt, publish, translate, distribute, and display that content in connection with the Services and our business activities.</p>
+        <h3>4.3 User content</h3>
+        <p>If you submit content to the Services (comments, replies, newsletter feedback, contact form submissions, or any other content), you grant MetricBase a perpetual, worldwide, royalty-free, sublicensable, non-exclusive license to use, reproduce, modify, adapt, publish, translate, distribute, and display that content in connection with the Services and our business activities.</p>
         <p>You represent and warrant that:</p>
         <ul>
           <li>You own or have all necessary rights to the content you submit</li>
@@ -325,7 +353,7 @@
       <section id="s9">
         <span class="section-num">SECTION 09</span>
         <h2>Limitation of liability</h2>
-        <div class="uppercase-block"><strong>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW</strong>, MetricBase and its operators, contributors, officers, employees, agents, and licensors shall not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages — including without limitation loss of profits, revenue, data, goodwill, or other intangible losses — arising out of or in connection with:</div>
+        <div class="uppercase-block"><strong>TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW</strong>, MetricBase and its operators, contributors, officers, employees, agents, and licensors shall not be liable for any indirect, incidental, special, consequential, exemplary, or punitive damages, including without limitation loss of profits, revenue, data, goodwill, or other intangible losses, arising out of or in connection with:</div>
         <ul>
           <li>Your use of, or inability to use, the Services</li>
           <li>Any reliance you place on content published on the Services</li>
@@ -353,8 +381,8 @@
       <section id="s11">
         <span class="section-num">SECTION 11</span>
         <h2>Termination</h2>
-        <p>We may suspend or terminate your access to the Services, in whole or in part, at any time, with or without notice, for any reason — including breach of these Terms.</p>
-        <p>Sections that by their nature should survive termination — including those concerning intellectual property, user content licenses, disclaimers, limitation of liability, indemnification, governing law, and dispute resolution — will continue in effect after termination.</p>
+        <p>We may suspend or terminate your access to the Services, in whole or in part, at any time, with or without notice, for any reason, including breach of these Terms.</p>
+        <p>Sections that by their nature should survive termination, including those concerning intellectual property, user content licenses, disclaimers, limitation of liability, indemnification, governing law, and dispute resolution, will continue in effect after termination.</p>
       </section>
 
       <section id="s12">
@@ -371,16 +399,16 @@
         <p>These Terms and any dispute arising out of or in connection with them are governed by the laws of the <strong>Republic of Indonesia</strong>, without regard to its conflict of law principles.</p>
         <p>The following Indonesian laws are particularly relevant:</p>
         <ul>
-          <li><strong>UU 28/2014</strong> — Hak Cipta (Copyright Law)</li>
-          <li><strong>UU 19/2016</strong> — Informasi dan Transaksi Elektronik (Electronic Information and Transactions / ITE Law)</li>
-          <li><strong>UU 27/2022</strong> — Pelindungan Data Pribadi (Personal Data Protection / UU PDP)</li>
+          <li><strong>UU 28/2014</strong>: Hak Cipta (Copyright Law)</li>
+          <li><strong>UU 19/2016</strong>: Informasi dan Transaksi Elektronik (Electronic Information and Transactions / ITE Law)</li>
+          <li><strong>UU 27/2022</strong>: Pelindungan Data Pribadi (Personal Data Protection / UU PDP)</li>
         </ul>
       </section>
 
       <section id="s14">
         <span class="section-num">SECTION 14</span>
         <h2>Dispute resolution</h2>
-        <p>Any dispute, controversy, or claim arising from or in connection with these Terms — including their existence, validity, or termination — shall be resolved as follows:</p>
+        <p>Any dispute, controversy, or claim arising from or in connection with these Terms, including their existence, validity, or termination, shall be resolved as follows:</p>
         <ol>
           <li><strong>Good-faith negotiation.</strong> The parties will first attempt to resolve the dispute through good-faith negotiation, initiated by written notice from one party to the other.</li>
           <li><strong>Arbitration.</strong> If unresolved within thirty (30) days, the dispute shall be submitted to the Indonesian National Arbitration Board (<strong>BANI</strong>) for binding arbitration in Jakarta, conducted in Indonesian and English, in accordance with the BANI rules then in effect. The arbitral award shall be final and binding.</li>
@@ -405,18 +433,18 @@
       <section id="s16a">
         <span class="section-num">SECTION 16 · APPS</span>
         <h2>MetricBase Apps · Financial Tracker</h2>
-        <p>This section applies in addition to the rest of these Terms when you use <strong>apps.metricbase.org</strong>, including the Financial Tracker SaaS. Where this section conflicts with the rest of these Terms, this section controls — but only with respect to apps.metricbase.org.</p>
-        <h3>16a.1 — Beta status</h3>
+        <p>This section applies in addition to the rest of these Terms when you use <strong>apps.metricbase.org</strong>, including the Financial Tracker SaaS. Where this section conflicts with the rest of these Terms, this section controls, but only with respect to apps.metricbase.org.</p>
+        <h3>16a.1 Beta status</h3>
         <p>The Financial Tracker is currently in open beta. Features, pricing, data model, and availability may change at any time without notice. You should not rely on the Financial Tracker as the sole system of record for any regulated, tax, or audit-critical workflow.</p>
-        <h3>16a.2 — Your account &amp; data</h3>
+        <h3>16a.2 Your account &amp; data</h3>
         <p>You are responsible for the accuracy of any data you record (transactions, accounts, balances, FX overrides, budgets, categories). You retain ownership of the financial data you enter; we operate the storage and processing on your behalf. You are responsible for keeping your sign-in credentials confidential.</p>
-        <h3>16a.3 — Acceptable use</h3>
+        <h3>16a.3 Acceptable use</h3>
         <p>You may use the Financial Tracker only for lawful, personal, or internal-business record-keeping. You may not use it to conceal proceeds of crime, evade tax or regulatory obligations, or process personal information of third parties without their consent or another lawful basis.</p>
-        <h3>16a.4 — No financial, tax, or accounting advice</h3>
+        <h3>16a.4 No financial, tax, or accounting advice</h3>
         <p>The Financial Tracker generates reports, charts, and category aggregates from the data you provide. Nothing it outputs is investment, tax, accounting, or legal advice. For statutory reporting, consult a licensed professional. See the <a href="https://metricbase.org/disclaimer">Disclaimer</a>.</p>
-        <h3>16a.5 — Service level &amp; availability</h3>
+        <h3>16a.5 Service level &amp; availability</h3>
         <p>The Financial Tracker is provided "as is" during the open beta. We do not commit to any uptime, recovery time, or data retention SLA. We take reasonable measures to protect your data (TLS, access controls, encrypted-at-rest storage), but we do not guarantee absence of outages, data loss, or unauthorized access. You should export your data periodically (CSV / PDF export is built in).</p>
-        <h3>16a.6 — Termination &amp; deletion</h3>
+        <h3>16a.6 Termination &amp; deletion</h3>
         <p>You may close your account and request deletion of all associated data at any time by emailing <a href="mailto:support@metricbase.org">support@metricbase.org</a>. We may suspend or terminate access for violations of these Terms or for sustained inactivity in the open-beta period, with reasonable prior notice where practicable.</p>
       </section>
 
@@ -449,7 +477,7 @@
           <span class="callout-label">Legal Inquiries</span>
           <p>For questions about these Terms, intellectual property claims, or legal correspondence:</p>
           <p><strong>Email:</strong> <a href="mailto:support@metricbase.org">support@metricbase.org</a></p>
-          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a> — select "Legal" in the subject dropdown</p>
+          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a>: select "Legal" in the subject dropdown</p>
         </div>
       </section>
 

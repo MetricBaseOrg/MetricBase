@@ -53,7 +53,7 @@
     --white: #ffffff;
     --gray-1: #e5e5e5;
     --gray-2: #999999;
-    --gray-3: #555555;
+    --gray-3: #888888;
     --gray-4: #2a2a2a;
     --line: rgba(255,255,255,0.06);
     --line-strong: rgba(201, 168, 76, 0.3);
@@ -83,11 +83,21 @@
   .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; line-height: 1; color: var(--white); border: none; }
   .brand-name:hover { color: var(--white); }
   .brand-name .gold { color: var(--gold); }
-  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-top: 4px; }
-  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-top: 4px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; font-weight: 600; }
   .nav-links a { color: var(--gray-2); border: none; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; -webkit-tap-highlight-color: transparent; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-1); transition: 0.22s; transform-origin: center; }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; flex-direction: column; margin: 0 -24px; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
+  .nav-mobile.open { display: flex; }
+  .nav-mobile a { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; font-weight: 600; }
+  .nav-mobile a:hover { color: var(--gold); }
+  .nav-mobile a:last-child { border-bottom: none; }
 
   /* HERO */
   .doc-hero { margin-bottom: 56px; max-width: 880px; }
@@ -97,7 +107,7 @@
   h1.doc-title .accent { color: var(--gold); }
   .doc-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 11px; padding-top: 22px; border-top: 1px dashed var(--gray-4); }
   .doc-meta-item { display: flex; flex-direction: column; gap: 4px; }
-  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.18em; font-size: 9px; }
+  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.08em; font-size: 9px; }
   .doc-meta-val { color: var(--white); font-weight: 500; }
 
   /* LAYOUT */
@@ -105,7 +115,7 @@
 
   /* TOC */
   .toc { position: sticky; top: 32px; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
-  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .toc ol { list-style: none; counter-reset: toc; }
   .toc li { counter-increment: toc; padding: 6px 0; }
   .toc a { display: flex; gap: 12px; color: var(--gray-2); border: none; line-height: 1.5; }
@@ -129,11 +139,11 @@
 
   /* TABLE */
   .data-table { width: 100%; margin: 20px 0; border-collapse: collapse; font-size: 13px; }
-  .data-table th { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.15em; color: var(--gold); padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line-strong); background: var(--bg-elev); font-weight: 500; }
+  .data-table th { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--line-strong); background: var(--bg-elev); font-weight: 500; }
   .data-table td { padding: 14px; border-bottom: 1px solid var(--line); color: var(--gray-1); vertical-align: top; }
   .data-table tr:last-child td { border-bottom: none; }
   .data-table tr:hover td { background: rgba(201, 168, 76, 0.03); }
-  .badge { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.18em; padding: 3px 8px; }
+  .badge { display: inline-block; font-family: 'JetBrains Mono', monospace; font-size: 9px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 3px 8px; }
   .badge.essential { background: rgba(95, 168, 108, 0.12); color: #5fa86c; border: 1px solid rgba(95, 168, 108, 0.25); }
   .badge.analytics { background: rgba(201, 168, 76, 0.12); color: var(--gold); border: 1px solid rgba(201, 168, 76, 0.25); }
   .badge.advertising { background: rgba(216, 80, 80, 0.1); color: #e85a6a; border: 1px solid rgba(216, 80, 80, 0.2); }
@@ -142,17 +152,17 @@
   .callout { background: var(--bg-elev); border: 1px solid var(--line); border-left: 2px solid var(--gold); padding: 20px 24px; margin: 24px 0; }
   .callout p { margin-bottom: 8px; }
   .callout p:last-child { margin-bottom: 0; }
-  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 10px; display: block; }
+  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 10px; display: block; }
 
   /* FOOTER */
   footer.doc-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--line); }
   .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
-  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
   .footer-col ul { list-style: none; padding: 0; }
   .footer-col li { margin-bottom: 8px; }
   .footer-col a { color: var(--gray-2); font-size: 13px; border: none; }
   .footer-col a:hover { color: var(--gold); }
-  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; }
+  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.08em; text-transform: uppercase; }
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
@@ -166,6 +176,24 @@
     body { padding: 20px 14px 60px; }
     h1.doc-title { font-size: 36px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -316,16 +344,16 @@
         <p>Cookies are small text files that websites place on your device (computer, phone, or tablet) when you visit. They are widely used to make websites work efficiently, remember your preferences, and provide information to site operators about how the site is being used.</p>
         <p>This policy covers cookies and similar tracking technologies (including local storage, pixel tags, and web beacons) used across MetricBase properties:</p>
         <ul>
-          <li><strong>metricbase.org</strong> — the root portal and Journal</li>
-          <li><strong>energy.metricbase.org</strong> — Energy Markets vertical</li>
-          <li><strong>chain.metricbase.org</strong> — Crypto &amp; Technology vertical</li>
-          <li><strong>saham.metricbase.org</strong> — Pasar Saham Indonesia vertical</li>
-          <li><strong>subs.metricbase.org</strong> — newsletter subscription</li>
-          <li><strong>apps.metricbase.org</strong> — MetricBase Apps (see Section 09 · Apps)</li>
-          <li><strong>world.metricbase.org</strong> — MetricBase World, a browser-based game</li>
-          <li><strong>portabase.metricbase.org</strong> — Portabase downloads and sponsor board</li>
-          <li><strong>bingkai.metricbase.org</strong> — Bingkai, a twibbon campaign frame tool</li>
-          <li><strong>bid.metricbase.org</strong> — PumpBid, the @metricbase X header seat auction</li>
+          <li><strong>metricbase.org</strong>: the root portal and Journal</li>
+          <li><strong>energy.metricbase.org</strong>: Energy Markets vertical</li>
+          <li><strong>chain.metricbase.org</strong>: Crypto &amp; Technology vertical</li>
+          <li><strong>saham.metricbase.org</strong>: Pasar Saham Indonesia vertical</li>
+          <li><strong>subs.metricbase.org</strong>: newsletter subscription</li>
+          <li><strong>apps.metricbase.org</strong>: MetricBase Apps (see Section 09 · Apps)</li>
+          <li><strong>world.metricbase.org</strong>: MetricBase World, a browser-based game</li>
+          <li><strong>portabase.metricbase.org</strong>: Portabase downloads and sponsor board</li>
+          <li><strong>bingkai.metricbase.org</strong>: Bingkai, a twibbon campaign frame tool</li>
+          <li><strong>bid.metricbase.org</strong>: PumpBid, the @metricbase X header seat auction</li>
         </ul>
         <p>This Cookie Policy should be read alongside our <a href="https://metricbase.org/privacy">Privacy Policy</a>, which provides broader context about how we handle personal data.</p>
       </section>
@@ -348,19 +376,19 @@
             <tr>
               <td><span class="badge essential">Essential</span></td>
               <td>Cookie consent preference, Blogger session</td>
-              <td>No — strictly necessary</td>
+              <td>No, strictly necessary</td>
               <td>Session or up to 1 year</td>
             </tr>
             <tr>
               <td><span class="badge analytics">Analytics</span></td>
               <td>Google Analytics (_ga, _gid)</td>
-              <td>Yes — on consent banner accept</td>
+              <td>Yes, on consent banner accept</td>
               <td>Up to 2 years</td>
             </tr>
             <tr>
               <td><span class="badge advertising">Advertising</span></td>
               <td>Google AdSense (IDE, ANID)</td>
-              <td>Yes — on consent banner accept</td>
+              <td>Yes, on consent banner accept</td>
               <td>Up to 13 months</td>
             </tr>
           </tbody>
@@ -407,7 +435,7 @@
       <section id="s4">
         <span class="section-num">SECTION 04</span>
         <h2>Analytics cookies</h2>
-        <p>We use <strong>Google Analytics 4 (GA4)</strong> to understand how visitors interact with our properties — which articles get read, what traffic sources drive visits, and where people leave. This data is aggregated and used solely to improve editorial content and site performance.</p>
+        <p>We use <strong>Google Analytics 4 (GA4)</strong> to understand how visitors interact with our properties: which articles get read, what traffic sources drive visits, and where people leave. This data is aggregated and used solely to improve editorial content and site performance.</p>
         <p>Analytics cookies are only set after you accept the cookie consent banner. If you decline or close the banner without accepting, no analytics cookies will be placed.</p>
 
         <table class="data-table">
@@ -492,10 +520,10 @@
         <h2>Third-party cookies</h2>
         <p>Some pages on MetricBase properties embed content or tools from third-party services. These services may set their own cookies, which are governed by their respective privacy policies. Third-party cookies we are aware of include:</p>
         <ul>
-          <li><strong>Google Fonts</strong> — fonts loaded from Google's CDN. Google may log your IP address for CDN routing purposes.</li>
-          <li><strong>Blogger / Google</strong> — subdomains are hosted on Google's Blogger platform. Blogger may set session and preference cookies.</li>
-          <li><strong>Kit.com / subs.metricbase.org</strong> — the newsletter subscription form may set cookies related to form validation and email delivery preferences.</li>
-          <li><strong>Social media embeds</strong> — if we embed a post from X (Twitter), Instagram, or TikTok, those platforms may set tracking cookies when the embed loads.</li>
+          <li><strong>Google Fonts</strong>: fonts loaded from Google's CDN. Google may log your IP address for CDN routing purposes.</li>
+          <li><strong>Blogger / Google</strong>: subdomains are hosted on Google's Blogger platform. Blogger may set session and preference cookies.</li>
+          <li><strong>Kit.com / subs.metricbase.org</strong>: the newsletter subscription form may set cookies related to form validation and email delivery preferences.</li>
+          <li><strong>Social media embeds</strong>: if we embed a post from X (Twitter), Instagram, or TikTok, those platforms may set tracking cookies when the embed loads.</li>
         </ul>
         <p>We recommend reviewing the privacy policies of these third-party services for full details on their data practices.</p>
       </section>
@@ -503,28 +531,28 @@
       <section id="s7">
         <span class="section-num">SECTION 07</span>
         <h2>Managing cookies</h2>
-        <h3>7.1 — Cookie consent banner</h3>
+        <h3>7.1 Cookie consent banner</h3>
         <p>When you first visit metricbase.org, a cookie consent banner is displayed. You can:</p>
         <ul>
-          <li><strong>Accept all cookies</strong> — enables essential, analytics, and advertising cookies</li>
-          <li><strong>Decline / close</strong> — only essential cookies will be set</li>
+          <li><strong>Accept all cookies</strong>: enables essential, analytics, and advertising cookies</li>
+          <li><strong>Decline / close</strong>: only essential cookies will be set</li>
         </ul>
         <p>Your choice is saved for 365 days. You can reset it by clearing your browser cookies for metricbase.org.</p>
 
-        <h3>7.2 — Browser cookie controls</h3>
+        <h3>7.2 Browser cookie controls</h3>
         <p>Every major browser allows you to view, manage, block, or delete cookies. Links to instructions for the most common browsers:</p>
         <ul>
-          <li>Google Chrome — Settings → Privacy and security → Cookies</li>
-          <li>Mozilla Firefox — Settings → Privacy &amp; Security → Cookies</li>
-          <li>Safari — Preferences → Privacy → Manage Website Data</li>
-          <li>Microsoft Edge — Settings → Cookies and site permissions</li>
+          <li>Google Chrome: Settings → Privacy and security → Cookies</li>
+          <li>Mozilla Firefox: Settings → Privacy &amp; Security → Cookies</li>
+          <li>Safari: Preferences → Privacy → Manage Website Data</li>
+          <li>Microsoft Edge: Settings → Cookies and site permissions</li>
         </ul>
         <p>Note: blocking all cookies will prevent certain features (including analytics and ads) but should not break core content on most MetricBase pages.</p>
 
-        <h3>7.3 — Google Analytics opt-out</h3>
+        <h3>7.3 Google Analytics opt-out</h3>
         <p>To opt out of Google Analytics tracking across all websites, install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">Google Analytics Opt-out Browser Add-on</a>.</p>
 
-        <h3>7.4 — Google ad personalization</h3>
+        <h3>7.4 Google ad personalization</h3>
         <p>To control how Google uses your data for ad personalization, visit <a href="https://adssettings.google.com" target="_blank" rel="noopener">My Ad Center</a>. You can opt out of interest-based advertising while still seeing non-personalized ads.</p>
       </section>
 
@@ -595,10 +623,10 @@
         <h2>Cookies on World, Portabase, Bingkai &amp; PumpBid</h2>
         <p>None of these products uses Google Analytics, Google AdSense, or any other analytics or advertising cookies. The ads shown on Portabase and Bingkai are served from our own sponsor board and do not track you.</p>
         <ul>
-          <li><strong>bingkai.metricbase.org</strong> — sets no cookies for visitors, organisers, or supporters.</li>
-          <li><strong>portabase.metricbase.org</strong> — sets no cookies for visitors.</li>
-          <li><strong>bid.metricbase.org</strong> — sets strictly necessary session cookies only when you sign in, to keep you signed in and to protect sign-in against forgery.</li>
-          <li><strong>world.metricbase.org</strong> — stores game settings (such as sound and zoom) and records of in-progress transactions in your browser's local storage. It sets no tracking cookies.</li>
+          <li><strong>bingkai.metricbase.org</strong>: sets no cookies for visitors, organisers, or supporters.</li>
+          <li><strong>portabase.metricbase.org</strong>: sets no cookies for visitors.</li>
+          <li><strong>bid.metricbase.org</strong>: sets strictly necessary session cookies only when you sign in, to keep you signed in and to protect sign-in against forgery.</li>
+          <li><strong>world.metricbase.org</strong>: stores game settings (such as sound and zoom) and records of in-progress transactions in your browser's local storage. It sets no tracking cookies.</li>
         </ul>
         <p>Operator-only admin pages on these products set a secure, HTTP-only session cookie for staff who sign in. Visitors never receive it.</p>
       </section>
@@ -610,7 +638,7 @@
           <span class="callout-label">Cookie inquiries</span>
           <p>For any questions about our use of cookies or to exercise your data rights:</p>
           <p><strong>Email:</strong> <a href="mailto:support@metricbase.org">support@metricbase.org</a></p>
-          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a> — select "Privacy &amp; Cookies" in the subject dropdown</p>
+          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a>: select "Privacy &amp; Cookies" in the subject dropdown</p>
         </div>
         <p>For broader privacy rights inquiries, see our <a href="https://metricbase.org/privacy">Privacy Policy</a>, Section 9.</p>
       </section>

@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<script>document.documentElement.classList.add('js');</script>
 
 <!-- Google Consent Mode v2 — must run BEFORE gtag.js loads -->
 <script>
@@ -40,7 +41,7 @@
 <!-- Google AdSense -->
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6244083942838780" crossorigin="anonymous"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MetricBase — Tools and a Game You Can Use Today</title>
+<title>MetricBase: Tools and a Game You Can Use Today</title>
 <meta name="description" content="MetricBase is a data-first content brand covering energy markets, crypto, and Indonesian stocks. Precision growth. No wasted motion.">
 <meta name="google-adsense-account" content="ca-pub-6244083942838780">
 <meta name="robots" content="index, follow">
@@ -52,13 +53,13 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://metricbase.org/">
 <meta property="og:site_name" content="MetricBase">
-<meta property="og:title" content="MetricBase — Tools and a Game You Can Use Today">
+<meta property="og:title" content="MetricBase: Tools and a Game You Can Use Today">
 <meta property="og:description" content="MetricBase is a data-first content brand covering energy markets, crypto, and Indonesian stocks. Precision growth. No wasted motion.">
 <meta property="og:image" content="https://metricbase.org/assets/og-image.webp">
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@MetricBase">
-<meta name="twitter:title" content="MetricBase — Tools and a Game You Can Use Today">
+<meta name="twitter:title" content="MetricBase: Tools and a Game You Can Use Today">
 <meta name="twitter:description" content="MetricBase is a data-first content brand covering energy markets, crypto, and Indonesian stocks. Precision growth. No wasted motion.">
 <meta name="twitter:image" content="https://metricbase.org/assets/og-image.webp">
 
@@ -115,15 +116,15 @@
     --white:      #ffffff;
     --gray-1:     #e5e5e5;
     --gray-2:     #999999;
-    --gray-3:     #555555;
+    --gray-3:     #888888;
     --gray-4:     #2a2a2a;
     --line:       rgba(255,255,255,0.06);
     --line-strong:rgba(201, 168, 76, 0.3);
     /* MetricBase World — additive accent, scoped to #world-teaser only.
        --gold stays the site's brand color everywhere else. */
-    --world-accent: #4FB8A8;
-    --world-accent-bright: #6FD4C2;
-    --world-line: rgba(79, 168, 168, 0.28);
+    --world-accent: #C9A84C;
+    --world-accent-bright: #E5C168;
+    --world-line: rgba(201, 168, 76, 0.28);
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -239,7 +240,7 @@
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.08em;
     color: var(--gray-2);
     margin-top: 4px;
   }
@@ -248,10 +249,10 @@
     display: flex;
     align-items: center;
     gap: 28px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.15em;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.01em;
+    font-weight: 600;
   }
 
   .nav-links a {
@@ -308,14 +309,14 @@
   .nav-mobile.open { display: flex; }
 
   .nav-mobile a {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.14em;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.01em;
     color: var(--gray-2);
     padding: 13px 0;
     border-bottom: 1px solid var(--line);
     transition: color 0.15s;
+    font-weight: 600;
   }
 
   .nav-mobile a:hover { color: var(--gold); }
@@ -341,7 +342,7 @@
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 0.25em;
+    letter-spacing: 0.08em;
     color: var(--gold);
     margin-bottom: 18px;
     display: flex;
@@ -376,13 +377,14 @@
   }
 
   /* ── SCROLL REVEAL ─────────────────────────────── */
-  .reveal {
+  .js .reveal {
     opacity: 0;
     transform: translateY(20px);
     transition: opacity 0.5s ease, transform 0.5s ease;
   }
 
-  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .js .reveal.visible { opacity: 1; transform: translateY(0); }
+  @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; } }
   .reveal-d1 { transition-delay: 0.08s; }
   .reveal-d2 { transition-delay: 0.16s; }
   .reveal-d3 { transition-delay: 0.24s; }
@@ -398,7 +400,7 @@
     font-family: 'JetBrains Mono', monospace;
     font-size: 11px;
     color: var(--gold);
-    letter-spacing: 0.22em;
+    letter-spacing: 0.08em;
     margin-bottom: 24px;
     display: flex;
     align-items: center;
@@ -441,7 +443,7 @@
     font-family: 'JetBrains Mono', monospace;
     font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--gray-1);
     background: var(--bg-card);
@@ -462,16 +464,16 @@
   .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 28px; }
   .hero-cta-primary {
     display: inline-flex; align-items: center; gap: 10px;
-    font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700;
-    letter-spacing: 0.08em; text-transform: uppercase;
+    font-family: 'Manrope', sans-serif; font-size: 13px; font-weight: 700;
+    letter-spacing: 0.01em;
     color: var(--black); background: var(--gold); border: 1px solid var(--gold);
     padding: 16px 26px; transition: background 0.18s, border-color 0.18s;
   }
   .hero-cta-primary:hover { background: var(--gold-bright); border-color: var(--gold-bright); color: var(--black); }
   .hero-cta-secondary {
     display: inline-flex; align-items: center; gap: 10px;
-    font-family: 'JetBrains Mono', monospace; font-size: 12px; font-weight: 700;
-    letter-spacing: 0.08em; text-transform: uppercase;
+    font-family: 'Manrope', sans-serif; font-size: 13px; font-weight: 700;
+    letter-spacing: 0.01em;
     color: var(--gray-1); border: 1px solid var(--line-strong); padding: 15px 22px;
     transition: border-color 0.18s, color 0.18s;
   }
@@ -499,7 +501,7 @@
   .strip-item {
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--gray-3);
     display: flex;
@@ -543,7 +545,7 @@
   .vertical-num {
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--gold);
     margin-bottom: 14px;
@@ -572,15 +574,15 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.01em;
     color: var(--gray-3);
     border-top: 1px solid var(--line);
     padding-top: 16px;
     margin-top: auto;
     transition: color 0.18s;
+    font-weight: 600;
   }
 
   .vertical-card:hover .vertical-link { color: var(--gold); }
@@ -636,23 +638,22 @@
     padding: 13px 26px;
     background: var(--world-accent);
     color: var(--bg) !important;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Manrope', sans-serif;
     font-weight: 700;
-    font-size: 12px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 13px;
+    letter-spacing: 0.01em;
     transition: background 0.15s;
   }
 
   .world-teaser-cta:hover { background: var(--world-accent-bright); }
 
   .world-teaser-link {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.01em;
     color: var(--gray-2);
     transition: color 0.15s;
+    font-weight: 600;
   }
 
   .world-teaser-link:hover { color: var(--world-accent-bright); }
@@ -664,60 +665,58 @@
   /* ── JOURNAL PREVIEW ───────────────────────────── */
   #journal-preview { padding: 80px 0; border-bottom: 1px solid var(--line); }
 
+  /* Ledger list, not a card grid: the briefs are a dated weekly series,
+     so they read top-down like a log (antislop audit 001, R-05 rhythm). */
   .journal-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 1px;
-    background: var(--line);
-    border: 1px solid var(--line);
+    display: flex;
+    flex-direction: column;
+    border-top: 1px solid var(--line);
   }
 
   .journal-card {
-    background: var(--bg-card);
-    padding: 28px 24px;
-    display: flex;
-    flex-direction: column;
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    grid-template-areas: "tag title" "meta excerpt";
+    column-gap: 32px;
+    padding: 24px 0;
+    border-bottom: 1px solid var(--line);
     transition: background 0.18s;
   }
 
   .journal-card:hover { background: var(--bg-hover); }
+  .journal-card:hover .journal-title { color: var(--gold); }
 
   .journal-tag {
+    grid-area: tag;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--gold);
-    margin-bottom: 12px;
-    display: block;
+    padding-top: 3px;
   }
 
   .journal-title {
-    font-size: 16px;
+    grid-area: title;
+    font-size: 18px;
     font-weight: 700;
     color: var(--white);
     letter-spacing: -0.01em;
     line-height: 1.3;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
+    transition: color 0.18s;
   }
 
   .journal-excerpt {
+    grid-area: excerpt;
     font-size: 13px;
     color: var(--gray-2);
     line-height: 1.65;
-    flex: 1;
-    margin-bottom: 22px;
+    font-family: 'JetBrains Mono', monospace;
   }
 
-  .journal-meta {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    border-top: 1px solid var(--line);
-    padding-top: 14px;
-    margin-top: auto;
-  }
+  .journal-meta { grid-area: meta; }
 
   .journal-date { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray-3); }
   .journal-arrow { font-size: 14px; color: var(--gold); transition: transform 0.18s; }
@@ -728,12 +727,12 @@
     align-items: center;
     gap: 8px;
     margin-top: 28px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.01em;
     color: var(--gray-3);
     transition: color 0.15s;
+    font-weight: 600;
   }
 
   .journal-all:hover { color: var(--gold); }
@@ -765,7 +764,7 @@
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
     font-weight: 700;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--gold);
     margin-bottom: 10px;
@@ -792,11 +791,10 @@
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     color: var(--gray-3);
     transition: color 0.18s;
   }
@@ -867,7 +865,6 @@
     font-size: 14px;
     color: var(--white);
     font-family: 'Manrope', sans-serif;
-    outline: none;
     min-width: 0;
   }
 
@@ -878,11 +875,10 @@
     color: var(--bg);
     border: none;
     padding: 14px 22px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     cursor: pointer;
     white-space: nowrap;
     transition: background 0.15s;
@@ -932,17 +928,17 @@
     font-size: 10px;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.2em;
+    letter-spacing: 0.08em;
     color: var(--gold);
   }
 
   .featured-col-link {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.01em;
     color: var(--gray-3);
     transition: color 0.15s;
+    font-weight: 600;
   }
 
   .featured-col-link:hover { color: var(--gold); }
@@ -973,7 +969,7 @@
     font-size: 9px;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.08em;
     color: var(--gray-3);
   }
 
@@ -1049,7 +1045,6 @@
     font-size: 13px;
     color: var(--white);
     font-family: 'Manrope', sans-serif;
-    outline: none;
   }
 
   .footer-nl-form input[type="email"]::placeholder { color: var(--gray-3); }
@@ -1059,11 +1054,10 @@
     color: var(--bg);
     border: none;
     padding: 11px 16px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     cursor: pointer;
     white-space: nowrap;
     transition: background 0.15s;
@@ -1082,7 +1076,7 @@
     font-family: 'Manrope', sans-serif;
     font-size: 13px;
     font-weight: 800;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--white);
     margin-bottom: 10px;
@@ -1095,7 +1089,7 @@
     display: inline-block;
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--gold);
     padding: 5px 10px;
@@ -1106,7 +1100,7 @@
     font-family: 'JetBrains Mono', monospace;
     font-size: 10px;
     text-transform: uppercase;
-    letter-spacing: 0.22em;
+    letter-spacing: 0.08em;
     color: var(--gray-3);
     margin-bottom: 16px;
     font-weight: 500;
@@ -1191,11 +1185,10 @@
   .cookie-btns { display: flex; gap: 10px; flex-shrink: 0; }
 
   .cookie-accept {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
     font-weight: 700;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     background: var(--gold);
     color: var(--bg);
     border: none;
@@ -1208,11 +1201,10 @@
   .cookie-accept:hover { background: var(--gold-bright); }
 
   .cookie-reject {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 13px;
     font-weight: 600;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
+    letter-spacing: 0.01em;
     background: transparent;
     color: var(--gray-3);
     border: 1px solid var(--gray-4);
@@ -1262,7 +1254,7 @@
     .nav-links { display: none; }
     .nav-hamburger { display: flex; }
     .verticals-grid { grid-template-columns: 1fr; gap: 0; }
-    .journal-grid { grid-template-columns: 1fr; gap: 0; }
+    .journal-card { grid-template-columns: 1fr; grid-template-areas: "tag" "title" "excerpt" "meta"; row-gap: 6px; }
     .social-grid { grid-template-columns: 1fr 1fr; }
     .footer-nl { flex-direction: column; align-items: flex-start; gap: 16px; }
     .footer-nl-form { min-width: unset; width: 100%; }
@@ -1294,6 +1286,24 @@
   @media (max-width: 400px) {
     h1.hero-title { font-size: 36px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -1338,7 +1348,7 @@
       <a href="/journal">Journal</a>
       <a href="/about">About</a>
       <a href="/contact">Contact</a>
-      <a href="#subscribe" onclick="closeMobileNav()" class="nav-mobile-cta">Subscribe →</a>
+      <a href="#subscribe" onclick="closeMobileNav()" class="nav-mobile-cta">Subscribe</a>
     </nav>
   </div>
 </header>
@@ -1346,12 +1356,12 @@
 <!-- ── HERO ────────────────────────────────────────── -->
 <section id="hero">
   <div class="container">
-    <div class="hero-doc-id">MetricBase · 6 live products</div>
+    <div class="hero-doc-id">MetricBase · 8 live products</div>
     <h1 class="hero-title">Tools and a game<br>you can <span class="accent">use today.</span></h1>
     <p class="hero-sub">A Solana MMO, an app platform for finance and field ops, a free oilfield calculator, a tablet touchpad for Windows, and a twibbon maker. Built by MetricBase, and most run right in your browser.</p>
     <div class="hero-actions">
       <a class="hero-cta-primary" href="https://world.metricbase.org" target="_blank" rel="noopener" data-track="world" data-placement="hero">Play MetricBase World · Free <span aria-hidden="true">↗</span></a>
-      <a class="hero-cta-secondary" href="#products" data-track="all_products" data-placement="hero">See all 6 products <span aria-hidden="true">↓</span></a>
+      <a class="hero-cta-secondary" href="#products" data-track="all_products" data-placement="hero">See all 8 products</a>
     </div>
     <p class="hero-note">Also from MetricBase: <a href="/journal">market research and weekly briefs</a> across energy, crypto, and Indonesian stocks.</p>
   </div>
@@ -1361,12 +1371,12 @@
 <section id="products">
   <div class="container">
     <span class="section-label reveal">What We Build</span>
-    <h2 class="section-title reveal reveal-d1">Six products.<br>All live.</h2>
+    <h2 class="section-title reveal reveal-d1">Eight products.<br>All live.</h2>
     <p class="section-sub reveal reveal-d2">Tools, a game, and an ad board built by the MetricBase team. Each runs on its own subdomain.</p>
 
     <div class="verticals-grid">
       <a class="vertical-card reveal" href="https://world.metricbase.org" target="_blank" rel="noopener" data-track="world" data-placement="products_grid">
-        <span class="vertical-num">Product 01 — Game</span>
+        <span class="vertical-num">Product 01 · Game</span>
         <div class="vertical-name">MetricBase World</div>
         <p class="vertical-desc">A browser-based Solana MMO and economic sim powered by $BASE. Gather, craft, fight, build your own World, and trade. No download.</p>
         <div class="vertical-link">
@@ -1374,7 +1384,7 @@
         </div>
       </a>
       <a class="vertical-card reveal reveal-d1" href="https://apps.metricbase.org" target="_blank" rel="noopener" data-track="apps" data-placement="products_grid">
-        <span class="vertical-num">Product 02 — Platform</span>
+        <span class="vertical-num">Product 02 · Platform</span>
         <div class="vertical-name">MetricBase Apps</div>
         <p class="vertical-desc">Projects, finance, and field operations on one platform. Includes the open-beta Financial Tracker.</p>
         <div class="vertical-link">
@@ -1382,7 +1392,7 @@
         </div>
       </a>
       <a class="vertical-card reveal reveal-d2" href="https://og.metricbase.org" target="_blank" rel="noopener" data-track="og_tools" data-placement="products_grid">
-        <span class="vertical-num">Product 03 — Energy</span>
+        <span class="vertical-num">Product 03 · Energy</span>
         <div class="vertical-name">OG-tools</div>
         <p class="vertical-desc">Free oilfield unit converter and field calculator for drilling, production, reservoir, and gas. Works offline. No signup.</p>
         <div class="vertical-link">
@@ -1390,7 +1400,7 @@
         </div>
       </a>
       <a class="vertical-card reveal" href="https://portabase.metricbase.org" target="_blank" rel="noopener" data-track="portabase" data-placement="products_grid">
-        <span class="vertical-num">Product 04 — Desktop</span>
+        <span class="vertical-num">Product 04 · Desktop</span>
         <div class="vertical-name">Portabase</div>
         <p class="vertical-desc">Turn any tablet or phone into a wireless touchpad, keyboard, stream deck, and gamepad for your Windows PC. Free, no premium tier.</p>
         <div class="vertical-link">
@@ -1398,7 +1408,7 @@
         </div>
       </a>
       <a class="vertical-card reveal reveal-d1" href="https://bingkai.metricbase.org" target="_blank" rel="noopener" data-track="bingkai" data-placement="products_grid">
-        <span class="vertical-num">Product 05 — Creator</span>
+        <span class="vertical-num">Product 05 · Creator</span>
         <div class="vertical-name">Bingkai</div>
         <p class="vertical-desc">Create, find, and use twibbon campaign frames. No account, no watermark, and your photo never leaves your device.</p>
         <div class="vertical-link">
@@ -1406,7 +1416,7 @@
         </div>
       </a>
       <a class="vertical-card reveal reveal-d2" href="https://bid.metricbase.org" target="_blank" rel="noopener" data-track="pumpbid" data-placement="products_grid">
-        <span class="vertical-num">Product 06 — Advertising</span>
+        <span class="vertical-num">Product 06 · Advertising</span>
         <div class="vertical-name">PumpBid</div>
         <p class="vertical-desc">Bid any Solana token onto the @metricbase X header. Ten sticker seats, priced in USDC.</p>
         <div class="vertical-link">
@@ -1414,7 +1424,7 @@
         </div>
       </a>
       <a class="vertical-card reveal" style="grid-column:1/-1" href="https://bunstudio.metricbase.org" target="_blank" rel="noopener" data-track="bunstudio" data-placement="products_grid">
-        <span class="vertical-num">Product 07 — Video</span>
+        <span class="vertical-num">Product 07 · Video</span>
         <div class="vertical-name">Bun Studio</div>
         <p class="vertical-desc">Bun the penguin and his AI partner vibe-code your app, or unbox your gadget, in a 45-second 3D skit for TikTok, Reels and Shorts.</p>
         <div class="vertical-link">
@@ -1422,7 +1432,7 @@
         </div>
       </a>
       <a class="vertical-card reveal" style="grid-column:1/-1" href="https://squishy.metricbase.org" target="_blank" rel="noopener" data-track="squishy" data-placement="products_grid">
-        <span class="vertical-num">Product 08 — Free printables</span>
+        <span class="vertical-num">Product 08 · Free printables</span>
         <div class="vertical-name">Squishy</div>
         <p class="vertical-desc">Free A4 paper squishy templates for kids aged 4 to 6. Colour, cut, fold and glue a 3D toy with Bun the penguin, then stuff it soft and squeeze.</p>
         <div class="vertical-link">
@@ -1454,7 +1464,7 @@
 
     <div class="verticals-grid">
       <a class="vertical-card reveal" href="https://energy.metricbase.org" target="_blank" rel="noopener">
-        <span class="vertical-num">Blog 01 — Energy</span>
+        <span class="vertical-num">Blog 01 · Energy</span>
         <div class="vertical-name">Energy Markets</div>
         <p class="vertical-desc">Oil, gas, and global energy flows. Market structure, EIA and OPEC data, positioning shifts, and the macro forces driving commodity prices.</p>
         <div class="vertical-link">
@@ -1462,7 +1472,7 @@
         </div>
       </a>
       <a class="vertical-card reveal reveal-d1" href="https://chain.metricbase.org" target="_blank" rel="noopener">
-        <span class="vertical-num">Blog 02 — Crypto</span>
+        <span class="vertical-num">Blog 02 · Crypto</span>
         <div class="vertical-name">Crypto &amp; Technology</div>
         <p class="vertical-desc">Bitcoin, Ethereum, DeFi, and the on-chain signals that precede price action. Derivatives data, flow analysis, and blockchain infrastructure coverage.</p>
         <div class="vertical-link">
@@ -1470,7 +1480,7 @@
         </div>
       </a>
       <a class="vertical-card reveal reveal-d2" href="https://saham.metricbase.org" target="_blank" rel="noopener">
-        <span class="vertical-num">Blog 03 — Saham</span>
+        <span class="vertical-num">Blog 03 · Saham</span>
         <div class="vertical-name">Pasar Saham Indonesia</div>
         <p class="vertical-desc">IDX equities, sector rotation, and macro positioning for Indonesian markets. Data-driven analysis for traders and investors following the local market.</p>
         <div class="vertical-link">
@@ -1486,15 +1496,15 @@
   <div class="container">
     <div class="world-teaser-panel reveal">
       <div class="world-teaser-art">
-        <img src="assets/world-banner.webp" alt="MetricBase World — browser isometric MMO" width="1600" height="800" loading="lazy" decoding="async">
+        <img src="assets/world-banner.webp" alt="MetricBase World, a browser isometric MMO" width="1600" height="800" loading="lazy" decoding="async">
       </div>
       <div class="world-teaser-copy">
         <span class="section-label">A different kind of product</span>
         <h2 class="section-title">MetricBase World.<br>An economy you can play.</h2>
-        <p class="section-sub">A browser-native isometric MMO — gather, craft, trade, build player-owned worlds, and fight for territory. Runs entirely in your browser. No download.</p>
+        <p class="section-sub">A browser-native isometric MMO: gather, craft, trade, build player-owned worlds, and fight for territory. Runs entirely in your browser. No download.</p>
         <div class="world-teaser-actions">
           <a class="world-teaser-cta" href="https://world.metricbase.org" target="_blank" rel="noopener" data-track="world" data-placement="world_teaser">Play Now ↗</a>
-          <a class="world-teaser-link" href="/world">Learn more →</a>
+          <a class="world-teaser-link" href="/world">How MetricBase World works</a>
         </div>
       </div>
     </div>
@@ -1507,39 +1517,39 @@
   <div class="container">
     <span class="section-label reveal">Latest from the Journal</span>
     <h2 class="section-title reveal reveal-d1">Cross-vertical analysis.<br>Native to this domain.</h2>
-    <p class="section-sub reveal reveal-d2">Weekly briefs, research reports, and editorial pieces published directly on metricbase.org — where crypto meets crude, and macro meets the IDX.</p>
+    <p class="section-sub reveal reveal-d2">Weekly briefs, research reports, and editorial pieces published directly on metricbase.org, where crypto meets crude, and macro meets the IDX.</p>
 
     <div class="journal-grid">
       <a class="journal-card reveal" href="/journal/weekly-brief-33">
-        <span class="journal-tag">Weekly Brief &mdash; #33</span>
-        <div class="journal-title">Brent Breaks Below $85, Bitcoin Steadies at $46,937, and the JCI Falls 4% to 5,194 After the Fed Hikes — What the Data Says</div>
+        <span class="journal-tag">Weekly Brief #33</span>
+        <div class="journal-title">Brent Breaks Below $85, Bitcoin Steadies at $46,937, and the JCI Falls 4% to 5,194 After the Fed Hikes: What the Data Says</div>
         <p class="journal-excerpt">Brent −7.5% to $84.77, Fed hikes to 4.00–4.25%, BTC +3.2% to $46,937, ETF inflows ≈ $571M, JCI −4.0% to 5,194, foreign sell ≈ Rp3.35T, rupiah 18,408.</p>
         <div class="journal-meta">
           <span class="journal-date">Dec 14, 2026</span>
-          <span class="journal-arrow">↗</span>
+          
         </div>
       </a>
       <a class="journal-card reveal reveal-d1" href="/journal/weekly-brief-32">
-        <span class="journal-tag">Weekly Brief &mdash; #32</span>
-        <div class="journal-title">Bitcoin Falls 24% to $45,471 on Quantum Fears, Brent Rolls Down to $91.63, and the Rupiah Sets Another Record at 18,433 — What the Data Says</div>
+        <span class="journal-tag">Weekly Brief #32</span>
+        <div class="journal-title">Bitcoin Falls 24% to $45,471 on Quantum Fears, Brent Rolls Down to $91.63, and the Rupiah Sets Another Record at 18,433: What the Data Says</div>
         <p class="journal-excerpt">BTC −24% to $45,471, ETF outflows ≈ $1.8B, Nasdaq flat, Brent $91.63, WTI $83.15, JCI +1.35% to 5,410, rupiah record 18,433.</p>
         <div class="journal-meta">
           <span class="journal-date">Dec 7, 2026</span>
-          <span class="journal-arrow">↗</span>
+          
         </div>
       </a>
       <a class="journal-card reveal reveal-d2" href="/journal/weekly-brief-31">
-        <span class="journal-tag">Weekly Brief &mdash; #31</span>
-        <div class="journal-title">Bitcoin Lags a 6.7% Nasdaq Rebound at $59,871, Brent Snaps Its Losing Streak at $95.44, and the Rupiah Sets a Record 18,364 — What the Data Says</div>
+        <span class="journal-tag">Weekly Brief #31</span>
+        <div class="journal-title">Bitcoin Lags a 6.7% Nasdaq Rebound at $59,871, Brent Snaps Its Losing Streak at $95.44, and the Rupiah Sets a Record 18,364: What the Data Says</div>
         <p class="journal-excerpt">BTC +1.8% to $59,871, Nasdaq +6.7%, Brent $95.44, OPEC+ defers 2027 quotas, JCI +3.73% to 5,338, rupiah record 18,364.</p>
         <div class="journal-meta">
           <span class="journal-date">Nov 30, 2026</span>
-          <span class="journal-arrow">↗</span>
+          
         </div>
       </a>
 </div>
 
-    <a class="journal-all reveal" href="/journal">All Journal entries →</a>
+    <a class="journal-all reveal" href="/journal">All Journal entries</a>
   </div>
 </section>
 
@@ -1571,7 +1581,7 @@
       <a class="social-card reveal reveal-d3" href="https://subs.metricbase.org" target="_blank" rel="noopener">
         <span class="social-platform">Email</span>
         <div class="social-name">Newsletter</div>
-        <p class="social-desc">Crypto signals, energy flows, and macro positioning — straight to your inbox on your terms.</p>
+        <p class="social-desc">The Weekly Brief every Monday, plus new research and editorials, by email.</p>
         <span class="social-cta">Subscribe <span class="social-cta-arrow">↗</span></span>
       </a>
     </div>
@@ -1583,8 +1593,8 @@
   <div class="container">
     <div class="subscribe-panel reveal">
       <div class="subscribe-text">
-        <h2>Stay ahead of the market.</h2>
-        <p>Crypto signals, energy flows, and macro positioning — delivered when it matters, not on a schedule built for clicks. No spam. Unsubscribe anytime.</p>
+        <h2>Get the Weekly Brief by email.</h2>
+        <p>Every Monday: energy, crypto, and Indonesian stocks through Friday's close, with the sources listed. New research and editorials too. No spam. Unsubscribe anytime.</p>
       </div>
       <div class="subscribe-form-wrap">
         <form class="subscribe-form" action="https://app.kit.com/forms/9390641/subscriptions" method="POST" target="_blank">
@@ -1602,7 +1612,7 @@
   <div class="container">
     <span class="section-label reveal">From the Blogs</span>
     <h2 class="section-title reveal reveal-d1">Start reading.<br>Pick a vertical.</h2>
-    <p class="section-sub reveal reveal-d2">Evergreen guides, market analysis, and technical explainers across all three domains — new to the site or looking for a specific topic.</p>
+    <p class="section-sub reveal reveal-d2">Evergreen guides, market analysis, and technical explainers across all three domains, for readers new to the site or looking for a specific topic.</p>
 
     <div class="featured-blogs-grid reveal reveal-d3">
 
@@ -1750,7 +1760,7 @@
     </div>
 
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 MetricBase — metricbase.org</span>
+      <span class="footer-copy">© 2026 MetricBase · metricbase.org</span>
       <div class="footer-legal">
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
@@ -1784,7 +1794,7 @@
 </div>
 
 <!-- ── BACK TO TOP ───────────────────────────────────── -->
-<a id="mb-back-top" href="#" aria-label="Back to top" onclick="scrollToTop(event)">↑</a>
+<a id="mb-back-top" href="#" aria-label="Back to top" onclick="scrollToTop(event)"><span aria-hidden="true">↑</span></a>
 
 <script>
   /* Mobile nav */

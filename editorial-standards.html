@@ -53,7 +53,7 @@
     --white: #ffffff;
     --gray-1: #e5e5e5;
     --gray-2: #999999;
-    --gray-3: #555555;
+    --gray-3: #888888;
     --gray-4: #2a2a2a;
     --line: rgba(255,255,255,0.06);
     --line-strong: rgba(201, 168, 76, 0.3);
@@ -83,11 +83,21 @@
   .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 20px; letter-spacing: 0.02em; line-height: 1; color: var(--white); border: none; }
   .brand-name:hover { color: var(--white); }
   .brand-name .gold { color: var(--gold); }
-  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-2); margin-top: 4px; }
-  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.15em; }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-2); margin-top: 4px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; font-weight: 600; }
   .nav-links a { color: var(--gray-2); border: none; }
   .nav-links a:hover { color: var(--gold); }
   .nav-links a.active { color: var(--gold); }
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; -webkit-tap-highlight-color: transparent; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-1); transition: 0.22s; transform-origin: center; }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; flex-direction: column; margin: 0 -24px; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
+  .nav-mobile.open { display: flex; }
+  .nav-mobile a { font-family: 'Manrope', sans-serif; font-size: 13px; letter-spacing: 0.01em; color: var(--gray-2); padding: 14px 24px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-right: none; border-left: none; font-weight: 600; }
+  .nav-mobile a:hover { color: var(--gold); }
+  .nav-mobile a:last-child { border-bottom: none; }
 
   /* HERO */
   .doc-hero { margin-bottom: 56px; max-width: 880px; }
@@ -97,7 +107,7 @@
   h1.doc-title .accent { color: var(--gold); }
   .doc-meta { display: flex; gap: 28px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 11px; padding-top: 22px; border-top: 1px dashed var(--gray-4); }
   .doc-meta-item { display: flex; flex-direction: column; gap: 4px; }
-  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.18em; font-size: 9px; }
+  .doc-meta-lbl { color: var(--gray-3); text-transform: uppercase; letter-spacing: 0.08em; font-size: 9px; }
   .doc-meta-val { color: var(--white); font-weight: 500; }
 
   /* LAYOUT */
@@ -105,7 +115,7 @@
 
   /* TOC */
   .toc { position: sticky; top: 32px; font-family: 'JetBrains Mono', monospace; font-size: 11px; }
-  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .toc-title { font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gray-3); margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .toc ol { list-style: none; counter-reset: toc; }
   .toc li { counter-increment: toc; padding: 6px 0; }
   .toc a { display: flex; gap: 12px; color: var(--gray-2); border: none; line-height: 1.5; }
@@ -131,7 +141,7 @@
   .callout { background: var(--bg-elev); border: 1px solid var(--line); border-left: 2px solid var(--gold); padding: 20px 24px; margin: 24px 0; }
   .callout p { margin-bottom: 8px; }
   .callout p:last-child { margin-bottom: 0; }
-  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 10px; display: block; }
+  .callout-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 10px; display: block; }
 
   /* PRINCIPLE CARDS */
   .principle-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 24px 0; }
@@ -143,12 +153,12 @@
   /* FOOTER */
   footer.doc-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--line); }
   .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-bottom: 32px; }
-  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold); margin-bottom: 14px; font-weight: 500; }
   .footer-col ul { list-style: none; padding: 0; }
   .footer-col li { margin-bottom: 8px; }
   .footer-col a { color: var(--gray-2); font-size: 13px; border: none; }
   .footer-col a:hover { color: var(--gold); }
-  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; }
+  .footer-bottom { padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.08em; text-transform: uppercase; }
 
   /* RESPONSIVE */
   @media (max-width: 900px) {
@@ -162,6 +172,24 @@
     body { padding: 20px 14px 60px; }
     h1.doc-title { font-size: 36px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ── ACCESSIBILITY BASELINE (antislop audit 001) ── */
+  a[href], button, summary, select, label[for], [role="button"] { cursor: pointer; }
+  button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 0; }
+  .nav-hamburger { min-width: 44px; min-height: 44px; align-items: center; justify-content: center; }
+  @media (max-width: 900px) {
+    footer li a, footer .footer-legal a, .featured-col-link, .journal-all, .world-teaser-link,
+    .author-links a, .vertical-link, .mb-cta-secondary a { display: inline-flex; align-items: center; min-height: 44px; }
+    .toc a { align-items: center; min-height: 44px; }
+    .toc li { padding: 0; }
+    .subscribe-form button, .footer-nl-form button, .cookie-btns button, .filter-tab,
+    .cta-form button, .consent-actions button, .field-group select { min-height: 44px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; scroll-behavior: auto !important; }
   }
 </style>
 </head>
@@ -257,15 +285,15 @@
       <section id="s1">
         <span class="section-num">SECTION 01</span>
         <h2>Mission &amp; scope</h2>
-        <p>MetricBase publishes data-first analysis and education across three market verticals: global energy markets, cryptocurrency and blockchain technology, and Indonesian equities (Pasar Saham). Our mission is to give independent retail investors access to the same quality of analysis that institutional desks take for granted — written in clear language, grounded in real data, and free of promotional agenda.</p>
+        <p>MetricBase publishes data-first analysis and education across three market verticals: global energy markets, cryptocurrency and blockchain technology, and Indonesian equities (Pasar Saham). Our mission is to give independent retail investors access to the same quality of analysis that institutional desks take for granted, written in clear language, grounded in real data, and free of promotional agenda.</p>
         <p>This document applies to all editorial content published on:</p>
         <ul>
-          <li><strong>metricbase.org/journal</strong> — Weekly Briefs, Research Reports, and Editorials</li>
-          <li><strong>energy.metricbase.org</strong> — Energy Markets vertical</li>
-          <li><strong>chain.metricbase.org</strong> — Crypto &amp; Technology vertical</li>
-          <li><strong>saham.metricbase.org</strong> — Pasar Saham Indonesia vertical</li>
+          <li><strong>metricbase.org/journal</strong>: Weekly Briefs, Research Reports, and Editorials</li>
+          <li><strong>energy.metricbase.org</strong>: Energy Markets vertical</li>
+          <li><strong>chain.metricbase.org</strong>: Crypto &amp; Technology vertical</li>
+          <li><strong>saham.metricbase.org</strong>: Pasar Saham Indonesia vertical</li>
         </ul>
-        <p>These standards are public. If you believe a piece of our content violates them, we want to hear from you — see Section 10.</p>
+        <p>These standards are public. If you believe a piece of our content violates them, we want to hear from you (see Section 10).</p>
       </section>
 
       <section id="s2">
@@ -275,32 +303,32 @@
 
         <div class="principle-grid">
           <div class="principle-card">
-            <span class="principle-num">01 — ACCURACY</span>
+            <span class="principle-num">01 · ACCURACY</span>
             <div class="principle-title">Facts first, narrative second</div>
             <p class="principle-text">All quantitative claims must be traceable to a primary source. We do not publish figures we cannot verify.</p>
           </div>
           <div class="principle-card">
-            <span class="principle-num">02 — INDEPENDENCE</span>
+            <span class="principle-num">02 · INDEPENDENCE</span>
             <div class="principle-title">No sponsored analysis</div>
             <p class="principle-text">We do not accept payment to write favorably about any asset, project, or company. Advertiser relationships are disclosed and do not influence editorial judgment.</p>
           </div>
           <div class="principle-card">
-            <span class="principle-num">03 — TRANSPARENCY</span>
+            <span class="principle-num">03 · TRANSPARENCY</span>
             <div class="principle-title">Show your work</div>
             <p class="principle-text">Sources, data sets, and methodology are cited in every article. When we use models or assumptions, we state them explicitly.</p>
           </div>
           <div class="principle-card">
-            <span class="principle-num">04 — FAIRNESS</span>
+            <span class="principle-num">04 · FAIRNESS</span>
             <div class="principle-title">Represent multiple views</div>
-            <p class="principle-text">On contested questions — policy, valuation, macro direction — we present the bull and bear case. We do not disguise opinion as consensus.</p>
+            <p class="principle-text">On contested questions (policy, valuation, macro direction), we present the bull and bear case. We do not disguise opinion as consensus.</p>
           </div>
           <div class="principle-card">
-            <span class="principle-num">05 — TIMELINESS</span>
+            <span class="principle-num">05 · TIMELINESS</span>
             <div class="principle-title">Date everything</div>
             <p class="principle-text">Every article carries a publish date and a last-updated date. Market conditions change; our analysis is only valid as of the date shown.</p>
           </div>
           <div class="principle-card">
-            <span class="principle-num">06 — ACCOUNTABILITY</span>
+            <span class="principle-num">06 · ACCOUNTABILITY</span>
             <div class="principle-title">Corrections are a feature</div>
             <p class="principle-text">Errors happen. We fix them promptly, transparently, and without hiding the correction history. See Section 8.</p>
           </div>
@@ -310,17 +338,17 @@
       <section id="s3">
         <span class="section-num">SECTION 03</span>
         <h2>Research &amp; sourcing</h2>
-        <h3>3.1 — Primary sources we use</h3>
+        <h3>3.1 Primary sources we use</h3>
         <p>MetricBase content is built from primary and secondary sources in the following tiers, in order of preference:</p>
         <ol>
-          <li><strong>Tier 1 — Primary data:</strong> Official government statistics (BPS, OJK, BI, EIA, IEA), exchange data (IDX, CME, Coinbase, Binance), on-chain data (Glassnode, Dune Analytics), regulatory filings (SEC, OJK), and central bank publications.</li>
-          <li><strong>Tier 2 — Institutional research:</strong> IMF, World Bank, BIS, OPEC, IEA reports; publicly accessible research from major investment banks; academic papers with DOIs.</li>
-          <li><strong>Tier 3 — Quality financial journalism:</strong> Reuters, Bloomberg, Financial Times, The Block, CoinDesk, Bisnis Indonesia, Kontan — cited directly with original URLs and access dates.</li>
-          <li><strong>Tier 4 — Secondary aggregators:</strong> TradingView, CoinMarketCap, TradingEconomics — used for price/chart reference, not for macro conclusions.</li>
+          <li><strong>Tier 1: Primary data:</strong> Official government statistics (BPS, OJK, BI, EIA, IEA), exchange data (IDX, CME, Coinbase, Binance), on-chain data (Glassnode, Dune Analytics), regulatory filings (SEC, OJK), and central bank publications.</li>
+          <li><strong>Tier 2: Institutional research:</strong> IMF, World Bank, BIS, OPEC, IEA reports; publicly accessible research from major investment banks; academic papers with DOIs.</li>
+          <li><strong>Tier 3: Quality financial journalism:</strong> Reuters, Bloomberg, Financial Times, The Block, CoinDesk, Bisnis Indonesia, Kontan. Cited directly with original URLs and access dates.</li>
+          <li><strong>Tier 4: Secondary aggregators:</strong> TradingView, CoinMarketCap, TradingEconomics. Used for price/chart reference, not for macro conclusions.</li>
         </ol>
         <p>We do not cite anonymous social media posts, press releases without verification, or unaudited project claims as factual evidence.</p>
 
-        <h3>3.2 — Data handling</h3>
+        <h3>3.2 Data handling</h3>
         <p>When we produce original charts or tables, the underlying data source is cited in the caption or footnote. For time-series data, we specify the date range and provider. If we adjust or reindex data (e.g., normalizing to a base date), we explain the transformation.</p>
       </section>
 
@@ -345,7 +373,7 @@
       <section id="s5">
         <span class="section-num">SECTION 05</span>
         <h2>Financial disclaimer</h2>
-        <p>All MetricBase content — including Weekly Briefs, Research Reports, Editorials, and blog articles on all subdomains — is published for <strong>informational and educational purposes only</strong>. Nothing on any MetricBase property constitutes financial advice, investment advice, trading advice, or a recommendation to buy or sell any security, commodity, cryptocurrency, or other financial instrument.</p>
+        <p>All MetricBase content, including Weekly Briefs, Research Reports, Editorials, and blog articles on all subdomains, is published for <strong>informational and educational purposes only</strong>. Nothing on any MetricBase property constitutes financial advice, investment advice, trading advice, or a recommendation to buy or sell any security, commodity, cryptocurrency, or other financial instrument.</p>
         <p>MetricBase analysts, including Bun, may hold positions in assets discussed. Any such positions are disclosed in the relevant article. Past performance of any asset discussed is not indicative of future results. All investments carry risk; you may lose some or all of your capital.</p>
         <p>For the full disclaimer, see our <a href="https://metricbase.org/disclaimer">Disclaimer page</a>.</p>
       </section>
@@ -355,37 +383,37 @@
         <h2>AI disclosure</h2>
         <p>MetricBase uses AI language models as part of its research and writing workflow. We believe in transparency about this practice:</p>
 
-        <h3>6.1 — How we use AI</h3>
+        <h3>6.1 How we use AI</h3>
         <ul>
           <li><strong>Research assistance:</strong> AI tools help summarize large bodies of source material, surface related data points, and draft initial outlines. All final analysis and conclusions are human-reviewed and verified.</li>
           <li><strong>Writing assistance:</strong> AI may contribute to first drafts of article text. All published text is reviewed, edited, and approved by the lead analyst before publication.</li>
           <li><strong>Visual content:</strong> Some article illustrations, cover images, and mascot visuals are generated with AI image tools. These are always clearly branded as MetricBase original graphics.</li>
         </ul>
 
-        <h3>6.2 — What AI does not replace</h3>
+        <h3>6.2 What AI does not replace</h3>
         <ul>
-          <li>Primary source verification — we check every data point against its original source</li>
-          <li>Editorial judgment — the angle, framing, and conclusion of every piece is determined by the human analyst</li>
-          <li>Financial analysis — all models, valuations, and market interpretations are human-authored</li>
+          <li>Primary source verification: we check every data point against its original source</li>
+          <li>Editorial judgment: the angle, framing, and conclusion of every piece is determined by the human analyst</li>
+          <li>Financial analysis: all models, valuations, and market interpretations are human-authored</li>
         </ul>
 
-        <h3>6.3 — AI disclosure label</h3>
+        <h3>6.3 AI disclosure label</h3>
         <p>Articles that made significant use of AI assistance in drafting carry an "AI-assisted" label in the article metadata. Articles where AI was used only for research summarization or image generation are not separately labeled, as these are industry-standard workflow tools comparable to using a spreadsheet or a stock photo library.</p>
       </section>
 
       <section id="s7">
         <span class="section-num">SECTION 07</span>
         <h2>Conflicts of interest</h2>
-        <h3>7.1 — Position disclosure</h3>
+        <h3>7.1 Position disclosure</h3>
         <p>If a MetricBase analyst holds a long or short position in an asset covered in an article, this is disclosed at the bottom of that article with the text: <em>"Disclosure: [analyst] holds a position in [asset] as of [date of publication]."</em></p>
 
-        <h3>7.2 — No paid placements</h3>
-        <p>MetricBase does not accept payment from projects, companies, or funds in exchange for editorial coverage — positive or neutral. We do not publish sponsored articles disguised as editorial content. If we ever introduce clearly labeled sponsored content, it will be marked prominently as "Sponsored" and separated from editorial analysis.</p>
+        <h3>7.2 No paid placements</h3>
+        <p>MetricBase does not accept payment from projects, companies, or funds in exchange for editorial coverage, positive or neutral. We do not publish sponsored articles disguised as editorial content. If we ever introduce clearly labeled sponsored content, it will be marked prominently as "Sponsored" and separated from editorial analysis.</p>
 
-        <h3>7.3 — Affiliate links</h3>
+        <h3>7.3 Affiliate links</h3>
         <p>Some links on MetricBase properties may be affiliate links that earn a commission when you sign up or make a transaction via the link. These links are labeled with "(affiliate)" or "↗ affiliate" next to the link text. Affiliate relationships do not influence our editorial recommendations.</p>
 
-        <h3>7.4 — Advertising</h3>
+        <h3>7.4 Advertising</h3>
         <p>Display advertising (including Google AdSense, if approved) is served based on site content and visitor interests. Advertisers have no input into or access to editorial content before or after publication.</p>
       </section>
 
@@ -394,10 +422,10 @@
         <h2>Corrections policy</h2>
         <p>We get things wrong sometimes. When we do, we correct them transparently.</p>
 
-        <h3>8.1 — Minor corrections</h3>
+        <h3>8.1 Minor corrections</h3>
         <p>Typographical errors, formatting issues, or minor factual errors that do not affect the article's conclusions are corrected silently. The article's "Last Updated" date is updated to reflect the edit.</p>
 
-        <h3>8.2 — Material corrections</h3>
+        <h3>8.2 Material corrections</h3>
         <p>If an error materially affects a claim, figure, conclusion, or recommendation in an article, we:</p>
         <ol>
           <li>Add a clearly visible correction notice at the top of the article</li>
@@ -407,7 +435,7 @@
         </ol>
         <p>We do not delete articles to hide errors. If an article is so fundamentally flawed that it cannot be corrected, it is retracted with a notice explaining why.</p>
 
-        <h3>8.3 — How to report an error</h3>
+        <h3>8.3 How to report an error</h3>
         <p>If you spot an error, please contact us at <a href="mailto:support@metricbase.org">support@metricbase.org</a> with the subject line "Correction: [article title]." We aim to review all correction requests within 3 business days.</p>
       </section>
 
@@ -420,19 +448,19 @@
         <p>A cross-vertical market wrap published weekly on the Journal. Covers key price action, macro catalysts, and positioning signals across energy, crypto, and Indonesian equities. Analysis reflects conditions as of the Friday close of the covered week. Not a trading recommendation.</p>
 
         <h3>Research Report</h3>
-        <p>A long-form, data-intensive analysis on a single topic — typically 3,000–6,000 words. Includes original data analysis, proprietary charts, and a structured conclusion. Research Reports take the longest to produce and carry the highest evidentiary standard. Best used as background research, not a real-time trading signal.</p>
+        <p>A long-form, data-intensive analysis on a single topic, typically 3,000–6,000 words. Includes original data analysis, proprietary charts, and a structured conclusion. Research Reports take the longest to produce and carry the highest evidentiary standard. Best used as background research, not a real-time trading signal.</p>
 
         <h3>Editorial</h3>
         <p>An opinion piece that takes a clear position on a market, policy, or structural trend. Editorials are clearly labeled as opinion. They represent the view of the named analyst, not a neutral consensus.</p>
 
         <h3>Explainer / Education</h3>
-        <p>A deep-dive into a concept, mechanism, or instrument — how DeFi lending works, what drives crude oil spreads, how margin trading on the IDX operates. Evergreen content that is updated when the underlying mechanics change. Not time-sensitive.</p>
+        <p>A deep-dive into a concept, mechanism, or instrument: how DeFi lending works, what drives crude oil spreads, how margin trading on the IDX operates. Evergreen content that is updated when the underlying mechanics change. Not time-sensitive.</p>
       </section>
 
       <section id="s9a">
         <span class="section-num">SECTION 09 · APPS</span>
         <h2>MetricBase Apps · Financial Tracker</h2>
-        <p>These editorial standards apply to <strong>content we publish</strong> — articles, briefs, journal posts, social posts. They do not govern the Financial Tracker SaaS at <strong>apps.metricbase.org</strong>, which is a private record-keeping product for paying users.</p>
+        <p>These editorial standards apply to <strong>content we publish</strong>: articles, briefs, journal posts, social posts. They do not govern the Financial Tracker SaaS at <strong>apps.metricbase.org</strong>, which is a private record-keeping product for paying users.</p>
         <p>For product-related questions about the Financial Tracker (data accuracy, FX sourcing, beta limitations, export formats) see the <a href="https://metricbase.org/disclaimer">Disclaimer</a>, Section 12 · APPS, and the <a href="https://metricbase.org/terms">Terms of Service</a>, Section 16 · APPS.</p>
         <p>The same independence and honest-framing principles in this document do guide our public communications <em>about</em> the product: launch notes, changelogs, and beta disclosures will state what works, what doesn&apos;t, and what data we collect. We will not characterise the Financial Tracker as something it isn&apos;t (e.g. an accounting system of record, regulatory tool, or source of investment advice).</p>
       </section>
@@ -443,8 +471,8 @@
         <div class="callout">
           <span class="callout-label">Editorial inquiries</span>
           <p>For correction requests, factual disputes, sourcing questions, or editorial feedback:</p>
-          <p><strong>Email:</strong> <a href="mailto:support@metricbase.org">support@metricbase.org</a> — subject line: "Editorial: [topic]"</p>
-          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a> — select "Editorial" in the subject dropdown</p>
+          <p><strong>Email:</strong> <a href="mailto:support@metricbase.org">support@metricbase.org</a>: subject line: "Editorial: [topic]"</p>
+          <p><strong>Form:</strong> <a href="https://metricbase.org/contact">metricbase.org/contact</a>: select "Editorial" in the subject dropdown</p>
         </div>
         <p>We read every message. Response time for editorial inquiries is typically 3–5 business days.</p>
       </section>
