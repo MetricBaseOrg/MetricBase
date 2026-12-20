@@ -14,6 +14,22 @@
   ],
   "items": [
     {
+      "id": "https://metricbase.org/journal/weekly-brief-34",
+      "url": "https://metricbase.org/journal/weekly-brief-34",
+      "title": "Weekly Brief #34 — Brent Snaps Back to $90 on Tanker Attacks, Bitcoin Slips to $45,714 on ETF Outflows, and BI Hikes to 6.25% as the Rupiah Sets a Record — What the Data Says",
+      "summary": "Brent +6.2% to $90.02, WTI $81.25, US crude draw 2.1M bbl, BTC −2.6% to $45,714, ETF outflows ≈ $900M, Nasdaq +5.5%, 10-year ≈ 4.98%, BI-Rate 6.25%, rupiah record 18,448, JCI −0.06% to 5,191, foreign net sell ≈ Rp1.35T — MetricBase cross-vertical weekly.",
+      "image": "https://metricbase.org/assets/og-image.webp",
+      "date_published": "2026-12-21T08:00:00+07:00",
+      "tags": [
+        "Weekly Brief"
+      ],
+      "authors": [
+        {
+          "name": "Bun"
+        }
+      ]
+    },
+    {
       "id": "https://metricbase.org/journal/weekly-brief-33",
       "url": "https://metricbase.org/journal/weekly-brief-33",
       "title": "Weekly Brief #33 — Brent Breaks Below $85, Bitcoin Steadies at $46,937, and the JCI Falls 4% to 5,194 After the Fed Hikes — What the Data Says",
