@@ -14,6 +14,38 @@
   ],
   "items": [
     {
+      "id": "https://metricbase.org/journal/editorial-rupiah-stopped-being-an-oil-trade",
+      "url": "https://metricbase.org/journal/editorial-rupiah-stopped-being-an-oil-trade",
+      "title": "The Rupiah Stopped Being an Oil Trade",
+      "summary": "Oil fell, US yields fell, the external deficit nearly closed, and the rupiah still hit a record low. We called it an oil trade in September. Here is what replaced it.",
+      "image": "https://metricbase.org/assets/og-image.webp",
+      "date_published": "2026-12-22T08:00:00+07:00",
+      "tags": [
+        "Editorial"
+      ],
+      "authors": [
+        {
+          "name": "Bun"
+        }
+      ]
+    },
+    {
+      "id": "https://metricbase.org/journal/research-country-premium-2026",
+      "url": "https://metricbase.org/journal/research-country-premium-2026",
+      "title": "The Country Premium",
+      "summary": "US yields fell. Indonesia's kept rising. The gap went from 181 bp to 317 bp in eleven weeks. Where the premium came from and what it does to the 2027 budget.",
+      "image": "https://metricbase.org/assets/og-image.webp",
+      "date_published": "2026-12-22T08:00:00+07:00",
+      "tags": [
+        "Research Report"
+      ],
+      "authors": [
+        {
+          "name": "Bun"
+        }
+      ]
+    },
+    {
       "id": "https://metricbase.org/journal/weekly-brief-34",
       "url": "https://metricbase.org/journal/weekly-brief-34",
       "title": "Weekly Brief #34 — Brent Snaps Back to $90 on Tanker Attacks, Bitcoin Slips to $45,714 on ETF Outflows, and BI Hikes to 6.25% as the Rupiah Sets a Record — What the Data Says",

@@ -1,0 +1,978 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Country Premium · Research Report December 2026 · MetricBase Journal</title>
+<meta name="description" content="Indonesia's 10-year bond yields 8.15%, up from 6.12% at the start of 2026. Since September US yields have fallen and Indonesia's have kept rising. This report separates the imported part from the domestic premium and prices it against the 2027 budget.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://metricbase.org/journal/research-country-premium-2026">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://metricbase.org/journal/research-country-premium-2026">
+<meta property="og:title" content="The Country Premium · MetricBase Research">
+<meta property="og:description" content="US yields fell. Indonesia's kept rising. The gap went from 181 bp to 317 bp in eleven weeks. Where the premium came from and what it does to the 2027 budget.">
+<meta property="og:image" content="https://metricbase.org/assets/og-image.webp">
+<meta property="article:published_time" content="2026-12-22">
+<meta property="article:author" content="Bun">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@MetricBase">
+<meta name="twitter:title" content="The Country Premium · MetricBase Research">
+<meta name="twitter:description" content="Indonesia's 10-year broke 8% while US yields fell. The gap is domestic.">
+<meta name="twitter:image" content="https://metricbase.org/assets/og-image.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Country Premium: Why Indonesia's 10-Year Broke 8%",
+  "description": "Indonesia's 10-year government bond yield rose from 6.12% to 8.15% in 2026. A breakdown of the US-driven and domestic parts, a comparison with the Philippines, foreign flows by instrument, and the cost against the 2027 budget assumptions.",
+  "url": "https://metricbase.org/journal/research-country-premium-2026",
+  "image": "https://metricbase.org/assets/og-image.webp",
+  "datePublished": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "author": {
+    "@type": "Person",
+    "name": "Bun",
+    "url": "https://metricbase.org/about"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://metricbase.org/#organization",
+    "name": "MetricBase",
+    "url": "https://metricbase.org/",
+    "logo": { "@type": "ImageObject", "url": "https://metricbase.org/assets/MetricBase.webp" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://metricbase.org/journal/research-country-premium-2026" },
+  "articleSection": "Research Report",
+  "keywords": "Indonesia, SBN, 10-year yield, US Treasury, yield spread, country risk premium, rupiah, Bank Indonesia, SRBI, APBN 2027, foreign flows, MSCI"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "MetricBase", "item": "https://metricbase.org/" },
+    { "@type": "ListItem", "position": 2, "name": "Journal", "item": "https://metricbase.org/journal" },
+    { "@type": "ListItem", "position": 3, "name": "The Country Premium" }
+  ]
+}
+</script>
+<link rel="icon" type="image/x-icon" href="../assets/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"></noscript>
+<style>
+  :root {
+    --bg:          #0A0A0A;
+    --bg-elev:     #131313;
+    --bg-card:     #161616;
+    --bg-hover:    #1c1c1c;
+    --gold:        #C9A84C;
+    --gold-bright: #E5C168;
+    --gold-dim:    #8a7434;
+    --gold-glow:   rgba(201, 168, 76, 0.12);
+    --white:       #ffffff;
+    --gray-1:      #e5e5e5;
+    --gray-2:      #999999;
+    --gray-3:      #555555;
+    --gray-4:      #2a2a2a;
+    --red:         #e85a4f;
+    --green:       #5fa86c;
+    --amber:       #d9a441;
+    --line:        rgba(255,255,255,0.06);
+    --line-strong: rgba(201, 168, 76, 0.3);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  html, body {
+    background: var(--bg);
+    color: var(--gray-1);
+    font-family: 'Manrope', sans-serif;
+    font-weight: 400;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    background:
+      radial-gradient(ellipse 900px 600px at 20% 0%,  rgba(201,168,76,0.05), transparent 60%),
+      radial-gradient(ellipse 600px 400px at 80% 100%, rgba(201,168,76,0.03), transparent 70%),
+      var(--bg);
+    min-height: 100vh;
+  }
+
+  .grid-bg { position: fixed; inset: 0; background-image: linear-gradient(rgba(255,255,255,0.012) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.012) 1px, transparent 1px); background-size: 48px 48px; pointer-events: none; z-index: 0; }
+
+  a { color: var(--gold); text-decoration: none; border-bottom: 1px dotted var(--gold-dim); transition: color 0.15s; }
+  a:hover { color: var(--gold-bright); border-bottom-style: solid; }
+
+  /* ── HEADER ── */
+  .app-header { padding: 24px 32px; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; background: rgba(10, 10, 10, 0.85); -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%); transition: background 0.25s, box-shadow 0.25s; }
+  .header-inner { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 32px; }
+  .brand { display: flex; align-items: center; gap: 14px; border: none; }
+  .brand-mark { width: 34px; height: 34px; border: 1.5px solid var(--gold); transform: rotate(45deg); display: grid; place-items: center; position: relative; flex-shrink: 0; }
+  .brand-mark::after { content: ''; position: absolute; inset: 5px; background: var(--gold); opacity: 0.4; }
+  .brand-name { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 18px; letter-spacing: 0.02em; color: var(--white); }
+  .brand-name .gold { color: var(--gold); }
+  .brand-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gray-3); margin-top: 3px; }
+  .nav-links { display: flex; gap: 24px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.14em; }
+  .nav-links a { color: var(--gray-2); border: none; }
+  .nav-links a:hover { color: var(--gold); }
+
+  /* ── LAYOUT ── */
+  .page-wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 1; }
+
+  /* ── DISCLAIMER BANNER ── */
+  .risk-banner {
+    background: var(--bg-card);
+    border: 1px solid var(--gray-4);
+    border-left: 3px solid var(--amber);
+    padding: 14px 20px;
+    margin: 36px 0 0;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+  }
+  .risk-banner-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--amber); font-weight: 700; flex-shrink: 0; }
+  .risk-banner p { font-size: 12px; color: var(--gray-2); line-height: 1.55; }
+  .risk-banner a { color: var(--gray-2); border-bottom-color: var(--gray-4); }
+
+  /* ── ARTICLE HERO ── */
+  .article-hero { padding: 52px 0 44px; border-bottom: 1px solid var(--line); }
+  .article-breadcrumb { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gray-3); margin-bottom: 22px; display: flex; align-items: center; gap: 8px; }
+  .article-breadcrumb a { color: var(--gray-3); border: none; }
+  .article-breadcrumb a:hover { color: var(--gold); }
+  .article-breadcrumb span { color: var(--gray-4); }
+  .article-tag { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.2em; color: var(--gold); margin-bottom: 18px; display: flex; align-items: center; gap: 10px; }
+  .article-tag::before { content: ''; width: 20px; height: 1px; background: var(--gold); }
+  h1.article-title { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: clamp(32px, 5vw, 56px); letter-spacing: -0.025em; line-height: 1.05; color: var(--white); margin-bottom: 22px; }
+  .article-deck { font-size: 17px; color: var(--gray-2); line-height: 1.65; max-width: 680px; margin-bottom: 36px; }
+  .article-meta-bar { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; padding-top: 24px; border-top: 1px solid var(--line); }
+  .meta-author { display: flex; align-items: center; gap: 12px; }
+  .author-avatar { width: 40px; height: 40px; background: var(--bg-card); border: 1px solid var(--line-strong); display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold); font-weight: 700; flex-shrink: 0; overflow: hidden; }
+  .author-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .author-info { display: flex; flex-direction: column; }
+  .author-name { font-weight: 700; font-size: 13px; color: var(--white); }
+  .author-role { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gray-3); margin-top: 2px; }
+  .meta-divider { width: 1px; height: 32px; background: var(--gray-4); }
+  .meta-item { display: flex; flex-direction: column; gap: 2px; }
+  .meta-lbl { font-family: 'JetBrains Mono', monospace; font-size: 9px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gray-3); }
+  .meta-val { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gray-2); font-weight: 500; }
+  .meta-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; padding: 4px 10px; border: 1px solid var(--gray-4); color: var(--gray-2); background: var(--bg-card); }
+
+  /* ── ARTICLE BODY ── */
+  .article-layout { display: grid; grid-template-columns: 1fr 280px; gap: 64px; padding: 56px 0; align-items: flex-start; }
+
+  /* Table of contents */
+  .toc { position: sticky; top: 128px; }
+  .toc-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 16px; display: block; font-weight: 500; }
+  .toc-list { list-style: none; display: flex; flex-direction: column; gap: 0; border-left: 1px solid var(--line); }
+  .toc-item a { display: block; padding: 8px 14px; font-size: 12px; color: var(--gray-3); border: none; line-height: 1.4; transition: color 0.15s, border-left-color 0.15s; border-left: 2px solid transparent; margin-left: -1px; }
+  .toc-item a:hover { color: var(--gold); border-left-color: var(--gold); }
+  .toc-item.active a { color: var(--gold); border-left-color: var(--gold); }
+  .toc-divider { height: 1px; background: var(--line); margin: 8px 0; }
+  .toc-share { margin-top: 28px; padding: 20px; background: var(--bg-card); border: 1px solid var(--line); }
+  .toc-share-lbl { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gray-3); margin-bottom: 12px; display: block; }
+  .share-links { display: flex; flex-direction: column; gap: 8px; }
+  .share-link { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray-2); border: none; letter-spacing: 0.08em; transition: color 0.15s; }
+  .share-link:hover { color: var(--gold); }
+
+  /* Article prose */
+  .article-prose { min-width: 0; }
+  .article-prose h2 { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.02em; color: var(--white); margin: 52px 0 16px; padding-top: 8px; line-height: 1.2; }
+  .article-prose h2:first-child { margin-top: 0; }
+  .article-prose h3 { font-family: 'Manrope', sans-serif; font-weight: 700; font-size: 18px; letter-spacing: -0.01em; color: var(--white); margin: 32px 0 12px; }
+  .article-prose p { font-size: 15px; color: var(--gray-1); line-height: 1.8; margin-bottom: 18px; }
+  .article-prose p:last-child { margin-bottom: 0; }
+  .article-prose strong { color: var(--white); font-weight: 700; }
+  .article-prose ul, .article-prose ol { padding-left: 20px; margin-bottom: 18px; }
+  .article-prose li { font-size: 15px; color: var(--gray-1); line-height: 1.75; margin-bottom: 6px; }
+  .article-prose li::marker { color: var(--gold-dim); }
+  .article-prose a { color: var(--gold); border-bottom: 1px dotted var(--gold-dim); }
+  .article-prose a:hover { color: var(--gold-bright); }
+
+  /* Section anchor */
+  .section-anchor { display: block; position: relative; top: -120px; visibility: hidden; }
+
+  /* Section label */
+  .prose-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.25em; color: var(--gold); margin-bottom: 8px; display: block; }
+
+  /* Key finding callout */
+  .finding {
+    background: var(--bg-elev);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--gold-dim);
+    padding: 24px 28px;
+    margin: 28px 0;
+    position: relative;
+  }
+  .finding::before { content: 'KEY FINDING'; position: absolute; top: -8px; left: 20px; background: var(--bg); padding: 0 8px; font-family: 'JetBrains Mono', monospace; font-size: 9px; letter-spacing: 0.25em; color: var(--gold); font-weight: 500; }
+  .finding p { font-size: 15px; color: var(--gray-1); line-height: 1.7; margin: 0; }
+  .finding strong { color: var(--gold); }
+
+  /* Stat row */
+  .stat-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); margin: 28px 0; }
+  .stat-box { background: var(--bg-card); padding: 22px 20px; }
+  .stat-box-lbl { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.18em; color: var(--gray-3); margin-bottom: 8px; display: block; }
+  .stat-box-val { font-family: 'Manrope', sans-serif; font-weight: 800; font-size: 32px; color: var(--white); line-height: 1; margin-bottom: 4px; }
+  .stat-box-val.gold { color: var(--gold); }
+  .stat-box-val.green { color: var(--green); }
+  .stat-box-val.red { color: var(--red); }
+  .stat-box-sub { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray-3); }
+
+  /* Data table */
+  .data-table-wrap { margin: 28px 0; overflow-x: auto; }
+  .data-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .data-table thead th { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.16em; color: var(--gray-3); font-weight: 500; padding: 10px 16px; border-bottom: 1px solid var(--line-strong); text-align: left; background: var(--bg-elev); white-space: nowrap; }
+  .data-table tbody td { padding: 12px 16px; border-bottom: 1px solid var(--line); color: var(--gray-1); vertical-align: top; line-height: 1.5; }
+  .data-table tbody tr:last-child td { border-bottom: none; }
+  .data-table tbody tr:hover td { background: var(--bg-card); }
+  .td-gold { color: var(--gold); font-weight: 600; }
+  .td-green { color: var(--green); }
+  .td-red { color: var(--red); }
+  .td-mono { font-family: 'JetBrains Mono', monospace; font-size: 12px; }
+
+  /* Bar chart */
+  .bar-chart { margin: 28px 0; display: flex; flex-direction: column; gap: 10px; }
+  .bar-row { display: grid; grid-template-columns: 160px 1fr 48px; align-items: center; gap: 12px; }
+  .bar-lbl { font-size: 12px; color: var(--gray-2); text-align: right; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .bar-track { height: 8px; background: var(--gray-4); position: relative; }
+  .bar-fill { height: 100%; background: linear-gradient(90deg, var(--gold-dim), var(--gold)); }
+  .bar-fill.green { background: linear-gradient(90deg, #3d7a47, var(--green)); }
+  .bar-fill.dim { background: var(--gray-4); opacity: 0.6; }
+  .bar-pct { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--gold); font-weight: 500; }
+
+  /* Blockquote */
+  blockquote { border-left: 2px solid var(--gold-dim); padding: 18px 24px; margin: 28px 0; background: var(--bg-card); }
+  blockquote p { font-size: 16px; color: var(--gray-1); font-style: italic; line-height: 1.7; margin: 0; }
+  blockquote cite { display: block; margin-top: 12px; font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray-3); font-style: normal; letter-spacing: 0.08em; }
+
+  /* Divider */
+  .prose-divider { border: none; border-top: 1px solid var(--line); margin: 44px 0; }
+
+  /* Author bio */
+  .author-bio-card { background: var(--bg-elev); border: 1px solid var(--line); padding: 32px; display: grid; grid-template-columns: 72px 1fr; gap: 24px; align-items: flex-start; margin: 56px 0 0; position: relative; }
+  .author-bio-card::before { content: 'ABOUT THE AUTHOR'; position: absolute; top: -8px; left: 24px; background: var(--bg); padding: 0 10px; font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.25em; color: var(--gold); font-weight: 500; }
+  .bio-avatar { width: 72px; height: 72px; background: var(--bg-card); border: 1px solid var(--line-strong); display: grid; place-items: center; font-family: 'JetBrains Mono', monospace; font-size: 16px; color: var(--gold); font-weight: 700; flex-shrink: 0; overflow: hidden; }
+  .bio-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .bio-name { font-weight: 800; font-size: 17px; color: var(--white); margin-bottom: 4px; }
+  .bio-title { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--gold); margin-bottom: 12px; display: block; }
+  .bio-text { font-size: 13px; color: var(--gray-2); line-height: 1.65; margin-bottom: 14px; }
+  .bio-links { display: flex; gap: 14px; font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; }
+  .bio-links a { color: var(--gray-3); border: none; }
+  .bio-links a:hover { color: var(--gold); }
+
+  /* Related articles */
+  .related { margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--line); }
+  .related-label { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gold); margin-bottom: 24px; display: block; font-weight: 500; }
+  .related-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+  .related-card { background: var(--bg-card); padding: 24px; display: flex; flex-direction: column; transition: background 0.18s; }
+  .related-card:hover { background: var(--bg-hover); }
+  .related-tag { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.16em; color: var(--gold); margin-bottom: 10px; display: block; }
+  .related-title { font-size: 15px; font-weight: 700; color: var(--white); line-height: 1.3; margin-bottom: 8px; }
+  .related-meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--gray-3); margin-top: auto; padding-top: 14px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; }
+  .related-arrow { color: var(--gold); }
+
+  /* Footer */
+  footer.doc-footer { background: var(--bg-elev); border-top: 1px solid var(--line); padding: 48px 0 0; margin-top: 80px; }
+  .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; max-width: 1240px; margin: 0 auto; padding: 0 32px; margin-bottom: 32px; }
+  .footer-col h4 { font-family: 'JetBrains Mono', monospace; font-size: 10px; text-transform: uppercase; letter-spacing: 0.22em; color: var(--gray-3); margin-bottom: 14px; font-weight: 500; }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+  .footer-col a { font-size: 13px; color: var(--gray-3); border: none; transition: color 0.15s; }
+  .footer-col a:hover { color: var(--white); }
+  .footer-bottom { border-top: 1px solid var(--line); padding: 20px 32px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); letter-spacing: 0.1em; text-transform: uppercase; max-width: 1240px; margin: 0 auto; }
+
+  /* Disclaimer strip */
+  .disclaimer-strip { background: var(--bg); border-top: 1px solid var(--line); padding: 16px 32px; text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--gray-3); line-height: 1.7; letter-spacing: 0.03em; }
+  .disclaimer-strip a { color: var(--gold); border-bottom: 1px dotted var(--gold-dim); font-size: 10px; }
+
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .article-layout { grid-template-columns: 1fr; gap: 40px; }
+    .toc { position: static; display: none; }
+  }
+  /* MOBILE NAV */
+  .nav-hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; -webkit-tap-highlight-color: transparent; }
+  .nav-hamburger span { display: block; width: 22px; height: 2px; background: var(--gray-1); transition: 0.22s; transform-origin: center; }
+  .nav-hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+  .nav-hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .nav-mobile { display: none; flex-direction: column; border-top: 1px solid var(--line); background: var(--bg-elev); position: relative; z-index: 9; }
+  .nav-mobile.open { display: flex; }
+  .nav-mobile a { font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.14em; color: var(--gray-2); padding: 14px 32px; border-bottom: 1px solid var(--line); transition: color 0.15s; border-left: none; border-right: none; }
+  .nav-mobile a:hover { color: var(--gold); }
+  .nav-mobile a:last-child { border-bottom: none; }
+
+  @media (max-width: 768px) {
+    .app-header { padding: 20px 16px; }
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .page-wrap { padding: 0 16px; }
+    .article-meta-bar { gap: 16px; }
+    .meta-divider { display: none; }
+    .stat-row { grid-template-columns: 1fr 1fr; }
+    .bar-row { grid-template-columns: 100px 1fr 44px; }
+    .related-grid { grid-template-columns: 1fr; }
+    .author-bio-card { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; padding: 0 16px; }
+    .footer-bottom { padding: 20px 16px; }
+    .disclaimer-strip { padding: 16px; }
+  }
+  @media (max-width: 480px) {
+    h1.article-title { font-size: 30px; }
+    .stat-row { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="grid-bg"></div>
+
+<!-- HEADER -->
+<header class="app-header">
+  <div class="header-inner">
+    <a href="https://metricbase.org" class="brand">
+      <span class="brand-mark"></span>
+      <span>
+        <div class="brand-name">Metric<span class="gold">BASE</span></div>
+        <div class="brand-tag">Precision growth · No wasted motion</div>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="https://world.metricbase.org" target="_blank" rel="noopener">Play</a>
+      <a href="https://metricbase.org/journal">Journal</a>
+      <a href="https://metricbase.org/about">About</a>
+      <a href="https://metricbase.org/contact">Contact</a>
+      <a href="https://metricbase.org/#products">Products</a>
+      <a href="https://apps.metricbase.org" target="_blank" rel="noopener">Apps ↗</a>
+    </nav>
+    <button type="button" class="nav-hamburger" id="nav-hamburger-btn" aria-label="Menu" aria-expanded="false" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile navigation">
+    <a href="https://world.metricbase.org" target="_blank" rel="noopener">Play</a>
+    <a href="https://metricbase.org/journal">Journal</a>
+    <a href="https://metricbase.org/about">About</a>
+    <a href="https://metricbase.org/contact">Contact</a>
+      <a href="https://metricbase.org/#products">Products</a>
+      <a href="https://apps.metricbase.org" target="_blank" rel="noopener">Apps ↗</a>
+  </nav>
+</header>
+
+<div class="page-wrap">
+
+  <!-- RISK DISCLAIMER BANNER -->
+  <div class="risk-banner">
+    <span class="risk-banner-label">Disclaimer</span>
+    <p>This is educational and research content, not financial advice. All data is sourced from public disclosures. Trading and investing involve substantial risk of loss. See our full <a href="https://metricbase.org/disclaimer">Disclaimer</a>.</p>
+  </div>
+
+  <!-- ARTICLE HERO -->
+  <article>
+  <header class="article-hero">
+    <nav class="article-breadcrumb" aria-label="Breadcrumb">
+      <a href="https://metricbase.org">MetricBase</a>
+      <span>›</span>
+      <a href="https://metricbase.org/journal">Journal</a>
+      <span>›</span>
+      Research Report
+    </nav>
+    <div class="article-tag">Research Report · Rates × Rupiah × Fiscal · December 2026</div>
+    <h1 class="article-title">The Country<br>Premium</h1>
+    <p class="article-deck">Indonesia's 10-year bond ended last week at 8.15%, two points higher than it started the year. Until September, US yields explained the rise. Since then US yields have fallen and Indonesia's have kept climbing. This report measures the premium investors now charge, tests it against oil and a neighbour, and sets it against the 2027 budget.</p>
+    <div class="article-meta-bar">
+      <div class="meta-author">
+        <div class="author-avatar"><img src="../assets/pfp.webp" alt="Bun" loading="lazy" decoding="async"></div>
+        <div class="author-info">
+          <span class="author-name">Bun</span>
+          <span class="author-role">Lead Analyst · MetricBase</span>
+        </div>
+      </div>
+      <div class="meta-divider"></div>
+      <div class="meta-item">
+        <span class="meta-lbl">Published</span>
+        <span class="meta-val">22 Dec 2026</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-lbl">Read time</span>
+        <span class="meta-val">~10 min</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-lbl">Data as of</span>
+        <span class="meta-val">18 Dec 2026</span>
+      </div>
+      <span class="meta-tag">Rates</span>
+      <span class="meta-tag">Rupiah</span>
+      <span class="meta-tag">Fiscal</span>
+    </div>
+  </header>
+
+  <!-- ARTICLE BODY -->
+  <div class="article-layout">
+
+    <!-- MAIN PROSE -->
+    <div class="article-prose">
+
+      <span class="section-anchor" id="exec-summary"></span>
+      <span class="prose-label">Section 01</span>
+      <h2>Executive Summary</h2>
+
+      <p>Indonesia's 10-year government bond closed at 8.15% on Friday 18 December. It started the year at 6.12%. The usual explanation is the Federal Reserve, and for nine months that explanation worked.</p>
+
+      <p>Since the end of September it has not. The US 10-year fell from 5.29% to 4.98% while Indonesia's rose from 7.11% to 8.15%. The gap between them went from 1.81 to 3.17 percentage points.</p>
+
+      <p>We call that gap the country premium. It is what lenders charge to hold Indonesia's bonds instead of America's. It bundles currency risk, supply, expected Bank Indonesia hikes and policy trust, and no market price separates them cleanly.</p>
+      <div class="stat-row">
+        <div class="stat-box">
+          <span class="stat-box-lbl">Indonesia 10-year (18 Dec)</span>
+          <div class="stat-box-val red">8.15%</div>
+          <span class="stat-box-sub">6.12% at end-2025</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box-lbl">Gap over US 10-year</span>
+          <div class="stat-box-val gold">317 bp</div>
+          <span class="stat-box-sub">181 bp on 30 Sep</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box-lbl">USD/IDR (18 Dec)</span>
+          <div class="stat-box-val red">18,413</div>
+          <span class="stat-box-sub">Record weak close 18,448 on 17 Dec</span>
+        </div>
+      </div>
+      <div class="finding">
+        <p>Since 30 September the US 10-year has fallen about 31 bp and Indonesia's has risen about 104 bp. <strong>US yields explain none of Indonesia's increase since then</strong> (MetricBase calculation).</p>
+      </div>
+
+      <span class="section-anchor" id="two-halves"></span>
+      <span class="prose-label">Section 02</span>
+      <h2>A Year in Two Halves</h2>
+
+      <p>Split 2026 at the end of the third quarter and you get two different markets. In the first, Indonesian yields followed Treasuries up. In the second, they left them.</p>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Date</th>
+              <th>Indonesia 10Y</th>
+              <th>US 10Y</th>
+              <th>Gap</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-mono">31 Dec 2025</td>
+              <td class="td-mono">6.12%</td>
+              <td class="td-mono">4.18%</td>
+              <td class="td-mono">194 bp</td>
+            </tr>
+            <tr>
+              <td class="td-mono">30 Sep 2026</td>
+              <td class="td-mono">7.11%</td>
+              <td class="td-mono">5.29%</td>
+              <td class="td-green">181 bp</td>
+            </tr>
+            <tr>
+              <td class="td-mono">2 Nov 2026</td>
+              <td class="td-mono">7.71%</td>
+              <td class="td-mono">4.89%</td>
+              <td class="td-gold">281 bp</td>
+            </tr>
+            <tr>
+              <td class="td-mono">14 Dec 2026</td>
+              <td class="td-mono">8.03%</td>
+              <td class="td-mono">4.89%*</td>
+              <td class="td-gold">314 bp</td>
+            </tr>
+            <tr>
+              <td class="td-mono">18 Dec 2026</td>
+              <td class="td-mono">8.15%</td>
+              <td class="td-mono">4.98%</td>
+              <td class="td-red">317 bp</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>*The 14 December US figure is implied by the gap Bareksa published. The end-2025 and 18 December gaps are our subtraction. The start date is not doing the work: on 24 September, with the US 10-year near 5.17%, the gap was also about 183 bp.</p>
+
+      <p>From January to September the US 10-year rose about 111 bp and Indonesia's about 99 bp. The gap narrowed slightly. Whatever worried bond investors, they were not charging Jakarta extra for it.</p>
+
+      <p>Over the full year the split is about 80 bp from the US and 123 bp from the premium. Roughly 60% of the rise in Indonesia's borrowing cost is domestic (MetricBase calculation), and all of that arrived in eleven weeks.</p>
+
+      <p>One qualifier. Bank Indonesia raised its rate by 50 bp inside that window, partly in answer to the Fed, and longer yields include expected hikes. The premium is domestic in the sense that Treasuries do not explain it. It is not all distrust.</p>
+      <div class="finding">
+        <p><strong>The premium did not build up over 2026. It arrived in the fourth quarter.</strong> That makes it hard to blame things already in place by September: the war, the Fed's first hike and $100 oil.</p>
+      </div>
+
+      <span class="section-anchor" id="october"></span>
+      <span class="prose-label">Section 03</span>
+      <h2>What Happened in October</h2>
+
+      <p>On 15 October the 10-year yielded 7.17%. MSCI proposed moving Indonesia to Standalone status on the 16th. By 28 October the yield was 7.71%, the highest since May 2020. That is 54 bp in nine sessions, about half of the whole fourth-quarter rise.</p>
+
+      <p>Timing is not proof. Brent was climbing to $116.72 in the same fortnight, the Fed met on 27 and 28 October, and a government bond auction raised only Rp20.7 trillion against a Rp30 trillion target. But Bank Indonesia itself said foreign selling had spread from equities to government bonds and its own SRBI bills.</p>
+
+      <p>The other pressures then eased. Brent fell below $85 by 11 December. The US 10-year swung between about 4.9% and 5.1% and ended near 5%. MSCI's November review was milder than feared and the JCI rallied 5.8% that week. The bond premium did not come back down.</p>
+      <div class="stat-row">
+        <div class="stat-box">
+          <span class="stat-box-lbl">15 Oct</span>
+          <div class="stat-box-val">7.17%</div>
+          <span class="stat-box-sub">The day before the MSCI proposal</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box-lbl">28 Oct</span>
+          <div class="stat-box-val red">7.71%</div>
+          <span class="stat-box-sub">Highest since May 2020</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box-lbl">18 Dec</span>
+          <div class="stat-box-val red">8.15%</div>
+          <span class="stat-box-sub">With Brent back near $90</span>
+        </div>
+      </div>
+      <div class="finding">
+        <p>MSCI rates the stock market, not the sovereign. <strong>The bond market repriced anyway, and kept the repricing after the shock passed.</strong> Our <a href="/journal/research-standalone-test-2026">October report</a> sized the equity flow. The bond move is the part that lands in the budget.</p>
+      </div>
+
+      <span class="section-anchor" id="control"></span>
+      <span class="prose-label">Section 04</span>
+      <h2>The Philippine Control</h2>
+
+      <p>If this were a general flight from Asian emerging markets, the Philippines should show it. It is also an oil importer, also pays a high yield, and faces the same dollar and the same Fed.</p>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>10-year yield</th>
+              <th>30 Sep</th>
+              <th>21 Dec</th>
+              <th>Change in gap over US</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Philippines</td>
+              <td class="td-mono">7.68%</td>
+              <td class="td-mono">7.61&ndash;7.64%</td>
+              <td class="td-green">+24 to +27 bp</td>
+            </tr>
+            <tr>
+              <td>Indonesia</td>
+              <td class="td-mono">7.11%</td>
+              <td class="td-mono">8.13%</td>
+              <td class="td-red">+134 bp</td>
+            </tr>
+            <tr>
+              <td>United States</td>
+              <td class="td-mono">5.29%</td>
+              <td class="td-mono">4.98%</td>
+              <td class="td-mono">&ndash;</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="bar-chart">
+        <div class="bar-row">
+          <span class="bar-lbl">Indonesia</span>
+          <div class="bar-track"><div class="bar-fill" style="width: 100%;"></div></div>
+          <span class="bar-pct">+134 bp</span>
+        </div>
+        <div class="bar-row">
+          <span class="bar-lbl">Philippines</span>
+          <div class="bar-track"><div class="bar-fill" style="width: 19%;"></div></div>
+          <span class="bar-pct">+24&ndash;27 bp</span>
+        </div>
+      </div>
+
+      <p>Bars show the change in each country's 10-year gap over Treasuries from 30 September to 21 December (MetricBase calculation on published yields; US 10-year quoted at 4.978% in the 21 December table, though later closes that day were near 5.02%).</p>
+
+      <p>At the end of September Manila paid more than Jakarta to borrow for ten years. It now pays about half a point less. India's 10-year was at 7.21% on 21 December, against a September average of 7.06%.</p>
+      <div class="finding">
+        <p>Same region, same Fed, same oil. <strong>Indonesia's premium widened about five times as much as the Philippines'.</strong> One comparison is not a study, but it does not support a story where the cause is entirely external.</p>
+      </div>
+
+      <span class="section-anchor" id="not-oil"></span>
+      <span class="prose-label">Section 05</span>
+      <h2>It Is Not the Import Bill</h2>
+
+      <p>The second standard explanation is energy. Indonesia buys oil in dollars, so expensive crude weakens the rupiah and the premium follows. We made a version of that case in September.</p>
+
+      <p>The external accounts have since improved. The current account deficit shrank to $2.0 billion in the third quarter, 0.5% of GDP, from $12.6 billion and 3.4% in the second. Reserves rose to $147.9 billion at end-November, though Bank Indonesia credits government global bond and sukuk issuance for much of that.</p>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Friday</th>
+              <th>Brent settle</th>
+              <th>USD/IDR</th>
+              <th>Indonesia 10Y</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-mono">25 Sep</td>
+              <td class="td-mono">$104.32</td>
+              <td class="td-mono">17,902</td>
+              <td class="td-mono">~7.0%</td>
+            </tr>
+            <tr>
+              <td class="td-mono">23 Oct</td>
+              <td class="td-mono">$116.72</td>
+              <td class="td-mono">18,080</td>
+              <td class="td-mono">~7.44%</td>
+            </tr>
+            <tr>
+              <td class="td-mono">11 Dec</td>
+              <td class="td-green">$84.77</td>
+              <td class="td-mono">18,408</td>
+              <td class="td-mono">&ndash;</td>
+            </tr>
+            <tr>
+              <td class="td-mono">18 Dec</td>
+              <td class="td-mono">$90.02</td>
+              <td class="td-red">18,413</td>
+              <td class="td-red">8.15%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>From 23 October to 11 December Brent fell 27% and the rupiah still weakened 1.8%. Front-month contracts rolled in between, which exaggerates part of the oil move, but not its direction. The 25 September yield is from the day before.</p>
+
+      <p>There is a caveat. October's trade surplus narrowed to $1.65 billion with a $4.15 billion oil and gas deficit, and the Indonesian crude price averaged $117.24 that month. The fourth-quarter current account may look worse than the third.</p>
+      <div class="finding">
+        <p>Oil fell, the deficit narrowed and reserves rose. <strong>The rupiah set a record low and the 10-year crossed 8% regardless.</strong> The import bill still matters. It is no longer the variable that sets the price.</p>
+      </div>
+
+      <span class="section-anchor" id="who-buys"></span>
+      <span class="prose-label">Section 06</span>
+      <h2>Who Is Buying, and for How Long</h2>
+
+      <p>Foreigners have not abandoned Indonesian debt. They bought a net Rp26.16 trillion of government bonds in November and held Rp943.16 trillion at month-end, the most in 15 months. Higher yields did what higher yields are meant to do.</p>
+
+      <p>The composition is the problem. Bank Indonesia's settlement data for 2 January to 3 December show where the money went.</p>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Instrument</th>
+              <th>Net foreign flow, 2 Jan&ndash;3 Dec</th>
+              <th>Maturity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>SRBI (Bank Indonesia bills)</td>
+              <td class="td-green">+Rp187.71T</td>
+              <td>Up to 12 months</td>
+            </tr>
+            <tr>
+              <td>SBN (government bonds)</td>
+              <td class="td-green">+Rp63.23T</td>
+              <td>Mostly multi-year</td>
+            </tr>
+            <tr>
+              <td>Equities</td>
+              <td class="td-red">−Rp83.67T</td>
+              <td>None</td>
+            </tr>
+            <tr>
+              <td>Total</td>
+              <td class="td-mono">+Rp167.27T</td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Three quarters of the net foreign money that went into rupiah debt went into paper that matures within a year (MetricBase calculation). Bank Indonesia's equity figure is lower than the exchange's Rp105.97 trillion to 18 December because dates and coverage differ.</p>
+
+      <p>That money has to be paid to stay. The 12-month SRBI cleared at 7.35% on 18 December, up from 6.99% two weeks earlier, and auctions have moved from fortnightly to weekly. In the week of the hike, foreigners sold a net Rp5.7 trillion of government bonds.</p>
+
+      <p>The currency explains the reluctance. A foreigner who bought the 10-year at the end of 2025 locked in about 6.1% and lost about 9.4% on the rupiah before counting the fall in the bond's price (MetricBase calculation).</p>
+      <div class="finding">
+        <p><strong>Indonesia is attracting foreign money by shortening the loan and raising the rate.</strong> That holds reserves steady. It also means the premium is renegotiated every week.</p>
+      </div>
+
+      <span class="section-anchor" id="budget"></span>
+      <span class="prose-label">Section 07</span>
+      <h2>What 8% Does to the 2027 Budget</h2>
+
+      <p>Parliament passed the 2027 budget on 29 September, the day before the gap over the US stood at 181 bp. Three of its assumptions are now well away from the market.</p>
+      <div class="data-table-wrap">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Assumption</th>
+              <th>2027 budget</th>
+              <th>Latest</th>
+              <th>Gap</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>10-year yield</td>
+              <td class="td-mono">6.9%</td>
+              <td class="td-mono">8.15%</td>
+              <td class="td-red">+125 bp</td>
+            </tr>
+            <tr>
+              <td>USD/IDR</td>
+              <td class="td-mono">17,500</td>
+              <td class="td-mono">18,413</td>
+              <td class="td-red">5.2% weaker</td>
+            </tr>
+            <tr>
+              <td>Indonesian crude price</td>
+              <td class="td-mono">$75</td>
+              <td class="td-mono">$95.11 (Nov)</td>
+              <td class="td-red">+$20</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Interest is budgeted at Rp650.3 trillion, up 11.7% from the 2026 outlook and about 19% of planned revenue. Economists quoted by Kontan put the cost of each extra 10 bp on the average 10-year yield at Rp1.8 trillion to Rp2 trillion.</p>
+
+      <p>If the 10-year averaged 8.15% for all of 2027, that sensitivity implies Rp22 trillion to Rp25 trillion of extra interest, or 3% to 4% of the planned Rp671.2 trillion deficit (MetricBase calculation). That is manageable for one year. It compounds because the bonds sold at 8% stay on the books.</p>
+      <div class="stat-row">
+        <div class="stat-box">
+          <span class="stat-box-lbl">Extra 2027 interest</span>
+          <div class="stat-box-val red">Rp22&ndash;25T</div>
+          <span class="stat-box-sub">If 8.15% holds all year (MetricBase calc.)</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box-lbl">Net bond issuance, 2027</span>
+          <div class="stat-box-val">Rp833.7T</div>
+          <span class="stat-box-sub">Per the budget law, via CNBC Indonesia</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-box-lbl">Auction bids, 2026</span>
+          <div class="stat-box-val red">−36%</div>
+          <span class="stat-box-sub">Rp2,202T vs Rp3,443T in 2025</span>
+        </div>
+      </div>
+
+      <p>Demand is thinner too. The year's last auction, of sukuk on 15 December, drew Rp16.89 trillion of bids, a quarter less than the one before. The government took its Rp10 trillion target.</p>
+
+      <p>The 2026 deficit was 1.80% of GDP through November, and the government expects 2.85% for the year against a legal cap of 3%. BNP Paribas estimated in November that it could reach 3.1%, all else equal. Moody's and Fitch both moved their outlooks to negative earlier this year. We found no later action, and S&P's outlook was stable at its last review in July.</p>
+      <div class="finding">
+        <p>The extra interest is not the threat by itself. <strong>The threat is a budget that starts the year with a yield, a currency and an oil price the market has already rejected.</strong> Investors charge for that gap until someone closes it.</p>
+      </div>
+
+      <span class="section-anchor" id="outlook"></span>
+      <span class="prose-label">Section 08</span>
+      <h2>What to Watch</h2>
+
+      <p>These are structural markers, not predictions or investment recommendations.</p>
+
+      <h3>The gap, not the yield</h3>
+      <p>If the US 10-year falls and Indonesia's follows, the premium has not moved. A gap back under 281 bp, the 2 November level, would be the first evidence that it is shrinking.</p>
+
+      <h3>January auctions</h3>
+      <p>Supply restarts with the new budget year. Watch the bids, and whether foreign buying moves from SRBI into longer government bonds. Forecasts for the 10-year in early 2027 cluster around 7.8% to 8.2%, with a stress case near 9%.</p>
+
+      <h3>The Fed and Bank Indonesia</h3>
+      <p>Fed officials' median projection has two more hikes in 2027. The policy gap between BI and the Fed is now 200 bp, up from 175 bp in September. The bond gap widened more than five times as much, so matching the Fed will not close it.</p>
+
+      <h3>Budget and MSCI dates</h3>
+      <p>Any revision to the 6.9%, 17,500 and $75 assumptions, the final 2026 deficit against 3%, and the MSCI consultation close on 30 April 2027. Our <a href="/journal/editorial-rupiah-stopped-being-an-oil-trade">editorial this month</a> argues that these matter more to the rupiah than Brent does.</p>
+      <div class="finding">
+        <p>For nine months Indonesia paid the world's price for money. <strong>For the last three it has paid its own.</strong> That is the bad news and the good news, because a domestic premium can be reduced at home.</p>
+      </div>
+
+      <hr class="prose-divider">
+
+      <h3>Sources &amp; Data Methodology</h3>
+      <p>Indonesian yields and spreads: <a href="https://www.cnbcindonesia.com/research/20261216155700-128-794836/bi-rate-naik-imbal-hasil-sbn-melonjak-bunga-kredit-kapan-turunnya" target="_blank" rel="noopener">CNBC Indonesia (6.119% at end-2025, 8.134% on 16 Dec)</a>, <a href="https://investasi.kontan.co.id/news/bi-rate-naik-dan-asing-keluar-yield-sbn-berpotensi-bergerak-sideways" target="_blank" rel="noopener">Kontan (8.15% on 18 Dec, weekly flows)</a>, <a href="https://id.investing.com/news/stock-market-news/selisih-yield-sbn-dan-treasury-10-tahun-melebar-ke-281-poin-persentase-nov-2026-3114944" target="_blank" rel="noopener">Investing.com (spread on 30 Sep and 2 Nov)</a>, <a href="https://id.investing.com/news/stock-market-news/yield-sbn-tertinggi-sejak-2020-dan-rupiah-rekor-terlemah-saat-the-fed-tahan-bunga-3109596" target="_blank" rel="noopener">Investing.com (15 to 28 Oct)</a>, <a href="https://www.bareksa.com/berita/sbn/2026-12-16/yield-sbn-803-ini-artinya-bagi-imbal-hasil-sbn-ritel-2027" target="_blank" rel="noopener">Bareksa (314 bp on 14 Dec)</a>. October context: <a href="https://www.cnbcindonesia.com/market/20261022184357-17-778688/pasar-diguncang-msci-yield-sbn-ri-tembus-74-kemenkeu-buka-suara" target="_blank" rel="noopener">CNBC Indonesia (yields after MSCI)</a>, <a href="https://wartaekonomi.co.id/read643207/bi-ungkap-efek-msci-meluas-asing-keluar-dari-saham-hingga-sbn-dan-srbi" target="_blank" rel="noopener">Warta Ekonomi (BI on outflows)</a>, <a href="https://www.bareksa.com/berita/bareksa-insight/2026-10-28/bareksa-insight-yield-sbn-di-level-tertinggi-4-tahun-reksadana-pendapatan-tetap-ini-tahan-banting" target="_blank" rel="noopener">Bareksa (28 Oct, weak auction)</a>. The ~7.0% reading for 24 September is from <a href="https://www.bareksa.com/berita/bareksa-insight/2026-09-25/bareksa-insight-yield-obligasi-as-naik-sbn-stabil-peluang-reksadana-pendapatan-tetap" target="_blank" rel="noopener">Bareksa (25 Sep)</a>.</p>
+
+      <p>US and regional yields: <a href="https://etfdb.com/fixed-income-content-hub/treasury-yields-snapshot-december-18-2026/" target="_blank" rel="noopener">Treasury yields snapshot, 18 Dec</a>, <a href="https://ycharts.com/indicators/10_year_treasury_rate_h15" target="_blank" rel="noopener">Federal Reserve H.15 via YCharts (31 Dec 2025)</a>, <a href="https://portfolio-terminal.com/markets/10-year-treasury-yield/september-2026" target="_blank" rel="noopener">Portfolio Terminal (30 Sep)</a>, <a href="https://ca.investing.com/rates-bonds/philippines-10-year-bond-yield-historical-data" target="_blank" rel="noopener">Investing.com (Philippines, 30 Sep)</a>, <a href="https://tradingeconomics.com/philippines/government-bond-yield" target="_blank" rel="noopener">Trading Economics (Philippines, 21 Dec)</a>, <a href="https://www.worldgovernmentbonds.com/" target="_blank" rel="noopener">World Government Bonds</a>. India: <a href="https://bondfieldguide.com/global/IND?lang=en" target="_blank" rel="noopener">Bond Field Guide (September average)</a>. Fed projections: <a href="https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points" target="_blank" rel="noopener">Chase (December Fed projections)</a>.</p>
+
+      <p>Rupiah and external accounts: <a href="https://pusatdata.kontan.co.id/news/rupiah-akhir-2025-menguat-010-di-perdagangan-terakhir-pelemahan-tahunan-396" target="_blank" rel="noopener">Kontan (end-2025)</a>, <a href="https://www.jawapos.com/finance/2601010146/kaleidoskop-2025-menengok-perjalanan-rupiah-naik-turun-hingga-sempat-loyo-di-17071-per-dolar-as" target="_blank" rel="noopener">JawaPos (16,680)</a>, <a href="https://investasi.kontan.co.id/news/rupiah-spot-menguat-019-ke-rp-18413-per-dolar-as-pada-jumat-1812" target="_blank" rel="noopener">Kontan (18 Dec)</a>, <a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2825526.aspx" target="_blank" rel="noopener">Bank Indonesia (Q3 balance of payments)</a>, <a href="https://english.news.cn/20261120/af95d592db3c4f29bcebcaadd58c58b5/c.html" target="_blank" rel="noopener">Xinhua</a>, <a href="https://www.bi.go.id/id/publikasi/ruang-media/news-release/Pages/sp_2826426.aspx" target="_blank" rel="noopener">Bank Indonesia (November reserves)</a>, <a href="https://www.thestar.com.my/business/business-news/2026/12/03/jakarta-trade-surplus-narrows-as-imports-surge" target="_blank" rel="noopener">The Star (October trade)</a>, <a href="https://english.news.cn/20261201/09a0fa5a863b4c30a74459c32153056f/c.html" target="_blank" rel="noopener">Xinhua (oil and gas deficit)</a>. Oil settles, the November Indonesian crude price, JCI and weekly rupiah closes from our Weekly Briefs <a href="/journal/weekly-brief-22">#22</a>, <a href="/journal/weekly-brief-26">#26</a>, <a href="/journal/weekly-brief-29">#29</a>, <a href="/journal/weekly-brief-33">#33</a> and <a href="/journal/weekly-brief-34">#34</a>, which link the original reports.</p>
+
+      <p>Bank Indonesia and flows: <a href="https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2827126.aspx" target="_blank" rel="noopener">Bank Indonesia (16 Dec decision)</a>, <a href="https://www.thejakartapost.com/business/2026/12/16/bi-hikes-rate-again-to-protect-rupiah" target="_blank" rel="noopener">The Jakarta Post</a>, <a href="https://pusatdata.kontan.co.id/news/rupiah-menguat-jadi-rp-18413-hari-ini-1812-bi-tambah-frekuensi-lelang-srbi" target="_blank" rel="noopener">Kontan (weekly SRBI auctions)</a>, <a href="https://insight.kontan.co.id/news/imbal-hasil-srbi-tembus-7-lagi-kepemilikan-asing-cetak-rekor-tertinggi" target="_blank" rel="noopener">Kontan (SRBI yields)</a>, <a href="https://nasional.kontan.co.id/news/bi-sebut-srbi-masih-jadi-penopang-aliran-modal-asing-nilainya-capai-rp-1877-triliun" target="_blank" rel="noopener">Kontan (2 Jan to 3 Dec flows by instrument)</a>, <a href="https://insight.kontan.co.id/news/kepemilikan-asing-di-sbn-tertinggi-dalam-15-bulan-yield-makin-menarik" target="_blank" rel="noopener">Kontan (foreign SBN holdings)</a>, <a href="https://periskop.id/pasar-modal/20261209/pembelian-sbn-oleh-investor-asing-melonjak-tembus-rp2616-triliun" target="_blank" rel="noopener">Periskop (November net buying)</a>.</p>
+
+      <p>Budget, auctions and ratings: <a href="https://www.antaranews.com/berita/5762737/rapat-paripurna-dpr-setujui-ruu-apbn-2027-disahkan-jadi-undang-undang" target="_blank" rel="noopener">ANTARA (2027 budget passed)</a>, <a href="https://jabar.nu.or.id/nasional/tok-dpr-sahkan-uu-apbn-2027-dengan-belanja-negara-tembus-rp4-106-triliun-hOk13" target="_blank" rel="noopener">NU Online (6.9% yield and $75 ICP assumptions)</a>, <a href="https://rri.co.id/ekonomi/makro/2703026/komisi-xi-dpr-setujui-asumsi-dasar-apbn-2027-dengan-evaluasi-berkala" target="_blank" rel="noopener">RRI (deficit, 17,500)</a>, <a href="https://nasional.kontan.co.id/news/rapbn-2027-bunga-utang-rp-650-t-pemerintah-bayar-rp-178-thari-setara-178-juta-mbg" target="_blank" rel="noopener">Kontan (Rp650.3 trillion interest)</a>, <a href="https://nasional.kontan.co.id/news/yield-sbn-tembus-813-beban-bunga-utang-pemerintah-berpotensi-membengkak" target="_blank" rel="noopener">Kontan (Rp1.8 to 2 trillion per 10 bp)</a>, <a href="https://www.cnbcindonesia.com/news/20261216154643-4-794825/pemerintah-tarik-utang-baru-rp87627-t-pada-2027-buat-apa-saja" target="_blank" rel="noopener">CNBC Indonesia (2027 borrowing)</a>, <a href="https://buletinfinansial.com/detail/530497/penawaran-lelang-sbn-2026-susut-36-imbal-hasil-melonjak-ke-8" target="_blank" rel="noopener">Buletin Finansial (2026 bids down 36%)</a>, <a href="https://investasi.kontan.co.id/news/pemerintah-serap-rp-10-triliun-dari-lelang-sbn-terakhir-2026-incoming-bids-turun-25" target="_blank" rel="noopener">Kontan (final auction)</a>, <a href="https://nasional.kontan.co.id/news/apbn-2026-catat-defisit-rp-4647-triliun-setara-180-pdb-per-november-2026" target="_blank" rel="noopener">Kontan (deficit to November)</a>, <a href="https://radarkudus.jawapos.com/nasional/2612080016/apbn-tekor-rp4647-triliun-hingga-november-2026-defisit-diproyeksikan-melebar-di-penghujung-tahun" target="_blank" rel="noopener">Radar Kudus (2.85% outlook)</a>, <a href="https://economic-research.bnpparibas.com/en/articles/indonesia-solid-growth-yet-weakened-external-and-public-accounts-25-11-2026-45447" target="_blank" rel="noopener">BNP Paribas (25 Nov)</a>, <a href="https://www.marketscreener.com/news/fitch-cuts-indonesia-s-outlook-adding-to-chorus-of-concerns-about-policy-uncertainty-ce7e5cd3df8af52c" target="_blank" rel="noopener">MarketScreener (Fitch)</a>, <a href="https://www.dbs.id/id/treasures/aics/templatedata/article/generic/data/en/GR/macro_strategy/022026/260206_indonesia.xml" target="_blank" rel="noopener">DBS (Moody's)</a>. S&amp;P: <a href="https://strategycheatsheet.wordpress.com/2026/10/16/indonesias-potential-downgrade-from-emerging-to-standalone-market-confidence-shock-or-structural-reckoning/" target="_blank" rel="noopener">Strategy Cheat Sheet (October review of ratings)</a>. Forecasts: <a href="https://investasi.kontan.co.id/news/yield-sbn-10-tahun-berpotensi-tembus-9-pada-2027-ini-pemicunya" target="_blank" rel="noopener">Kontan (9% stress case)</a>, <a href="https://investor.id/market/466570/yield-sun-10-tahun-diproyeksi-bertahan-di-atas-77" target="_blank" rel="noopener">Investor.id (CORE range)</a>.</p>
+
+      <p>Most of these pages were read through search summaries rather than in full. Sources differ by a few basis points on daily yields: reports for mid-December run from 7.9% to 8.2%, and the end-2025 US 10-year is quoted from 4.14% to 4.18%. Net issuance for 2027 is Rp833.7 trillion in the law and Rp779.9 trillion in earlier documents. Yield series from different vendors are not strictly comparable, so treat gaps as accurate to roughly 5 to 10 bp.</p>
+
+      <p>The country premium here is a simple yield difference, not a credit default swap or a model estimate, and it includes expected policy rates and inflation. We did not find a current sovereign CDS quote. Calculations marked MetricBase use rounded inputs. Corrections and source challenges are welcome at <a href="https://metricbase.org/contact">support@metricbase.org</a>.</p>
+
+      <!-- AUTHOR BIO -->
+      <div class="author-bio-card">
+        <div class="bio-avatar"><img src="../assets/pfp.webp" alt="Bun" loading="lazy" decoding="async"></div>
+        <div>
+          <div class="bio-name">Bun</div>
+          <span class="bio-title">Lead Analyst · MetricBase</span>
+          <p class="bio-text">MetricBase's chibi penguin mascot and lead analyst — curious, reactive, and unafraid to call a divergence when the data says so. Covers energy markets, digital assets, and Indonesian equities across all three MetricBase verticals.</p>
+          <div class="bio-links">
+            <a href="https://x.com/MetricBase" target="_blank" rel="noopener">X / Twitter ↗</a>
+            <a href="https://metricbase.org/about">About ↗</a>
+            <a href="https://metricbase.org/contact">Contact ↗</a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- RELATED -->
+      <div class="related">
+        <span class="related-label">More from the Journal</span>
+        <div class="related-grid">
+          <a class="related-card" href="/journal/editorial-rupiah-stopped-being-an-oil-trade">
+            <span class="related-tag">Editorial · December</span>
+            <div class="related-title">The Rupiah Stopped Being an Oil Trade</div>
+            <div class="related-meta">
+              <span>Dec 22, 2026</span>
+              <span class="related-arrow">↗</span>
+            </div>
+          </a>
+          <a class="related-card" href="/journal/research-standalone-test-2026">
+            <span class="related-tag">Research Report · October</span>
+            <div class="related-title">The Standalone Test: What an MSCI Downgrade Would Move in Indonesia</div>
+            <div class="related-meta">
+              <span>Oct 26, 2026</span>
+              <span class="related-arrow">↗</span>
+            </div>
+          </a>
+        </div>
+      </div>
+
+    </div><!-- /.article-prose -->
+
+    <!-- TABLE OF CONTENTS (sidebar) -->
+    <aside class="toc" aria-label="Table of contents">
+      <span class="toc-label">Contents</span>
+      <ol class="toc-list">
+        <li class="toc-item"><a href="#exec-summary">01 · Executive Summary</a></li>
+        <li class="toc-item"><a href="#two-halves">02 · Two Halves</a></li>
+        <li class="toc-item"><a href="#october">03 · October</a></li>
+        <li class="toc-item"><a href="#control">04 · Philippine Control</a></li>
+        <li class="toc-item"><a href="#not-oil">05 · Not the Import Bill</a></li>
+        <li class="toc-item"><a href="#who-buys">06 · Who Is Buying</a></li>
+        <li class="toc-item"><a href="#budget">07 · The 2027 Budget</a></li>
+        <li class="toc-item"><a href="#outlook">08 · What to Watch</a></li>
+      </ol>
+      <div class="toc-divider"></div>
+      <div class="toc-share">
+        <span class="toc-share-lbl">Share this report</span>
+        <div class="share-links">
+          <a class="share-link" href="https://x.com/intent/post?text=The+Country+Premium+%E2%80%94+%40MetricBase&url=https%3A%2F%2Fmetricbase.org%2Fjournal%2Fresearch-country-premium-2026" target="_blank" rel="noopener">Share on X ↗</a>
+          <a class="share-link" href="https://metricbase.org/journal">Back to Journal →</a>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /.article-layout -->
+  </article>
+
+</div><!-- /.page-wrap -->
+
+<!-- FOOTER -->
+<footer class="doc-footer">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <h4>MetricBase</h4>
+      <ul>
+        <li><a href="https://metricbase.org">Portal</a></li>
+        <li><a href="https://metricbase.org/journal">Journal</a></li>
+        <li><a href="https://metricbase.org/about">About</a></li>
+        <li><a href="https://metricbase.org/contact">Contact</a></li>
+          <li><a href="https://world.metricbase.org" target="_blank" rel="noopener">World ↗</a></li>
+          <li><a href="https://apps.metricbase.org" target="_blank" rel="noopener">Apps ↗</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Verticals</h4>
+      <ul>
+        <li><a href="https://energy.metricbase.org">Energy Markets</a></li>
+        <li><a href="https://chain.metricbase.org">Crypto &amp; Tech</a></li>
+        <li><a href="https://saham.metricbase.org">Pasar Saham</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="https://world.metricbase.org" target="_blank" rel="noopener">World ↗</a></li>
+        <li><a href="https://apps.metricbase.org" target="_blank" rel="noopener">Apps ↗</a></li>
+        <li><a href="https://og.metricbase.org" target="_blank" rel="noopener">OG-tools ↗</a></li>
+        <li><a href="https://portabase.metricbase.org" target="_blank" rel="noopener">Portabase ↗</a></li>
+        <li><a href="https://bingkai.metricbase.org" target="_blank" rel="noopener">Bingkai ↗</a></li>
+        <li><a href="https://bid.metricbase.org" target="_blank" rel="noopener">PumpBid ↗</a></li>
+        <li><a href="https://bunstudio.metricbase.org" target="_blank" rel="noopener">Bun Studio ↗</a></li>
+        <li><a href="https://squishy.metricbase.org" target="_blank" rel="noopener">Squishy ↗</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+              <h4>Legal</h4>
+        <ul>
+          <li><a href="https://metricbase.org/privacy">Privacy Policy</a></li>
+          <li><a href="https://metricbase.org/terms">Terms of Service</a></li>
+          <li><a href="https://metricbase.org/disclaimer">Disclaimer</a></li>
+          <li><a href="https://metricbase.org/cookie-policy">Cookie Policy</a></li>
+          <li><a href="https://metricbase.org/editorial-standards">Editorial Standards</a></li>
+          <li><a href="https://metricbase.org/contact">Contact</a></li>
+        </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 MetricBase · Precision growth · No wasted motion</div>
+    <div>Research · JOUR-R006 · Published Dec 22 2026</div>
+  </div>
+</footer>
+
+<div class="disclaimer-strip">
+  MetricBase publishes for informational and educational purposes only. Nothing in this report constitutes financial, investment, legal, or tax advice.
+  All data cited is from publicly available sources; MetricBase makes no warranty as to its accuracy or completeness.
+  &nbsp;·&nbsp; <a href="https://metricbase.org/disclaimer">Full Disclaimer</a>
+  &nbsp;·&nbsp; <a href="https://metricbase.org/privacy">Privacy Policy</a>
+</div>
+
+<script>
+  /* Active TOC highlight on scroll */
+  var sections = document.querySelectorAll('.section-anchor');
+  var tocItems = document.querySelectorAll('.toc-item');
+
+  function onScroll() {
+    var scrollY = window.scrollY + 80;
+    var current = '';
+    sections.forEach(function(s) {
+      if (s.offsetTop <= scrollY) current = s.id;
+    });
+    tocItems.forEach(function(item) {
+      var a = item.querySelector('a');
+      if (!a) return;
+      var hrefAttr = a.getAttribute('href');
+      if (!hrefAttr || hrefAttr.charAt(0) !== '#') return;
+      item.classList.toggle('active', hrefAttr.slice(1) === current);
+    });
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  function toggleMobileNav() {
+    var btn = document.getElementById('nav-hamburger-btn');
+    var nav = document.getElementById('nav-mobile');
+    if (!btn || !nav) return;
+    var isOpen = nav.classList.contains('open');
+    nav.classList.toggle('open', !isOpen);
+    btn.classList.toggle('open', !isOpen);
+    btn.setAttribute('aria-expanded', String(!isOpen));
+  }
+  document.addEventListener('click', function(e) {
+    if (!e.target.closest('.app-header')) {
+      var nav = document.getElementById('nav-mobile');
+      var btn = document.getElementById('nav-hamburger-btn');
+      if (nav) nav.classList.remove('open');
+      if (btn) {
+        btn.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+  });
+</script>
+</body>
+</html>
