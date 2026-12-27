@@ -14,6 +14,22 @@
   ],
   "items": [
     {
+      "id": "https://metricbase.org/journal/weekly-brief-35",
+      "url": "https://metricbase.org/journal/weekly-brief-35",
+      "title": "Weekly Brief #35 — Brent Round-Trips to $90.80, Bitcoin Rallies 9.1% to $49,875, and the JCI Flatlines at 5,189 as the Rupiah Sits Near Its Record — What the Data Says",
+      "summary": "Brent +0.9% to $90.80, WTI $80.93, US crude build 0.8M bbl, BTC +9.1% to $49,875, ETF flow ≈ +$7.6M, Nasdaq +1.2%, 10-year above 5%, core PCE 3.4%, JCI −0.04% to 5,189, foreign net sell Rp697.8B, rupiah 18,436 — MetricBase cross-vertical weekly.",
+      "image": "https://metricbase.org/assets/og-image.webp",
+      "date_published": "2026-12-28T08:00:00+07:00",
+      "tags": [
+        "Weekly Brief"
+      ],
+      "authors": [
+        {
+          "name": "Bun"
+        }
+      ]
+    },
+    {
       "id": "https://metricbase.org/journal/editorial-rupiah-stopped-being-an-oil-trade",
       "url": "https://metricbase.org/journal/editorial-rupiah-stopped-being-an-oil-trade",
       "title": "The Rupiah Stopped Being an Oil Trade",
